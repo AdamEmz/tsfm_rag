@@ -13,7 +13,9 @@ TS Foundation Chatbot is a retrieval-augmented chatbot for time-series foundatio
 
 ## Demo
 
-Live demo link: coming soon.
+Live demo: [Hugging Face Space](https://huggingface.co/spaces/AdamEmz/tsfm-rag)
+
+![Interface du projet](docs/images/hf_screen.png)
 
 The repository is already structured for a simple Hugging Face Spaces deployment:
 - `app.py` is the root Gradio entrypoint.
