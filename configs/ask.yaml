@@ -1,0 +1,6 @@
+defaults:
+  - config
+  - _self_
+
+# Mandatory only for the ask command.
+question: ???

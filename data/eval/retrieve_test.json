@@ -1,0 +1,14 @@
+{
+  "questions": [
+    "What is a time series foundation model?",
+    "What is TimesFM?",
+    "What is Chronos?",
+    "What is Moirai?",
+    "What is a zero-shot forecasting model?",
+    "What does zero-shot forecasting mean?",
+    "What is probabilistic forecasting?",
+    "What is pretraining for time series models?",
+    "What kind of data is used to train time series foundation models?",
+    "What are the main applications of time series foundation models?"
+  ]
+}

@@ -1,0 +1,4624 @@
+[
+	{
+		"id": "http://zotero.org/groups/6442749/items/HNKRYKQY",
+		"type": "article",
+		"abstract": "Time series data are ubiquitous across diverse real-world applications, making time series analysis critically important. Traditional approaches are largely task-specific, offering limited functionality and poor transferability. In recent years, foundation models have revolutionized NLP and CV with their remarkable cross-task transferability, zero-/few-shot learning capabilities, and multimodal integration capacity. This success has motivated increasing efforts to explore foundation models for addressing time series modeling challenges. Although some tutorials and surveys were published in the early stages of this field, the rapid pace of recent developments necessitates a more comprehensive and in-depth synthesis to cover the latest advances. Our survey aims to fill this gap by introducing a modality-aware, challenge-oriented perspective, which reveals how foundation models pre-trained on different modalities face distinct hurdles when adapted to time series tasks. Building on this perspective, we propose a taxonomy of existing works organized by pre-training modality (time series, language, and vision), analyze modality-specific challenges and categorize corresponding solutions, discussing their advantages and limitations. Beyond this, we review real-world applications to illustrate domain-specific advancements, provide open-source codes, and conclude with potential future research directions in this rapidly evolving field.",
+		"DOI": "10.48550/arXiv.2405.02358",
+		"note": "arXiv:2405.02358 [cs]",
+		"number": "arXiv:2405.02358",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey",
+		"title-short": "Empowering Time Series Analysis with Foundation Models",
+		"URL": "http://arxiv.org/abs/2405.02358",
+		"author": [
+			{
+				"family": "Ye",
+				"given": "Jiexia"
+			},
+			{
+				"family": "Yu",
+				"given": "Yongzi"
+			},
+			{
+				"family": "Zhang",
+				"given": "Weiqi"
+			},
+			{
+				"family": "Wang",
+				"given": "Le"
+			},
+			{
+				"family": "Li",
+				"given": "Jia"
+			},
+			{
+				"family": "Tsung",
+				"given": "Fugee"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					9,
+					17
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/YZSMRUJQ",
+		"type": "article",
+		"abstract": "Time-Series Mining (TSM) is an important research area since it shows great potential in practical applications. Deep learning models that rely on massive labeled data have been utilized for TSM successfully. However, constructing a large-scale well-labeled dataset is difficult due to data annotation costs. Recently, pre-trained models have gradually attracted attention in the time series domain due to their remarkable performance in computer vision and natural language processing. In this survey, we provide a comprehensive review of Time-Series Pre-Trained Models (TS-PTMs), aiming to guide the understanding, applying, and studying TS-PTMs. Specifically, we first briefly introduce the typical deep learning models employed in TSM. Then, we give an overview of TS-PTMs according to the pre-training techniques. The main categories we explore include supervised, unsupervised, and self-supervised TS-PTMs. Further, extensive experiments involving 27 methods, 434 datasets, and 679 transfer learning scenarios are conducted to analyze the advantages and disadvantages of transfer learning strategies, Transformer-based models, and representative TS-PTMs. Finally, we point out some potential directions of TS-PTMs for future work.",
+		"DOI": "10.48550/arXiv.2305.10716",
+		"note": "arXiv:2305.10716 [cs]",
+		"number": "arXiv:2305.10716",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "A Survey on Time-Series Pre-Trained Models",
+		"URL": "http://arxiv.org/abs/2305.10716",
+		"author": [
+			{
+				"family": "Ma",
+				"given": "Qianli"
+			},
+			{
+				"family": "Liu",
+				"given": "Zhen"
+			},
+			{
+				"family": "Zheng",
+				"given": "Zhenjing"
+			},
+			{
+				"family": "Huang",
+				"given": "Ziyang"
+			},
+			{
+				"family": "Zhu",
+				"given": "Siying"
+			},
+			{
+				"family": "Yu",
+				"given": "Zhongzhong"
+			},
+			{
+				"family": "Kwok",
+				"given": "James T."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					10,
+					4
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/CUV4E2JR",
+		"type": "article",
+		"abstract": "Large language models (LLMs) are being applied to time series forecasting. But are language models actually useful for time series? In a series of ablation studies on three recent and popular LLM-based time series forecasting methods, we find that removing the LLM component or replacing it with a basic attention layer does not degrade forecasting performance -- in most cases, the results even improve! We also find that despite their significant computational cost, pretrained LLMs do no better than models trained from scratch, do not represent the sequential dependencies in time series, and do not assist in few-shot settings. Additionally, we explore time series encoders and find that patching and attention structures perform similarly to LLM-based forecasters.",
+		"DOI": "10.48550/arXiv.2406.16964",
+		"note": "arXiv:2406.16964 [cs]",
+		"number": "arXiv:2406.16964",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Are Language Models Actually Useful for Time Series Forecasting?",
+		"URL": "http://arxiv.org/abs/2406.16964",
+		"author": [
+			{
+				"family": "Tan",
+				"given": "Mingtian"
+			},
+			{
+				"family": "Merrill",
+				"given": "Mike A."
+			},
+			{
+				"family": "Gupta",
+				"given": "Vinayak"
+			},
+			{
+				"family": "Althoff",
+				"given": "Tim"
+			},
+			{
+				"family": "Hartvigsen",
+				"given": "Thomas"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					10,
+					26
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/EJ4NFDW8",
+		"type": "article",
+		"abstract": "Time series forecasting is crucial for applications across multiple domains and various scenarios. Although Transformer models have dramatically advanced the landscape of forecasting, their effectiveness remains debated. Recent findings have indicated that simpler linear models might outperform complex Transformer-based approaches, highlighting the potential for more streamlined architectures. In this paper, we shift the focus from evaluating the overall Transformer architecture to specifically examining the effectiveness of self-attention for time series forecasting. To this end, we introduce a new architecture, Cross-Attention-only Time Series transformer (CATS), that rethinks the traditional Transformer framework by eliminating self-attention and leveraging cross-attention mechanisms instead. By establishing future horizon-dependent parameters as queries and enhanced parameter sharing, our model not only improves long-term forecasting accuracy but also reduces the number of parameters and memory usage. Extensive experiment across various datasets demonstrates that our model achieves superior performance with the lowest mean squared error and uses fewer parameters compared to existing models. The implementation of our model is available at: https://github.com/dongbeank/CATS.",
+		"DOI": "10.48550/arXiv.2405.16877",
+		"note": "arXiv:2405.16877 [cs]",
+		"number": "arXiv:2405.16877",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Are Self-Attentions Effective for Time Series Forecasting?",
+		"URL": "http://arxiv.org/abs/2405.16877",
+		"author": [
+			{
+				"family": "Kim",
+				"given": "Dongbin"
+			},
+			{
+				"family": "Park",
+				"given": "Jinseong"
+			},
+			{
+				"family": "Lee",
+				"given": "Jaewook"
+			},
+			{
+				"family": "Kim",
+				"given": "Hoki"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					12,
+					23
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/9BDEU2FN",
+		"type": "article",
+		"abstract": "Time-Series Foundation Models (TSFMs) are rapidly transitioning from research prototypes to core components of critical decision-making systems, driven by their impressive zero-shot forecasting capabilities. However, as their deployment surges, a critical blind spot remains: their fragility under adversarial attacks. This lack of scrutiny poses severe risks, particularly as TSFMs enter high-stakes environments vulnerable to manipulation. We present a systematic, diagnostic study arguing that for TSFMs, robustness is not merely a secondary metric but a prerequisite for trustworthy deployment comparable to accuracy. Our evaluation framework, explicitly tailored to the unique constraints of time series, incorporates normalized, sparsity-aware perturbation budgets and unified scale-invariant metrics across white-box and black-box settings. Across six representative TSFMs, we demonstrate that current architectures are alarmingly brittle: even small perturbations can reliably steer forecasts toward specific failure modes, such as trend flips and malicious drifts. We uncover TSFM-specific vulnerability patterns, including horizon-proximal brittleness, increased susceptibility with longer context windows, and weak cross-model transfer that points to model-specific failure modes rather than generic distortions. Finally, we show that simple adversarial fine-tuning offers a cost-effective path to substantial robustness gains, even with out-of-domain data. This work bridges the gap between TSFM capabilities and safety constraints, offering essential guidance for hardening the next generation of forecasting systems.",
+		"DOI": "10.48550/arXiv.2505.19397",
+		"note": "arXiv:2505.19397 [cs]",
+		"number": "arXiv:2505.19397",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Are Time-Series Foundation Models Deployment-Ready? A Systematic Study of Adversarial Robustness Across Domains",
+		"title-short": "Are Time-Series Foundation Models Deployment-Ready?",
+		"URL": "http://arxiv.org/abs/2505.19397",
+		"author": [
+			{
+				"family": "Zhang",
+				"given": "Jiawen"
+			},
+			{
+				"family": "Zhang",
+				"given": "Zhenwei"
+			},
+			{
+				"family": "Zheng",
+				"given": "Shun"
+			},
+			{
+				"family": "Wen",
+				"given": "Xumeng"
+			},
+			{
+				"family": "Li",
+				"given": "Jia"
+			},
+			{
+				"family": "Bian",
+				"given": "Jiang"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					12,
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/94ASDJGV",
+		"type": "article",
+		"abstract": "Recently, there has been a surge of Transformer-based solutions for the long-term time series forecasting (LTSF) task. Despite the growing performance over the past few years, we question the validity of this line of research in this work. Specifically, Transformers is arguably the most successful solution to extract the semantic correlations among the elements in a long sequence. However, in time series modeling, we are to extract the temporal relations in an ordered set of continuous points. While employing positional encoding and using tokens to embed sub-series in Transformers facilitate preserving some ordering information, the nature of the \\emph{permutation-invariant} self-attention mechanism inevitably results in temporal information loss. To validate our claim, we introduce a set of embarrassingly simple one-layer linear models named LTSF-Linear for comparison. Experimental results on nine real-life datasets show that LTSF-Linear surprisingly outperforms existing sophisticated Transformer-based LTSF models in all cases, and often by a large margin. Moreover, we conduct comprehensive empirical studies to explore the impacts of various design elements of LTSF models on their temporal relation extraction capability. We hope this surprising finding opens up new research directions for the LTSF task. We also advocate revisiting the validity of Transformer-based solutions for other time series analysis tasks (e.g., anomaly detection) in the future. Code is available at: \\url{https://github.com/cure-lab/LTSF-Linear}.",
+		"DOI": "10.48550/arXiv.2205.13504",
+		"note": "arXiv:2205.13504 [cs]",
+		"number": "arXiv:2205.13504",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Are Transformers Effective for Time Series Forecasting?",
+		"URL": "http://arxiv.org/abs/2205.13504",
+		"author": [
+			{
+				"family": "Zeng",
+				"given": "Ailing"
+			},
+			{
+				"family": "Chen",
+				"given": "Muxi"
+			},
+			{
+				"family": "Zhang",
+				"given": "Lei"
+			},
+			{
+				"family": "Xu",
+				"given": "Qiang"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					8,
+					17
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/MC66A5YP",
+		"type": "article",
+		"abstract": "Extending the forecasting time is a critical demand for real applications, such as extreme weather early warning and long-term energy consumption planning. This paper studies the long-term forecasting problem of time series. Prior Transformer-based models adopt various self-attention mechanisms to discover the long-range dependencies. However, intricate temporal patterns of the long-term future prohibit the model from finding reliable dependencies. Also, Transformers have to adopt the sparse versions of point-wise self-attentions for long series efficiency, resulting in the information utilization bottleneck. Going beyond Transformers, we design Autoformer as a novel decomposition architecture with an Auto-Correlation mechanism. We break with the pre-processing convention of series decomposition and renovate it as a basic inner block of deep models. This design empowers Autoformer with progressive decomposition capacities for complex time series. Further, inspired by the stochastic process theory, we design the Auto-Correlation mechanism based on the series periodicity, which conducts the dependencies discovery and representation aggregation at the sub-series level. Auto-Correlation outperforms self-attention in both efficiency and accuracy. In long-term forecasting, Autoformer yields state-of-the-art accuracy, with a 38% relative improvement on six benchmarks, covering five practical applications: energy, traffic, economics, weather and disease. Code is available at this repository: \\url{https://github.com/thuml/Autoformer}.",
+		"DOI": "10.48550/arXiv.2106.13008",
+		"note": "arXiv:2106.13008 [cs]",
+		"number": "arXiv:2106.13008",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+		"title-short": "Autoformer",
+		"URL": "http://arxiv.org/abs/2106.13008",
+		"author": [
+			{
+				"family": "Wu",
+				"given": "Haixu"
+			},
+			{
+				"family": "Xu",
+				"given": "Jiehui"
+			},
+			{
+				"family": "Wang",
+				"given": "Jianmin"
+			},
+			{
+				"family": "Long",
+				"given": "Mingsheng"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2022",
+					1,
+					7
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/4STDCB6S",
+		"type": "article",
+		"abstract": "Foundation models of time series have not been fully developed due to the limited availability of time series corpora and the underexploration of scalable pre-training. Based on the similar sequential formulation of time series and natural language, increasing research demonstrates the feasibility of leveraging large language models (LLM) for time series. Nevertheless, the inherent autoregressive property and decoder-only architecture of LLMs have not been fully considered, resulting in insufficient utilization of LLM abilities. To fully revitalize the general-purpose token transition and multi-step generation capability of large language models, we propose AutoTimes to repurpose LLMs as autoregressive time series forecasters, which projects time series into the embedding space of language tokens and autoregressively generates future predictions with arbitrary lengths. Compatible with any decoder-only LLMs, the consequent forecaster exhibits the flexibility of the lookback length and scalability with larger LLMs. Further, we formulate time series as prompts, extending the context for prediction beyond the lookback window, termed in-context forecasting. By introducing LLM-embedded textual timestamps, AutoTimes can utilize chronological information to align multivariate time series. Empirically, AutoTimes achieves state-of-the-art with 0.1% trainable parameters and over $5\\times$ training/inference speedup compared to advanced LLM-based forecasters. Code is available at this repository: https://github.com/thuml/AutoTimes.",
+		"DOI": "10.48550/arXiv.2402.02370",
+		"note": "arXiv:2402.02370 [cs]",
+		"number": "arXiv:2402.02370",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "AutoTimes: Autoregressive Time Series Forecasters via Large Language Models",
+		"title-short": "AutoTimes",
+		"URL": "http://arxiv.org/abs/2402.02370",
+		"author": [
+			{
+				"family": "Liu",
+				"given": "Yong"
+			},
+			{
+				"family": "Qin",
+				"given": "Guo"
+			},
+			{
+				"family": "Huang",
+				"given": "Xiangdong"
+			},
+			{
+				"family": "Wang",
+				"given": "Jianmin"
+			},
+			{
+				"family": "Long",
+				"given": "Mingsheng"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					10,
+					31
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/3VIVD46B",
+		"type": "article",
+		"abstract": "We introduce Chronos, a simple yet effective framework for pretrained probabilistic time series models. Chronos tokenizes time series values using scaling and quantization into a fixed vocabulary and trains existing transformer-based language model architectures on these tokenized time series via the cross-entropy loss. We pretrained Chronos models based on the T5 family (ranging from 20M to 710M parameters) on a large collection of publicly available datasets, complemented by a synthetic dataset that we generated via Gaussian processes to improve generalization. In a comprehensive benchmark consisting of 42 datasets, and comprising both classical local models and deep learning methods, we show that Chronos models: (a) significantly outperform other methods on datasets that were part of the training corpus; and (b) have comparable and occasionally superior zero-shot performance on new datasets, relative to methods that were trained specifically on them. Our results demonstrate that Chronos models can leverage time series data from diverse domains to improve zero-shot accuracy on unseen forecasting tasks, positioning pretrained models as a viable tool to greatly simplify forecasting pipelines.",
+		"DOI": "10.48550/arXiv.2403.07815",
+		"note": "arXiv:2403.07815 [cs]",
+		"number": "arXiv:2403.07815",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Chronos: Learning the Language of Time Series",
+		"title-short": "Chronos",
+		"URL": "http://arxiv.org/abs/2403.07815",
+		"author": [
+			{
+				"family": "Ansari",
+				"given": "Abdul Fatir"
+			},
+			{
+				"family": "Stella",
+				"given": "Lorenzo"
+			},
+			{
+				"family": "Turkmen",
+				"given": "Caner"
+			},
+			{
+				"family": "Zhang",
+				"given": "Xiyuan"
+			},
+			{
+				"family": "Mercado",
+				"given": "Pedro"
+			},
+			{
+				"family": "Shen",
+				"given": "Huibin"
+			},
+			{
+				"family": "Shchur",
+				"given": "Oleksandr"
+			},
+			{
+				"family": "Rangapuram",
+				"given": "Syama Sundar"
+			},
+			{
+				"family": "Arango",
+				"given": "Sebastian Pineda"
+			},
+			{
+				"family": "Kapoor",
+				"given": "Shubham"
+			},
+			{
+				"family": "Zschiegner",
+				"given": "Jasper"
+			},
+			{
+				"family": "Maddix",
+				"given": "Danielle C."
+			},
+			{
+				"family": "Wang",
+				"given": "Hao"
+			},
+			{
+				"family": "Mahoney",
+				"given": "Michael W."
+			},
+			{
+				"family": "Torkkola",
+				"given": "Kari"
+			},
+			{
+				"family": "Wilson",
+				"given": "Andrew Gordon"
+			},
+			{
+				"family": "Bohlke-Schneider",
+				"given": "Michael"
+			},
+			{
+				"family": "Wang",
+				"given": "Yuyang"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					11,
+					4
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/LEB6LC46",
+		"type": "article",
+		"abstract": "Transformer-based foundation models have emerged as a dominant paradigm in time series analysis, offering unprecedented capabilities in tasks such as forecasting, anomaly detection, classification, trend analysis and many more time series analytical tasks. This survey provides a comprehensive overview of the current state of the art pre-trained foundation models, introducing a novel taxonomy to categorize them across several dimensions. Specifically, we classify models by their architecture design, distinguishing between those leveraging patch-based representations and those operating directly on raw sequences. The taxonomy further includes whether the models provide probabilistic or deterministic predictions, and whether they are designed to work with univariate time series or can handle multivariate time series out of the box. Additionally, the taxonomy encompasses model scale and complexity, highlighting differences between lightweight architectures and large-scale foundation models. A unique aspect of this survey is its categorization by the type of objective function employed during training phase. By synthesizing these perspectives, this survey serves as a resource for researchers and practitioners, providing insights into current trends and identifying promising directions for future research in transformer-based time series modeling.",
+		"DOI": "10.48550/arXiv.2504.04011",
+		"note": "arXiv:2504.04011 [cs]",
+		"number": "arXiv:2504.04011",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Foundation Models for Time Series: A Survey",
+		"title-short": "Foundation Models for Time Series",
+		"URL": "http://arxiv.org/abs/2504.04011",
+		"author": [
+			{
+				"family": "Kottapalli",
+				"given": "Siva Rama Krishna"
+			},
+			{
+				"family": "Hubli",
+				"given": "Karthik"
+			},
+			{
+				"family": "Chandrashekhara",
+				"given": "Sandeep"
+			},
+			{
+				"family": "Jain",
+				"given": "Garima"
+			},
+			{
+				"family": "Hubli",
+				"given": "Sunayana"
+			},
+			{
+				"family": "Botla",
+				"given": "Gayathri"
+			},
+			{
+				"family": "Doddaiah",
+				"given": "Ramesh"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					4,
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/9IHQBYXE",
+		"type": "article",
+		"abstract": "Time series foundation models excel in zero-shot forecasting, handling diverse tasks without explicit training. However, the advancement of these models has been hindered by the lack of comprehensive benchmarks. To address this gap, we introduce the General Time Series Forecasting Model Evaluation, GIFT-Eval, a pioneering benchmark aimed at promoting evaluation across diverse datasets. GIFT-Eval encompasses 23 datasets over 144,000 time series and 177 million data points, spanning seven domains, 10 frequencies, multivariate inputs, and prediction lengths ranging from short to long-term forecasts. To facilitate the effective pretraining and evaluation of foundation models, we also provide a non-leaking pretraining dataset containing approximately 230 billion data points. Additionally, we provide a comprehensive analysis of 17 baselines, which includes statistical models, deep learning models, and foundation models. We discuss each model in the context of various benchmark characteristics and offer a qualitative analysis that spans both deep learning and foundation models. We believe the insights from this analysis, along with access to this new standard zero-shot time series forecasting benchmark, will guide future developments in time series foundation models. Code, data, and the leaderboard can be found at https://github.com/SalesforceAIResearch/gift-eval .",
+		"DOI": "10.48550/arXiv.2410.10393",
+		"note": "arXiv:2410.10393 [cs]",
+		"number": "arXiv:2410.10393",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+		"title-short": "GIFT-Eval",
+		"URL": "http://arxiv.org/abs/2410.10393",
+		"author": [
+			{
+				"family": "Aksu",
+				"given": "Taha"
+			},
+			{
+				"family": "Woo",
+				"given": "Gerald"
+			},
+			{
+				"family": "Liu",
+				"given": "Juncheng"
+			},
+			{
+				"family": "Liu",
+				"given": "Xu"
+			},
+			{
+				"family": "Liu",
+				"given": "Chenghao"
+			},
+			{
+				"family": "Savarese",
+				"given": "Silvio"
+			},
+			{
+				"family": "Xiong",
+				"given": "Caiming"
+			},
+			{
+				"family": "Sahoo",
+				"given": "Doyen"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					11,
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/AKUYR3US",
+		"type": "webpage",
+		"abstract": "Large pre-trained models excel in zero/few-shot learning for language and vision tasks but face challenges in multivariate time series (TS) forecasting due to diverse data characteristics. Consequently, recent research efforts have focused on developing pre-trained TS forecasting models. These models, whether built from scratch or adapted from large language models (LLMs), excel in zero/few-shot forecasting tasks. However, they are limited by slow performance, high computational demands, and neglect of cross-channel and exogenous correlations. To address this, we introduce Tiny Time Mixers (TTM), a compact model (starting from 1M parameters) with effective transfer learning capabilities, trained exclusively on public TS datasets. TTM, based on the light-weight TSMixer architecture, incorporates innovations like adaptive patching, diverse resolution sampling, and resolution prefix tuning to handle pre-training on varied dataset resolutions with minimal model capacity. Additionally, it employs multi-level modeling to capture channel correlations and infuse exogenous signals during fine-tuning. TTM outperforms existing popular benchmarks in zero/few-shot forecasting by (4-40%), while reducing computational requirements significantly. Moreover, TTMs are lightweight and can be executed even on CPU-only machines, enhancing usability and fostering wider adoption in resource-constrained environments. The model weights for reproducibility and research use are available at https://huggingface.co/ibm/ttm-research-r2/, while enterprise-use weights under the Apache license can be accessed as follows: the initial TTM-Q variant at https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1, and the latest variants (TTM-B, TTM-E, TTM-A) weights are available at https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+		"title-short": "Tiny Time Mixers (TTMs)",
+		"URL": "https://arxiv.org/abs/2401.03955v8",
+		"author": [
+			{
+				"family": "Ekambaram",
+				"given": "Vijay"
+			},
+			{
+				"family": "Jati",
+				"given": "Arindam"
+			},
+			{
+				"family": "Dayama",
+				"given": "Pankaj"
+			},
+			{
+				"family": "Mukherjee",
+				"given": "Sumanta"
+			},
+			{
+				"family": "Nguyen",
+				"given": "Nam H."
+			},
+			{
+				"family": "Gifford",
+				"given": "Wesley M."
+			},
+			{
+				"family": "Reddy",
+				"given": "Chandra"
+			},
+			{
+				"family": "Kalagnanam",
+				"given": "Jayant"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					1,
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/U3U5EZYJ",
+		"type": "webpage",
+		"abstract": "Time series analysis stands as a focal point within the data mining community, serving as a cornerstone for extracting valuable insights crucial to a myriad of real-world applications. Recent advances in Foundation Models (FMs) have fundamentally reshaped the paradigm of model design for time series analysis, boosting various downstream tasks in practice. These innovative approaches often leverage pre-trained or fine-tuned FMs to harness generalized knowledge tailored for time series analysis. This survey aims to furnish a comprehensive and up-to-date overview of FMs for time series analysis. While prior surveys have predominantly focused on either application or pipeline aspects of FMs in time series analysis, they have often lacked an in-depth understanding of the underlying mechanisms that elucidate why and how FMs benefit time series analysis. To address this gap, our survey adopts a methodology-centric classification, delineating various pivotal elements of time-series FMs, including model architectures, pre-training techniques, adaptation methods, and data modalities. Overall, this survey serves to consolidate the latest advancements in FMs pertinent to time series analysis, accentuating their theoretical underpinnings, recent strides in development, and avenues for future exploration.",
+		"container-title": "arXiv.org",
+		"DOI": "10.1145/3637528.3671451",
+		"language": "en",
+		"note": "DOI: 10.1145/3637528.3671451",
+		"title": "Foundation Models for Time Series Analysis: A Tutorial and Survey",
+		"title-short": "Foundation Models for Time Series Analysis",
+		"URL": "https://arxiv.org/abs/2403.14735v3",
+		"author": [
+			{
+				"family": "Liang",
+				"given": "Yuxuan"
+			},
+			{
+				"family": "Wen",
+				"given": "Haomin"
+			},
+			{
+				"family": "Nie",
+				"given": "Yuqi"
+			},
+			{
+				"family": "Jiang",
+				"given": "Yushan"
+			},
+			{
+				"family": "Jin",
+				"given": "Ming"
+			},
+			{
+				"family": "Song",
+				"given": "Dongjin"
+			},
+			{
+				"family": "Pan",
+				"given": "Shirui"
+			},
+			{
+				"family": "Wen",
+				"given": "Qingsong"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					3,
+					21
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/XX8NX46S",
+		"type": "webpage",
+		"abstract": "We introduce Toto, a time series forecasting foundation model with 151 million parameters. Toto uses a modern decoder-only architecture coupled with architectural innovations designed to account for specific challenges found in multivariate observability time series data. Toto's pre-training corpus is a mixture of observability data, open datasets, and synthetic data, and is 4-10$\\times$ larger than those of leading time series foundation models. Additionally, we introduce BOOM, a large-scale benchmark consisting of 350 million observations across 2,807 real-world time series. For both Toto and BOOM, we source observability data exclusively from Datadog's own telemetry and internal observability metrics. Extensive evaluations demonstrate that Toto achieves state-of-the-art performance on both BOOM and on established general purpose time series forecasting benchmarks. Toto's model weights, inference code, and evaluation scripts, as well as BOOM's data and evaluation code, are all available as open source under the Apache 2.0 License available at https://huggingface.co/Datadog/Toto-Open-Base-1.0 and https://github.com/DataDog/toto.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "This Time is Different: An Observability Perspective on Time Series Foundation Models",
+		"title-short": "This Time is Different",
+		"URL": "https://arxiv.org/abs/2505.14766v2",
+		"author": [
+			{
+				"family": "Cohen",
+				"given": "Ben"
+			},
+			{
+				"family": "Khwaja",
+				"given": "Emaad"
+			},
+			{
+				"family": "Doubli",
+				"given": "Youssef"
+			},
+			{
+				"family": "Lemaachi",
+				"given": "Salahidine"
+			},
+			{
+				"family": "Lettieri",
+				"given": "Chris"
+			},
+			{
+				"family": "Masson",
+				"given": "Charles"
+			},
+			{
+				"family": "Miccinilli",
+				"given": "Hugo"
+			},
+			{
+				"family": "Ramé",
+				"given": "Elise"
+			},
+			{
+				"family": "Ren",
+				"given": "Qiqi"
+			},
+			{
+				"family": "Rostamizadeh",
+				"given": "Afshin"
+			},
+			{
+				"family": "Terrail",
+				"given": "Jean Ogier",
+				"dropping-particle": "du"
+			},
+			{
+				"family": "Toon",
+				"given": "Anna-Monica"
+			},
+			{
+				"family": "Wang",
+				"given": "Kan"
+			},
+			{
+				"family": "Xie",
+				"given": "Stephan"
+			},
+			{
+				"family": "Xu",
+				"given": "Zongzhe"
+			},
+			{
+				"family": "Zhukova",
+				"given": "Viktoriya"
+			},
+			{
+				"family": "Asker",
+				"given": "David"
+			},
+			{
+				"family": "Talwalkar",
+				"given": "Ameet"
+			},
+			{
+				"family": "Abou-Amal",
+				"given": "Othmane"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					5,
+					20
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/RYBIKQM6",
+		"type": "webpage",
+		"abstract": "Over the past years, foundation models have caused a paradigm shift in machine learning due to their unprecedented capabilities for zero-shot and few-shot generalization. However, despite the success of foundation models in modalities such as natural language processing and computer vision, the development of foundation models for time series forecasting has lagged behind. We present Lag-Llama, a general-purpose foundation model for univariate probabilistic time series forecasting based on a decoder-only transformer architecture that uses lags as covariates. Lag-Llama is pretrained on a large corpus of diverse time series data from several domains, and demonstrates strong zero-shot generalization capabilities compared to a wide range of forecasting models on downstream datasets across domains. Moreover, when fine-tuned on relatively small fractions of such previously unseen datasets, Lag-Llama achieves state-of-the-art performance, outperforming prior deep learning approaches, emerging as the best general-purpose model on average. Lag-Llama serves as a strong contender to the current state-of-art in time series forecasting and paves the way for future advancements in foundation models tailored to time series data.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecasting",
+		"title-short": "Lag-Llama",
+		"URL": "https://arxiv.org/abs/2310.08278v3",
+		"author": [
+			{
+				"family": "Rasul",
+				"given": "Kashif"
+			},
+			{
+				"family": "Ashok",
+				"given": "Arjun"
+			},
+			{
+				"family": "Williams",
+				"given": "Andrew Robert"
+			},
+			{
+				"family": "Ghonia",
+				"given": "Hena"
+			},
+			{
+				"family": "Bhagwatkar",
+				"given": "Rishika"
+			},
+			{
+				"family": "Khorasani",
+				"given": "Arian"
+			},
+			{
+				"family": "Bayazi",
+				"given": "Mohammad Javad Darvishi"
+			},
+			{
+				"family": "Adamopoulos",
+				"given": "George"
+			},
+			{
+				"family": "Riachi",
+				"given": "Roland"
+			},
+			{
+				"family": "Hassen",
+				"given": "Nadhir"
+			},
+			{
+				"family": "Biloš",
+				"given": "Marin"
+			},
+			{
+				"family": "Garg",
+				"given": "Sahil"
+			},
+			{
+				"family": "Schneider",
+				"given": "Anderson"
+			},
+			{
+				"family": "Chapados",
+				"given": "Nicolas"
+			},
+			{
+				"family": "Drouin",
+				"given": "Alexandre"
+			},
+			{
+				"family": "Zantedeschi",
+				"given": "Valentina"
+			},
+			{
+				"family": "Nevmyvaka",
+				"given": "Yuriy"
+			},
+			{
+				"family": "Rish",
+				"given": "Irina"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2023",
+					10,
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/JCHXF2PY",
+		"type": "webpage",
+		"abstract": "It is challenging to scale time series forecasting models such that they forecast accurately for multiple distinct domains and datasets, all with potentially different underlying collection procedures (e.g., sample resolution), patterns (e.g., periodicity), and prediction requirements (e.g., reconstruction vs. forecasting). We call this general task universal forecasting. Existing methods usually assume that input data is regularly sampled, and they forecast to pre-determined horizons, resulting in failure to generalise outside of the scope of their training. We propose the DAM - a neural model that takes randomly sampled histories and outputs an adjustable basis composition as a continuous function of time for forecasting to non-fixed horizons. It involves three key components: (1) a flexible approach for using randomly sampled histories from a long-tail distribution, that enables an efficient global perspective of the underlying temporal dynamics while retaining focus on the recent history; (2) a transformer backbone that is trained on these actively sampled histories to produce, as representational output, (3) the basis coefficients of a continuous function of time. We show that a single univariate DAM, trained on 25 time series datasets, either outperformed or closely matched existing SoTA models at multivariate long-term forecasting across 18 datasets, including 8 held-out for zero-shot transfer, even though these models were trained to specialise for each dataset-horizon combination. This single DAM excels at zero-shot transfer and very-long-term forecasting, performs well at imputation, is interpretable via basis function composition and attention, can be tuned for different inference-cost requirements, is robust to missing and irregularly sampled data {by design}.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "DAM: Towards A Foundation Model for Time Series Forecasting",
+		"title-short": "DAM",
+		"URL": "https://arxiv.org/abs/2407.17880v1",
+		"author": [
+			{
+				"family": "Darlow",
+				"given": "Luke"
+			},
+			{
+				"family": "Deng",
+				"given": "Qiwen"
+			},
+			{
+				"family": "Hassan",
+				"given": "Ahmed"
+			},
+			{
+				"family": "Asenov",
+				"given": "Martin"
+			},
+			{
+				"family": "Singh",
+				"given": "Rajkarn"
+			},
+			{
+				"family": "Joosen",
+				"given": "Artjom"
+			},
+			{
+				"family": "Barker",
+				"given": "Adam"
+			},
+			{
+				"family": "Storkey",
+				"given": "Amos"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					7,
+					25
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/VNLS4N67",
+		"type": "webpage",
+		"abstract": "Time series foundation models have demonstrated strong performance in zero-shot learning, making them well-suited for predicting rapidly evolving patterns in real-world applications where relevant training data are scarce. However, most of these models rely on the Transformer architecture, which incurs quadratic complexity as input length increases. To address this, we introduce TSMamba, a linear-complexity foundation model for time series forecasting built on the Mamba architecture. The model captures temporal dependencies through both forward and backward Mamba encoders, achieving high prediction accuracy. To reduce reliance on large datasets and lower training costs, TSMamba employs a two-stage transfer learning process that leverages pretrained Mamba LLMs, allowing effective time series modeling with a moderate training set. In the first stage, the forward and backward backbones are optimized via patch-wise autoregressive prediction; in the second stage, the model trains a prediction head and refines other components for long-term forecasting. While the backbone assumes channel independence to manage varying channel numbers across datasets, a channel-wise compressed attention module is introduced to capture cross-channel dependencies during fine-tuning on specific multivariate datasets. Experiments show that TSMamba's zero-shot performance is comparable to state-of-the-art time series foundation models, despite using significantly less training data. It also achieves competitive or superior full-shot performance compared to task-specific prediction models. The code will be made publicly available.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "A Mamba Foundation Model for Time Series Forecasting",
+		"URL": "https://arxiv.org/abs/2411.02941v1",
+		"author": [
+			{
+				"family": "Ma",
+				"given": "Haoyu"
+			},
+			{
+				"family": "Chen",
+				"given": "Yushu"
+			},
+			{
+				"family": "Zhao",
+				"given": "Wenlai"
+			},
+			{
+				"family": "Yang",
+				"given": "Jinzhe"
+			},
+			{
+				"family": "Ji",
+				"given": "Yingsheng"
+			},
+			{
+				"family": "Xu",
+				"given": "Xinghua"
+			},
+			{
+				"family": "Liu",
+				"given": "Xiaozhu"
+			},
+			{
+				"family": "Jing",
+				"given": "Hao"
+			},
+			{
+				"family": "Liu",
+				"given": "Shengzhuo"
+			},
+			{
+				"family": "Yang",
+				"given": "Guangwen"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					11,
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/UCUUJA8C",
+		"type": "webpage",
+		"abstract": "Deep Learning has been successfully applied to many application domains, yet its advantages have been slow to emerge for time series forecasting. For example, in the well-known Makridakis (M) Competitions, hybrids of traditional statistical or machine learning techniques have only recently become the top performers. With the recent architectural advances in deep learning being applied to time series forecasting (e.g., encoder-decoders with attention, transformers, and graph neural networks), deep learning has begun to show significant advantages. Still, in the area of pandemic prediction, there remain challenges for deep learning models: the time series is not long enough for effective training, unawareness of accumulated scientific knowledge, and interpretability of the model. To this end, the development of foundation models (large deep learning models with extensive pre-training) allows models to understand patterns and acquire knowledge that can be applied to new related problems before extensive training data becomes available. Furthermore, there is a vast amount of knowledge available that deep learning models can tap into, including Knowledge Graphs and Large Language Models fine-tuned with scientific domain knowledge. There is ongoing research examining how to utilize or inject such knowledge into deep learning models. In this survey, several state-of-the-art modeling techniques are reviewed, and suggestions for further work are provided.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "A Survey of Deep Learning and Foundation Models for Time Series Forecasting",
+		"URL": "https://arxiv.org/abs/2401.13912v1",
+		"author": [
+			{
+				"family": "Miller",
+				"given": "John A."
+			},
+			{
+				"family": "Aldosari",
+				"given": "Mohammed"
+			},
+			{
+				"family": "Saeed",
+				"given": "Farah"
+			},
+			{
+				"family": "Barna",
+				"given": "Nasid Habib"
+			},
+			{
+				"family": "Rana",
+				"given": "Subas"
+			},
+			{
+				"family": "Arpinar",
+				"given": "I. Budak"
+			},
+			{
+				"family": "Liu",
+				"given": "Ninghao"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					1,
+					25
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/QG3MVTS3",
+		"type": "webpage",
+		"abstract": "Motivated by recent advances in large language models for Natural Language Processing (NLP), we design a time-series foundation model for forecasting whose out-of-the-box zero-shot performance on a variety of public datasets comes close to the accuracy of state-of-the-art supervised forecasting models for each individual dataset. Our model is based on pretraining a patched-decoder style attention model on a large time-series corpus, and can work well across different forecasting history lengths, prediction lengths and temporal granularities.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "A decoder-only foundation model for time-series forecasting",
+		"URL": "https://arxiv.org/abs/2310.10688v4",
+		"author": [
+			{
+				"family": "Das",
+				"given": "Abhimanyu"
+			},
+			{
+				"family": "Kong",
+				"given": "Weihao"
+			},
+			{
+				"family": "Sen",
+				"given": "Rajat"
+			},
+			{
+				"family": "Zhou",
+				"given": "Yichen"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2023",
+					10,
+					14
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/EJ3G2HDQ",
+		"type": "webpage",
+		"abstract": "Time Series Forecasting (TSF) is key functionality in numerous fields, such as financial investment, weather services, and energy management. Although increasingly capable TSF methods occur, many of them require domain-specific data collection and model training and do not generalize well when applied in other domains. Time Series Foundation Models (TSFMs) that are pre-trained on massive heterogeneous time series data aim to overcome these limitations. The prospects for generalizability have spurred the development of a new generation of TSFMs. This study proposes a benchmark, TSFM-Bench, to facilitate comprehensive and unified evaluation of TSFMs. TSFM-Bench covers a wide range of TSFMs, including those based on large language models and those pre-trained on time series data. TSFM-Bench supports multiple forecasting scenarios, including zero-shot, few-shot, and full-shot, enabling assessment across the full range of adaptation strategies. TSFM-Bench also provides a standardized experimental protocols for critical evaluation processes such as dataset splitting, loading, normalization, and few-shot sampling, facilitating consistency and fairness. We report on an extensive evaluation of TSFMs across a diverse range of datasets spanning multiple domains and exhibiting varied statistical characteristics. Specifically, we identify pros and cons and inherent limitations of existing TSFMs, and we propose potential directions for new model designs.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "TSFM-Bench: A Comprehensive and Unified Benchmark of Foundation Models for Time Series Forecasting",
+		"title-short": "TSFM-Bench",
+		"URL": "https://arxiv.org/abs/2410.11802v6",
+		"author": [
+			{
+				"family": "Li",
+				"given": "Zhe"
+			},
+			{
+				"family": "Qiu",
+				"given": "Xiangfei"
+			},
+			{
+				"family": "Chen",
+				"given": "Peng"
+			},
+			{
+				"family": "Wang",
+				"given": "Yihang"
+			},
+			{
+				"family": "Cheng",
+				"given": "Hanyin"
+			},
+			{
+				"family": "Shu",
+				"given": "Yang"
+			},
+			{
+				"family": "Hu",
+				"given": "Jilin"
+			},
+			{
+				"family": "Guo",
+				"given": "Chenjuan"
+			},
+			{
+				"family": "Zhou",
+				"given": "Aoying"
+			},
+			{
+				"family": "Jensen",
+				"given": "Christian S."
+			},
+			{
+				"family": "Yang",
+				"given": "Bin"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					10,
+					15
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/9TGPLUTE",
+		"type": "article",
+		"abstract": "Time series forecasting plays a crucial role in data mining, driving rapid advancements across numerous industries. With the emergence of large models, time series foundation models (TSFMs) have exhibited remarkable generalization capabilities, such as zero-shot learning, through large-scale pre-training. Meanwhile, Retrieval-Augmented Generation (RAG) methods have been widely employed to enhance the performance of foundation models on unseen data, allowing models to access to external knowledge. In this paper, we introduce TimeRAF, a Retrieval-Augmented Forecasting model that enhance zero-shot time series forecasting through retrieval-augmented techniques. We develop customized time series knowledge bases that are tailored to the specific forecasting tasks. TimeRAF employs an end-to-end learnable retriever to extract valuable information from the knowledge base. Additionally, we propose Channel Prompting for knowledge integration, which effectively extracts relevant information from the retrieved knowledge along the channel dimension. Extensive experiments demonstrate the effectiveness of our model, showing significant improvement across various domains and datasets.",
+		"DOI": "10.48550/arXiv.2412.20810",
+		"note": "arXiv:2412.20810 [cs]",
+		"number": "arXiv:2412.20810",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "TimeRAF: Retrieval-Augmented Foundation model for Zero-shot Time Series Forecasting",
+		"title-short": "TimeRAF",
+		"URL": "http://arxiv.org/abs/2412.20810",
+		"author": [
+			{
+				"family": "Zhang",
+				"given": "Huanyu"
+			},
+			{
+				"family": "Xu",
+				"given": "Chang"
+			},
+			{
+				"family": "Zhang",
+				"given": "Yi-Fan"
+			},
+			{
+				"family": "Zhang",
+				"given": "Zhang"
+			},
+			{
+				"family": "Wang",
+				"given": "Liang"
+			},
+			{
+				"family": "Bian",
+				"given": "Jiang"
+			},
+			{
+				"family": "Tan",
+				"given": "Tieniu"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					12,
+					30
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/QJZR6IEJ",
+		"type": "article",
+		"abstract": "Financial time series forecasting presents significant challenges due to complex nonlinear relationships, temporal dependencies, variable interdependencies and limited data availability, particularly for tasks involving low-frequency data, newly listed instruments, or emerging market assets. Time Series Foundation Models (TSFMs) offer a promising solution through pretraining on diverse time series corpora followed by task-specific adaptation. This study evaluates two TSFMs (Tiny Time Mixers (TTM) and Chronos) across three financial forecasting tasks: US 10-year Treasury yield changes, EUR/USD volatility, and equity spread prediction. Results demonstrate that TTM exhibits strong transferability. When fine-tuning both the pretrained version of TTM and an untrained model with the same architecture, the pretrained version achieved 25-50% better performance when fine-tuned on limited data and 15-30% improvements even when fine-tuned on lengthier datasets. Notably, TTM's zero-shot performance outperformed naive benchmarks in volatility forecasting and equity spread prediction, with the latter demonstrating that TSFMs can surpass traditional benchmark models without fine-tuning. The pretrained model consistently required 3-10 fewer years of data to achieve comparable performance levels compared to the untrained model, demonstrating significant sample-efficiency gains. However, while TTM outperformed naive baselines, traditional specialised models matched or exceeded its performance in two of three tasks, suggesting TSFMs prioritise breadth over task-specific optimisation. These findings indicate that TSFMs, though still nascent, offer substantial promise for financial forecasting-particularly in noisy, data-constrained tasks-but achieving competitive performance likely requires domain-specific pretraining and architectural refinements tailored to financial time series characteristics.",
+		"DOI": "10.48550/arXiv.2507.07296",
+		"note": "arXiv:2507.07296 [q-fin]",
+		"number": "arXiv:2507.07296",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Time Series Foundation Models for Multivariate Financial Time Series Forecasting",
+		"URL": "http://arxiv.org/abs/2507.07296",
+		"author": [
+			{
+				"family": "Marconi",
+				"given": "Ben A."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/MAIIJLNM",
+		"type": "article-journal",
+		"abstract": "Accurate household electricity short-term load forecasting (STLF) is key to future and sustainable energy systems. While various studies have analyzed statistical, machine learning, or deep learning approaches for household electricity STLF, recently proposed time series foundation models such as Chronos, TimesFM or Time-MoE promise a new approach for household electricity STLF. These models are trained on a vast amount of time series data and are able to forecast time series without explicit task-specific training (zero-shot learning). In this study, we benchmark the forecasting capabilities of time series foundation models compared to Trained-from-Scratch (TFS) Transformer-based approaches. Our results suggest that foundation models perform comparably to TFS Transformer models, while certain time series foundation models outperform all TFS models when the input size increases. At the same time, they require less effort, as they need no domain-specific training and only limited contextual data for inference.",
+		"container-title": "IEEE Access",
+		"DOI": "10.1109/ACCESS.2025.3648056",
+		"ISSN": "2169-3536",
+		"journalAbbreviation": "IEEE Access",
+		"note": "arXiv:2410.09487 [cs]",
+		"page": "218141-218153",
+		"source": "arXiv.org",
+		"title": "Benchmarking Time Series Foundation Models for Short-Term Household Electricity Load Forecasting",
+		"URL": "http://arxiv.org/abs/2410.09487",
+		"volume": "13",
+		"author": [
+			{
+				"family": "Meyer",
+				"given": "Marcel"
+			},
+			{
+				"family": "Zapata",
+				"given": "David"
+			},
+			{
+				"family": "Kaltenpoth",
+				"given": "Sascha"
+			},
+			{
+				"family": "Müller",
+				"given": "Oliver"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025"
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/TDJ237NN",
+		"type": "article",
+		"abstract": "We introduce MOMENT, a family of open-source foundation models for general-purpose time series analysis. Pre-training large models on time series data is challenging due to (1) the absence of a large and cohesive public time series repository, and (2) diverse time series characteristics which make multi-dataset training onerous. Additionally, (3) experimental benchmarks to evaluate these models, especially in scenarios with limited resources, time, and supervision, are still in their nascent stages. To address these challenges, we compile a large and diverse collection of public time series, called the Time series Pile, and systematically tackle time series-specific challenges to unlock large-scale multi-dataset pre-training. Finally, we build on recent work to design a benchmark to evaluate time series foundation models on diverse tasks and datasets in limited supervision settings. Experiments on this benchmark demonstrate the effectiveness of our pre-trained models with minimal data and task-specific fine-tuning. Finally, we present several interesting empirical observations about large pre-trained time series models. Pre-trained models (AutonLab/MOMENT-1-large) and Time Series Pile (AutonLab/Timeseries-PILE) are available on Huggingface.",
+		"DOI": "10.48550/arXiv.2402.03885",
+		"note": "arXiv:2402.03885 [cs]",
+		"number": "arXiv:2402.03885",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "MOMENT: A Family of Open Time-series Foundation Models",
+		"title-short": "MOMENT",
+		"URL": "http://arxiv.org/abs/2402.03885",
+		"author": [
+			{
+				"family": "Goswami",
+				"given": "Mononito"
+			},
+			{
+				"family": "Szafer",
+				"given": "Konrad"
+			},
+			{
+				"family": "Choudhry",
+				"given": "Arjun"
+			},
+			{
+				"family": "Cai",
+				"given": "Yifu"
+			},
+			{
+				"family": "Li",
+				"given": "Shuo"
+			},
+			{
+				"family": "Dubrawski",
+				"given": "Artur"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					10,
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/ZAYWTJ8C",
+		"type": "article",
+		"abstract": "Time series forecasting holds significant importance in many real-world dynamic systems and has been extensively studied. Unlike natural language process (NLP) and computer vision (CV), where a single large model can tackle multiple tasks, models for time series forecasting are often specialized, necessitating distinct designs for different tasks and applications. While pre-trained foundation models have made impressive strides in NLP and CV, their development in time series domains has been constrained by data sparsity. Recent studies have revealed that large language models (LLMs) possess robust pattern recognition and reasoning abilities over complex sequences of tokens. However, the challenge remains in effectively aligning the modalities of time series data and natural language to leverage these capabilities. In this work, we present Time-LLM, a reprogramming framework to repurpose LLMs for general time series forecasting with the backbone language models kept intact. We begin by reprogramming the input time series with text prototypes before feeding it into the frozen LLM to align the two modalities. To augment the LLM's ability to reason with time series data, we propose Prompt-as-Prefix (PaP), which enriches the input context and directs the transformation of reprogrammed input patches. The transformed time series patches from the LLM are finally projected to obtain the forecasts. Our comprehensive evaluations demonstrate that Time-LLM is a powerful time series learner that outperforms state-of-the-art, specialized forecasting models. Moreover, Time-LLM excels in both few-shot and zero-shot learning scenarios.",
+		"DOI": "10.48550/arXiv.2310.01728",
+		"note": "arXiv:2310.01728 [cs]",
+		"number": "arXiv:2310.01728",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models",
+		"title-short": "Time-LLM",
+		"URL": "http://arxiv.org/abs/2310.01728",
+		"author": [
+			{
+				"family": "Jin",
+				"given": "Ming"
+			},
+			{
+				"family": "Wang",
+				"given": "Shiyu"
+			},
+			{
+				"family": "Ma",
+				"given": "Lintao"
+			},
+			{
+				"family": "Chu",
+				"given": "Zhixuan"
+			},
+			{
+				"family": "Zhang",
+				"given": "James Y."
+			},
+			{
+				"family": "Shi",
+				"given": "Xiaoming"
+			},
+			{
+				"family": "Chen",
+				"given": "Pin-Yu"
+			},
+			{
+				"family": "Liang",
+				"given": "Yuxuan"
+			},
+			{
+				"family": "Li",
+				"given": "Yuan-Fang"
+			},
+			{
+				"family": "Pan",
+				"given": "Shirui"
+			},
+			{
+				"family": "Wen",
+				"given": "Qingsong"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					1,
+					29
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/4J4WM5CU",
+		"type": "article",
+		"abstract": "The efficiency of business processes relies on business key performance indicators (Biz-KPIs), that can be negatively impacted by IT failures. Business and IT Observability (BizITObs) data fuses both Biz-KPIs and IT event channels together as multivariate time series data. Forecasting Biz-KPIs in advance can enhance efficiency and revenue through proactive corrective measures. However, BizITObs data generally exhibit both useful and noisy inter-channel interactions between Biz-KPIs and IT events that need to be effectively decoupled. This leads to suboptimal forecasting performance when existing multivariate forecasting models are employed. To address this, we introduce AutoMixer, a time-series Foundation Model (FM) approach, grounded on the novel technique of channel-compressed pretrain and finetune workflows. AutoMixer leverages an AutoEncoder for channel-compressed pretraining and integrates it with the advanced TSMixer model for multivariate time series forecasting. This fusion greatly enhances the potency of TSMixer for accurate forecasts and also generalizes well across several downstream tasks. Through detailed experiments and dashboard analytics, we show AutoMixer's capability to consistently improve the Biz-KPI's forecasting accuracy (by 11-15\\%) which directly translates to actionable business insights.",
+		"DOI": "10.48550/arXiv.2310.20280",
+		"note": "arXiv:2310.20280 [cs]",
+		"number": "arXiv:2310.20280",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data",
+		"URL": "http://arxiv.org/abs/2310.20280",
+		"author": [
+			{
+				"family": "Palaskar",
+				"given": "Santosh"
+			},
+			{
+				"family": "Ekambaram",
+				"given": "Vijay"
+			},
+			{
+				"family": "Jati",
+				"given": "Arindam"
+			},
+			{
+				"family": "Gantayat",
+				"given": "Neelamadhav"
+			},
+			{
+				"family": "Saha",
+				"given": "Avirup"
+			},
+			{
+				"family": "Nagar",
+				"given": "Seema"
+			},
+			{
+				"family": "Nguyen",
+				"given": "Nam H."
+			},
+			{
+				"family": "Dayama",
+				"given": "Pankaj"
+			},
+			{
+				"family": "Sindhgatta",
+				"given": "Renuka"
+			},
+			{
+				"family": "Mohapatra",
+				"given": "Prateeti"
+			},
+			{
+				"family": "Kumar",
+				"given": "Harshit"
+			},
+			{
+				"family": "Kalagnanam",
+				"given": "Jayant"
+			},
+			{
+				"family": "Hemachandra",
+				"given": "Nandyala"
+			},
+			{
+				"family": "Rangaraj",
+				"given": "Narayan"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2023",
+					11,
+					2
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/EYGQBFYR",
+		"type": "article",
+		"abstract": "Transformer-based architectures achieved breakthrough performance in natural language processing and computer vision, yet they remain inferior to simpler linear baselines in multivariate long-term forecasting. To better understand this phenomenon, we start by studying a toy linear forecasting problem for which we show that transformers are incapable of converging to their true solution despite their high expressive power. We further identify the attention of transformers as being responsible for this low generalization capacity. Building upon this insight, we propose a shallow lightweight transformer model that successfully escapes bad local minima when optimized with sharpness-aware optimization. We empirically demonstrate that this result extends to all commonly used real-world multivariate time series datasets. In particular, SAMformer surpasses current state-of-the-art methods and is on par with the biggest foundation model MOIRAI while having significantly fewer parameters. The code is available at https://github.com/romilbert/samformer.",
+		"DOI": "10.48550/arXiv.2402.10198",
+		"note": "arXiv:2402.10198 [cs]",
+		"number": "arXiv:2402.10198",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "SAMformer: Unlocking the Potential of Transformers in Time Series Forecasting with Sharpness-Aware Minimization and Channel-Wise Attention",
+		"title-short": "SAMformer",
+		"URL": "http://arxiv.org/abs/2402.10198",
+		"author": [
+			{
+				"family": "Ilbert",
+				"given": "Romain"
+			},
+			{
+				"family": "Odonnat",
+				"given": "Ambroise"
+			},
+			{
+				"family": "Feofanov",
+				"given": "Vasilii"
+			},
+			{
+				"family": "Virmaux",
+				"given": "Aladin"
+			},
+			{
+				"family": "Paolo",
+				"given": "Giuseppe"
+			},
+			{
+				"family": "Palpanas",
+				"given": "Themis"
+			},
+			{
+				"family": "Redko",
+				"given": "Ievgen"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					6,
+					3
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/YNWYG3ZC",
+		"type": "article",
+		"abstract": "The industry is rich in cases when we are required to make forecasting for large amounts of time series at once. However, we might be in a situation where we can not afford to train a separate model for each of them. Such issue in time series modeling remains without due attention. The remedy for this setting is the establishment of a foundation model. Such a model is expected to work in zero-shot and few-shot regimes. However, what should we take as a training dataset for such kind of model? Witnessing the benefits from the enrichment of NLP datasets with artificially-generated data, we might want to adopt their experience for time series. In contrast to natural language, the process of generation of synthetic time series data is even more favorable because it provides full control of series patterns, time horizons, and number of samples. In this work, we consider the essential question if it is advantageous to train a foundation model on synthetic data or it is better to utilize only a limited number of real-life examples. Our experiments are conducted only for regular time series and speak in favor of leveraging solely the real time series. Moreover, the choice of the proper source dataset strongly influences the performance during inference. When provided access even to a limited quantity of short time series data, employing it within a supervised framework yields more favorable results than training on a larger volume of synthetic data. The code for our experiments is publicly available on Github \\url{https://github.com/sb-ai-lab/synthesize_or_not}.",
+		"DOI": "10.48550/arXiv.2403.02534",
+		"note": "arXiv:2403.02534 [cs]",
+		"number": "arXiv:2403.02534",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Towards Foundation Time Series Model: To Synthesize Or Not To Synthesize?",
+		"title-short": "Towards Foundation Time Series Model",
+		"URL": "http://arxiv.org/abs/2403.02534",
+		"author": [
+			{
+				"family": "Kuvshinova",
+				"given": "Kseniia"
+			},
+			{
+				"family": "Tsymboi",
+				"given": "Olga"
+			},
+			{
+				"family": "Kostromina",
+				"given": "Alina"
+			},
+			{
+				"family": "Simakov",
+				"given": "Dmitry"
+			},
+			{
+				"family": "Kovtun",
+				"given": "Elizaveta"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					3,
+					4
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/M43BZ5XP",
+		"type": "article",
+		"abstract": "Learning time series foundation models has been shown to be a promising approach for zero-shot time series forecasting across diverse time series domains. Insofar as scaling has been a critical driver of performance of foundation models in other modalities such as language and vision, much recent work on time series foundation modeling has focused on scaling. This has resulted in time series foundation models with hundreds of millions of parameters that are, while performant, inefficient and expensive to use in practice. This paper describes a simple recipe for learning efficient foundation models for zero-shot time series forecasting that are orders of magnitude smaller. We show that large-scale transformers are not necessary: small hybrid models that interleave long convolution and linear RNN layers (in particular DeltaNet layers) can match the performance of larger transformer-based models while being more than a hundred times smaller. We also describe several data augmentation and inference strategies that further improve performance. This recipe results in Reverso, a family of efficient time series foundation models for zero-shot forecasting that significantly push the performance-efficiency Pareto frontier.",
+		"DOI": "10.48550/arXiv.2602.17634",
+		"note": "arXiv:2602.17634 [cs]",
+		"number": "arXiv:2602.17634",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Reverso: Efficient Time Series Foundation Models for Zero-shot Forecasting",
+		"title-short": "Reverso",
+		"URL": "http://arxiv.org/abs/2602.17634",
+		"author": [
+			{
+				"family": "Fu",
+				"given": "Xinghong"
+			},
+			{
+				"family": "Li",
+				"given": "Yanhong"
+			},
+			{
+				"family": "Papaioannou",
+				"given": "Georgios"
+			},
+			{
+				"family": "Kim",
+				"given": "Yoon"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					19
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/NP7AS48T",
+		"type": "article",
+		"abstract": "Time series foundation models (TSFMs) are revolutionizing the forecasting landscape from specific dataset modeling to generalizable task evaluation. However, we contend that existing benchmarks exhibit common limitations in four dimensions: constrained data composition dominated by reused legacy sources, compromised data integrity lacking rigorous quality assurance, misaligned task formulations detached from real-world contexts, and rigid analysis perspectives that obscure generalizable insights. To bridge these gaps, we introduce TIME, a next-generation task-centric benchmark comprising 50 fresh datasets and 98 forecasting tasks, tailored for strict zero-shot TSFM evaluation free from data leakage. Integrating large language models and human expertise, we establish a rigorous human-in-the-loop benchmark construction pipeline to ensure high data integrity and redefine task formulation by aligning forecasting configurations with real-world operational requirements and variate predictability. Furthermore, we propose a novel pattern-level evaluation perspective that moves beyond traditional dataset-level evaluations based on static meta labels. By leveraging structural time series features to characterize intrinsic temporal properties, this approach offers generalizable insights into model capabilities across diverse patterns. We evaluate 12 representative TSFMs and establish a multi-granular leaderboard to facilitate in-depth analysis and visualized inspection. The leaderboard is available at https://huggingface.co/spaces/Real-TSF/TIME-leaderboard.",
+		"DOI": "10.48550/arXiv.2602.12147",
+		"note": "arXiv:2602.12147 [cs]",
+		"number": "arXiv:2602.12147",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "It's TIME: Towards the Next Generation of Time Series Forecasting Benchmarks",
+		"title-short": "It's TIME",
+		"URL": "http://arxiv.org/abs/2602.12147",
+		"author": [
+			{
+				"family": "Qiao",
+				"given": "Zhongzheng"
+			},
+			{
+				"family": "Pan",
+				"given": "Sheng"
+			},
+			{
+				"family": "Wang",
+				"given": "Anni"
+			},
+			{
+				"family": "Zhukova",
+				"given": "Viktoriya"
+			},
+			{
+				"family": "Liu",
+				"given": "Yong"
+			},
+			{
+				"family": "Jiang",
+				"given": "Xudong"
+			},
+			{
+				"family": "Wen",
+				"given": "Qingsong"
+			},
+			{
+				"family": "Long",
+				"given": "Mingsheng"
+			},
+			{
+				"family": "Jin",
+				"given": "Ming"
+			},
+			{
+				"family": "Liu",
+				"given": "Chenghao"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/SNFU2B54",
+		"type": "paper-conference",
+		"abstract": "Transformers have gained popularity in time series forecasting for their ability to capture long-sequence interactions. However, their high memory and computing requirements pose a critical bottleneck for long-term forecasting. To address this, we propose TSMixer, a lightweight neural architecture exclusively composed of multi-layer perceptron (MLP) modules for multivariate forecasting and representation learning on patched time series. Inspired by MLP-Mixer's success in computer vision, we adapt it for time series, addressing challenges and introducing validated components for enhanced accuracy. This includes a novel design paradigm of attaching online reconciliation heads to the MLP-Mixer backbone, for explicitly modeling the time-series properties such as hierarchy and channel-correlations. We also propose a novel Hybrid channel modeling and infusion of a simple gating approach to effectively handle noisy channel interactions and generalization across diverse datasets. By incorporating these lightweight components, we significantly enhance the learning capability of simple MLP structures, outperforming complex Transformer models with minimal computing usage. Moreover, TSMixer's modular design enables compatibility with both supervised and masked self-supervised learning methods, making it a promising building block for time-series Foundation Models. TSMixer outperforms state-of-the-art MLP and Transformer models in forecasting by a considerable margin of 8-60%. It also outperforms the latest strong benchmarks of Patch-Transformer models (by 1-2%) with a significant reduction in memory and runtime (2-3X). The source code of our model is officially released as PatchTSMixer in the HuggingFace. Model: https://huggingface.co/docs/transformers/main/en/model_doc/patchtsmixer Examples: https://github.com/ibm/tsfm/#notebooks-links",
+		"container-title": "Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+		"DOI": "10.1145/3580305.3599533",
+		"note": "arXiv:2306.09364 [cs]",
+		"page": "459-469",
+		"source": "arXiv.org",
+		"title": "TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting",
+		"title-short": "TSMixer",
+		"URL": "http://arxiv.org/abs/2306.09364",
+		"author": [
+			{
+				"family": "Ekambaram",
+				"given": "Vijay"
+			},
+			{
+				"family": "Jati",
+				"given": "Arindam"
+			},
+			{
+				"family": "Nguyen",
+				"given": "Nam"
+			},
+			{
+				"family": "Sinthong",
+				"given": "Phanwadee"
+			},
+			{
+				"family": "Kalagnanam",
+				"given": "Jayant"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2023",
+					8,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/PUHMEFTD",
+		"type": "article",
+		"abstract": "We present TimeFound, an encoder-decoder transformer-based time series foundation model for out-of-the-box zero-shot forecasting. To handle time series data from various domains, TimeFound employs a multi-resolution patching strategy to capture complex temporal patterns at multiple scales. We pre-train our model with two sizes (200M and 710M parameters) on a large time-series corpus comprising both real-world and synthetic datasets. Over a collection of unseen datasets across diverse domains and forecasting horizons, our empirical evaluations suggest that TimeFound can achieve superior or competitive zero-shot forecasting performance, compared to state-of-the-art time series foundation models.",
+		"DOI": "10.48550/arXiv.2503.04118",
+		"note": "arXiv:2503.04118 [cs]",
+		"number": "arXiv:2503.04118",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "TimeFound: A Foundation Model for Time Series Forecasting",
+		"title-short": "TimeFound",
+		"URL": "http://arxiv.org/abs/2503.04118",
+		"author": [
+			{
+				"family": "Xiao",
+				"given": "Congxi"
+			},
+			{
+				"family": "Zhou",
+				"given": "Jingbo"
+			},
+			{
+				"family": "Xiao",
+				"given": "Yixiong"
+			},
+			{
+				"family": "Lu",
+				"given": "Xinjiang"
+			},
+			{
+				"family": "Zhang",
+				"given": "Le"
+			},
+			{
+				"family": "Xiong",
+				"given": "Hui"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					3,
+					6
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/E8W74ZL6",
+		"type": "article",
+		"abstract": "Time series foundation models (FMs) have emerged as a popular paradigm for zero-shot multi-domain forecasting. FMs are trained on numerous diverse datasets and claim to be effective forecasters across multiple different time series domains, including cloud data. In this work we investigate this claim, exploring the effectiveness of FMs on cloud data. We demonstrate that many well-known FMs fail to generate meaningful or accurate zero-shot forecasts in this setting. We support this claim empirically, showing that FMs are outperformed consistently by simple linear baselines. We also illustrate a number of interesting pathologies, including instances where FMs suddenly output seemingly erratic, random-looking forecasts. Our results suggest a widespread failure of FMs to model cloud data.",
+		"DOI": "10.48550/arXiv.2502.12944",
+		"note": "arXiv:2502.12944 [cs]",
+		"number": "arXiv:2502.12944",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Performance of Zero-Shot Time Series Foundation Models on Cloud Data",
+		"URL": "http://arxiv.org/abs/2502.12944",
+		"author": [
+			{
+				"family": "Toner",
+				"given": "William"
+			},
+			{
+				"family": "Lee",
+				"given": "Thomas L."
+			},
+			{
+				"family": "Joosen",
+				"given": "Artjom"
+			},
+			{
+				"family": "Singh",
+				"given": "Rajkarn"
+			},
+			{
+				"family": "Asenov",
+				"given": "Martin"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					5,
+					19
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/M34YUG9Q",
+		"type": "article",
+		"abstract": "Pre-trained foundation models (FMs) have shown exceptional performance in univariate time series forecasting tasks. However, several practical challenges persist, including managing intricate dependencies among features and quantifying uncertainty in predictions. This study aims to tackle these critical limitations by introducing adapters; feature-space transformations that facilitate the effective use of pre-trained univariate time series FMs for multivariate tasks. Adapters operate by projecting multivariate inputs into a suitable latent space and applying the FM independently to each dimension. Inspired by the literature on representation learning and partially stochastic Bayesian neural networks, we present a range of adapters and optimization/inference strategies. Experiments conducted on both synthetic and real-world datasets confirm the efficacy of adapters, demonstrating substantial enhancements in forecasting accuracy and uncertainty quantification compared to baseline methods. Our framework, AdaPTS, positions adapters as a modular, scalable, and effective solution for leveraging time series FMs in multivariate contexts, thereby promoting their wider adoption in real-world applications. We release the code at https://github.com/abenechehab/AdaPTS.",
+		"DOI": "10.48550/arXiv.2502.10235",
+		"note": "arXiv:2502.10235 [stat]",
+		"number": "arXiv:2502.10235",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "AdaPTS: Adapting Univariate Foundation Models to Probabilistic Multivariate Time Series Forecasting",
+		"title-short": "AdaPTS",
+		"URL": "http://arxiv.org/abs/2502.10235",
+		"author": [
+			{
+				"family": "Benechehab",
+				"given": "Abdelhakim"
+			},
+			{
+				"family": "Feofanov",
+				"given": "Vasilii"
+			},
+			{
+				"family": "Paolo",
+				"given": "Giuseppe"
+			},
+			{
+				"family": "Thomas",
+				"given": "Albert"
+			},
+			{
+				"family": "Filippone",
+				"given": "Maurizio"
+			},
+			{
+				"family": "Kégl",
+				"given": "Balázs"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					2,
+					14
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/2IP3WLHY",
+		"type": "article",
+		"abstract": "Time series forecasting is essential for operational intelligence in the hospitality industry, and particularly challenging in large-scale, distributed systems. This study evaluates the performance of statistical, machine learning (ML), deep learning, and foundation models in forecasting hourly sales over a 14-day horizon using real-world data from a network of thousands of restaurants across Germany. The forecasting solution includes features such as weather conditions, calendar events, and time-of-day patterns. Results demonstrate the strong performance of ML-based meta-models and highlight the emerging potential of foundation models like Chronos and TimesFM, which deliver competitive performance with minimal feature engineering, leveraging only the pre-trained model (zero-shot inference). Additionally, a hybrid PySpark-Pandas approach proves to be a robust solution for achieving horizontal scalability in large-scale deployments.",
+		"DOI": "10.48550/arXiv.2502.03395",
+		"note": "arXiv:2502.03395 [cs]",
+		"number": "arXiv:2502.03395",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Benchmarking Time Series Forecasting Models: From Statistical Techniques to Foundation Models in Real-World Applications",
+		"title-short": "Benchmarking Time Series Forecasting Models",
+		"URL": "http://arxiv.org/abs/2502.03395",
+		"author": [
+			{
+				"family": "Arab",
+				"given": "Issar"
+			},
+			{
+				"family": "Benitez",
+				"given": "Rodrigo"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					2,
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/RC26969A",
+		"type": "article",
+		"abstract": "Time Series Foundation Models (TSFMs) have recently garnered attention for their ability to model complex, large-scale time series data across domains such as retail, finance, and transportation. However, their application to sensitive, domain-specific fields like healthcare remains challenging, primarily due to the difficulty of fine-tuning these models for specialized, out-of-domain tasks with scarce publicly available datasets. In this work, we explore the use of Parameter-Efficient Fine-Tuning (PEFT) techniques to address these limitations, focusing on healthcare applications, particularly ICU vitals forecasting for sepsis patients. We introduce and evaluate two selective (BitFit and LayerNorm Tuning) and two additive (VeRA and FourierFT) PEFT techniques on multiple configurations of the Chronos TSFM for forecasting vital signs of sepsis patients. Our comparative analysis demonstrates that some of these PEFT methods outperform LoRA in terms of parameter efficiency and domain adaptation, establishing state-of-the-art (SOTA) results in ICU vital forecasting tasks. Interestingly, FourierFT applied to the Chronos (Tiny) variant surpasses the SOTA model while fine-tuning only 2,400 parameters compared to the 700K parameters of the benchmark.",
+		"DOI": "10.48550/arXiv.2409.11302",
+		"note": "arXiv:2409.11302 [cs]",
+		"number": "arXiv:2409.11302",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Beyond LoRA: Exploring Efficient Fine-Tuning Techniques for Time Series Foundational Models",
+		"title-short": "Beyond LoRA",
+		"URL": "http://arxiv.org/abs/2409.11302",
+		"author": [
+			{
+				"family": "Gupta",
+				"given": "Divij"
+			},
+			{
+				"family": "Bhatti",
+				"given": "Anubhav"
+			},
+			{
+				"family": "Parmar",
+				"given": "Surajsinh"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					9,
+					17
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/QXVZ38H5",
+		"type": "article",
+		"abstract": "This paper introduces Mamba4Cast, a zero-shot foundation model for time series forecasting. Based on the Mamba architecture and inspired by Prior-data Fitted Networks (PFNs), Mamba4Cast generalizes robustly across diverse time series tasks without the need for dataset specific fine-tuning. Mamba4Cast's key innovation lies in its ability to achieve strong zero-shot performance on real-world datasets while having much lower inference times than time series foundation models based on the transformer architecture. Trained solely on synthetic data, the model generates forecasts for entire horizons in a single pass, outpacing traditional auto-regressive approaches. Our experiments show that Mamba4Cast performs competitively against other state-of-the-art foundation models in various data sets while scaling significantly better with the prediction length. The source code can be accessed at https://github.com/automl/Mamba4Cast.",
+		"DOI": "10.48550/arXiv.2410.09385",
+		"note": "arXiv:2410.09385 [cs]",
+		"number": "arXiv:2410.09385",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Mamba4Cast: Efficient Zero-Shot Time Series Forecasting with State Space Models",
+		"title-short": "Mamba4Cast",
+		"URL": "http://arxiv.org/abs/2410.09385",
+		"author": [
+			{
+				"family": "Bhethanabhotla",
+				"given": "Sathya Kamesh"
+			},
+			{
+				"family": "Swelam",
+				"given": "Omar"
+			},
+			{
+				"family": "Siems",
+				"given": "Julien"
+			},
+			{
+				"family": "Salinas",
+				"given": "David"
+			},
+			{
+				"family": "Hutter",
+				"given": "Frank"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					10,
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/JA5XAPLZ",
+		"type": "article",
+		"abstract": "Time series foundation models have demonstrated impressive performance as zero-shot forecasters. However, achieving effectively unified training on time series remains an open challenge. Existing approaches introduce some level of model specialization to account for the highly heterogeneous nature of time series data. For instance, Moirai pursues unified training by employing multiple input/output projection layers, each tailored to handle time series at a specific frequency. Similarly, TimesFM maintains a frequency embedding dictionary for this purpose. We identify two major drawbacks to this human-imposed frequency-level model specialization: (1) Frequency is not a reliable indicator of the underlying patterns in time series. For example, time series with different frequencies can display similar patterns, while those with the same frequency may exhibit varied patterns. (2) Non-stationarity is an inherent property of real-world time series, leading to varied distributions even within a short context window of a single time series. Frequency-level specialization is too coarse-grained to capture this level of diversity. To address these limitations, this paper introduces Moirai-MoE, using a single input/output projection layer while delegating the modeling of diverse time series patterns to the sparse mixture of experts (MoE) within Transformers. With these designs, Moirai-MoE reduces reliance on human-defined heuristics and enables automatic token-level specialization. Extensive experiments on 39 datasets demonstrate the superiority of Moirai-MoE over existing foundation models in both in-distribution and zero-shot scenarios. Furthermore, this study conducts comprehensive model analyses to explore the inner workings of time series MoE foundation models and provides valuable insights for future research.",
+		"DOI": "10.48550/arXiv.2410.10469",
+		"note": "arXiv:2410.10469 [cs]",
+		"number": "arXiv:2410.10469",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Moirai-MoE: Empowering Time Series Foundation Models with Sparse Mixture of Experts",
+		"title-short": "Moirai-MoE",
+		"URL": "http://arxiv.org/abs/2410.10469",
+		"author": [
+			{
+				"family": "Liu",
+				"given": "Xu"
+			},
+			{
+				"family": "Liu",
+				"given": "Juncheng"
+			},
+			{
+				"family": "Woo",
+				"given": "Gerald"
+			},
+			{
+				"family": "Aksu",
+				"given": "Taha"
+			},
+			{
+				"family": "Liang",
+				"given": "Yuxuan"
+			},
+			{
+				"family": "Zimmermann",
+				"given": "Roger"
+			},
+			{
+				"family": "Liu",
+				"given": "Chenghao"
+			},
+			{
+				"family": "Savarese",
+				"given": "Silvio"
+			},
+			{
+				"family": "Xiong",
+				"given": "Caiming"
+			},
+			{
+				"family": "Sahoo",
+				"given": "Doyen"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					10,
+					14
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/BA3ST94X",
+		"type": "article",
+		"abstract": "Motivated by the recent success of time-series foundation models for zero-shot forecasting, we present a methodology for $\\textit{in-context fine-tuning}$ of a time-series foundation model. In particular, we design a pretrained foundation model that can be prompted (at inference time) with multiple time-series examples, in order to forecast a target time-series into the future. Our foundation model is specifically trained to utilize examples from multiple related time-series in its context window (in addition to the history of the target time-series) to help it adapt to the specific distribution of the target domain at inference time. We show that such a foundation model that uses in-context examples at inference time can obtain much better performance on popular forecasting benchmarks compared to supervised deep learning methods, statistical models, as well as other time-series foundation models. Interestingly, our in-context fine-tuning approach even rivals the performance of a foundation model that is explicitly fine-tuned on the target domain.",
+		"DOI": "10.48550/arXiv.2410.24087",
+		"note": "arXiv:2410.24087 [cs]",
+		"number": "arXiv:2410.24087",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "In-Context Fine-Tuning for Time-Series Foundation Models",
+		"URL": "http://arxiv.org/abs/2410.24087",
+		"author": [
+			{
+				"family": "Das",
+				"given": "Abhimanyu"
+			},
+			{
+				"family": "Faw",
+				"given": "Matthew"
+			},
+			{
+				"family": "Sen",
+				"given": "Rajat"
+			},
+			{
+				"family": "Zhou",
+				"given": "Yichen"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2024",
+					10,
+					31
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/YTTKH4IX",
+		"type": "article",
+		"abstract": "Electricity price forecasting in Europe presents unique challenges due to the continent's increasingly integrated and physically interconnected power market. While recent advances in foundation models have led to substantial improvements in general time series forecasting, most existing approaches do not incorporate prior graph knowledge from the transmission topology, which can limit their ability to exploit meaningful cross-region dependencies in interconnected power systems, motivating a domain-specific foundation model. In this paper, we address this gap by first introducing a comprehensive and up-to-date dataset across 24 European countries (38 regions), spanning from 2022-01-01 to 2026-01-01. Building on this groundwork, we propose PriceFM, a probabilistic foundation model pretrained on this large dataset. Specifically, PriceFM maps each region's price and exogenous features into a comparable latent embedding via a shared Mixture-of-Experts (MoE) projection layer, then injects prior graph knowledge by constructing a sparse graph mask derived from transmission topology. Across a large-scale European benchmark, PriceFM achieves strong performance and demonstrates superior generalization under both zero-shot and full-shot evaluation compared with multiple competitive baselines.",
+		"DOI": "10.48550/arXiv.2508.04875",
+		"note": "arXiv:2508.04875 [cs]",
+		"number": "arXiv:2508.04875",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "PriceFM: Foundation Model for Probabilistic Electricity Price Forecasting",
+		"title-short": "PriceFM",
+		"URL": "http://arxiv.org/abs/2508.04875",
+		"author": [
+			{
+				"family": "Yu",
+				"given": "Runyao"
+			},
+			{
+				"family": "Gu",
+				"given": "Chenhui"
+			},
+			{
+				"family": "Stiasny",
+				"given": "Jochen"
+			},
+			{
+				"family": "Wen",
+				"given": "Qingsong"
+			},
+			{
+				"family": "Dilov",
+				"given": "Wasim Sarwar"
+			},
+			{
+				"family": "Qi",
+				"given": "Lianlian"
+			},
+			{
+				"family": "Cremer",
+				"given": "Jochen L."
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					13
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/BLWAPIPW",
+		"type": "article",
+		"abstract": "Time series foundation models (TSFMs) such as Lag-Llama, TimeGPT, Chronos, MOMENT, UniTS, and TimesFM have shown strong generalization and zero-shot capabilities for time series forecasting, anomaly detection, classification, and imputation. Despite these advantages, their predictions still suffer from variance, domain-specific bias, and limited uncertainty quantification when deployed on real operational data. This paper investigates a suite of statistical and ensemble-based enhancement techniques, including bootstrap-based bagging, regression-based stacking, prediction interval construction, statistical residual modeling, and iterative error feedback, to improve robustness and accuracy. Using the Belgium Electricity Short-Term Load Forecasting dataset as a case study, we demonstrate that the proposed hybrids consistently outperform standalone foundation models across multiple horizons. Regression-based ensembles achieve the lowest mean squared error; bootstrap aggregation markedly reduces long-context errors; residual modeling corrects systematic bias; and the resulting prediction intervals achieve near nominal coverage with widths shrinking as context length increases. The results indicate that integrating statistical reasoning with modern foundation models yields measurable gains in accuracy, reliability, and interpretability for real-world time series applications.",
+		"DOI": "10.48550/arXiv.2508.16641",
+		"note": "arXiv:2508.16641 [cs]",
+		"number": "arXiv:2508.16641",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Enhancing Transformer-Based Foundation Models for Time Series Forecasting via Bagging, Boosting and Statistical Ensembles",
+		"URL": "http://arxiv.org/abs/2508.16641",
+		"author": [
+			{
+				"family": "Modi",
+				"given": "Dhruv D."
+			},
+			{
+				"family": "Pan",
+				"given": "Rong"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					18
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/CL2B9ZEK",
+		"type": "article",
+		"abstract": "Financial time-series forecasting is critical for maintaining economic stability, guiding informed policymaking, and promoting sustainable investment practices. However, it remains challenging due to various underlying pattern shifts. These shifts arise primarily from three sources: temporal non-stationarity (distribution changes over time), multi-domain diversity (distinct patterns across financial domains such as stocks, commodities, and futures), and varying temporal resolutions (patterns differing across per-second, hourly, daily, or weekly indicators). While recent deep learning methods attempt to address these complexities, they frequently suffer from overfitting and typically require extensive domain-specific fine-tuning. To overcome these limitations, we introduce FinCast, the first foundation model specifically designed for financial time-series forecasting, trained on large-scale financial datasets. Remarkably, FinCast exhibits robust zero-shot performance, effectively capturing diverse patterns without domain-specific fine-tuning. Comprehensive empirical and qualitative evaluations demonstrate that FinCast surpasses existing state-of-the-art methods, highlighting its strong generalization capabilities.",
+		"DOI": "10.48550/arXiv.2508.19609",
+		"note": "arXiv:2508.19609 [cs]",
+		"number": "arXiv:2508.19609",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "FinCast: A Foundation Model for Financial Time-Series Forecasting",
+		"title-short": "FinCast",
+		"URL": "http://arxiv.org/abs/2508.19609",
+		"author": [
+			{
+				"family": "Zhu",
+				"given": "Zhuohang"
+			},
+			{
+				"family": "Chen",
+				"given": "Haodong"
+			},
+			{
+				"family": "Qu",
+				"given": "Qiang"
+			},
+			{
+				"family": "Chung",
+				"given": "Vera"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					27
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/4WKVMKHB",
+		"type": "article",
+		"abstract": "Time-series forecasting models (TSFM) have evolved from classical statistical methods to sophisticated foundation models, yet understanding why and when these models succeed or fail remains challenging. Despite this known limitation, time series forecasting models are increasingly used to generate information that informs real-world actions with equally real consequences. Understanding the complexity, performance variability, and opaque nature of these models then becomes a valuable endeavor to combat serious concerns about how users should interact with and rely on these models' outputs. This work addresses these concerns by combining traditional explainable AI (XAI) methods with Rating Driven Explanations (RDE) to assess TSFM performance and interpretability across diverse domains and use cases. We evaluate four distinct model architectures: ARIMA, Gradient Boosting, Chronos (time-series specific foundation model), Llama (general-purpose; both fine-tuned and base models) on four heterogeneous datasets spanning finance, energy, transportation, and automotive sales domains. In doing so, we demonstrate that feature-engineered models (e.g., Gradient Boosting) consistently outperform foundation models (e.g., Chronos) in volatile or sparse domains (e.g., power, car parts) while providing more interpretable explanations, whereas foundation models excel only in stable or trend-driven contexts (e.g., finance).",
+		"DOI": "10.48550/arXiv.2508.20437",
+		"note": "arXiv:2508.20437 [cs]",
+		"number": "arXiv:2508.20437",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "On Identifying Why and When Foundation Models Perform Well on Time-Series Forecasting Using Automated Explanations and Rating",
+		"URL": "http://arxiv.org/abs/2508.20437",
+		"author": [
+			{
+				"family": "Widener",
+				"given": "Michael"
+			},
+			{
+				"family": "Lakkaraju",
+				"given": "Kausik"
+			},
+			{
+				"family": "Aydin",
+				"given": "John"
+			},
+			{
+				"family": "Srivastava",
+				"given": "Biplav"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					28
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/9J7CMYFP",
+		"type": "article",
+		"abstract": "We introduce TimeCopilot, the first open-source agentic framework for forecasting that combines multiple Time Series Foundation Models (TSFMs) with Large Language Models (LLMs) through a single unified API. TimeCopilot automates the forecasting pipeline: feature analysis, model selection, cross-validation, and forecast generation, while providing natural language explanations and supporting direct queries about the future. The framework is LLM-agnostic, compatible with both commercial and open-source models, and supports ensembles across diverse forecasting families. Results on the large-scale GIFT-Eval benchmark show that TimeCopilot achieves state-of-the-art probabilistic forecasting performance at low cost. Our framework provides a practical foundation for reproducible, explainable, and accessible agentic forecasting systems.",
+		"DOI": "10.48550/arXiv.2509.00616",
+		"note": "arXiv:2509.00616 [cs]",
+		"number": "arXiv:2509.00616",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "TimeCopilot",
+		"URL": "http://arxiv.org/abs/2509.00616",
+		"author": [
+			{
+				"family": "Garza",
+				"given": "Azul"
+			},
+			{
+				"family": "Rosillo",
+				"given": "Renée"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					11,
+					7
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/MPU65UHE",
+		"type": "article",
+		"abstract": "We present ChronoGraph, a graph-structured multivariate time series forecasting dataset built from real-world production microservices. Each node is a service that emits a multivariate stream of system-level performance metrics, capturing CPU, memory, and network usage patterns, while directed edges encode dependencies between services. The primary task is forecasting future values of these signals at the service level. In addition, ChronoGraph provides expert-annotated incident windows as anomaly labels, enabling evaluation of anomaly detection methods and assessment of forecast robustness during operational disruptions. Compared to existing benchmarks from industrial control systems or traffic and air-quality domains, ChronoGraph uniquely combines (i) multivariate time series, (ii) an explicit, machine-readable dependency graph, and (iii) anomaly labels aligned with real incidents. We report baseline results spanning forecasting models, pretrained time-series foundation models, and standard anomaly detectors. ChronoGraph offers a realistic benchmark for studying structure-aware forecasting and incident-aware evaluation in microservice systems.",
+		"DOI": "10.48550/arXiv.2509.04449",
+		"note": "arXiv:2509.04449 [cs]",
+		"number": "arXiv:2509.04449",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "ChronoGraph: A Real-World Graph-Based Multivariate Time Series Dataset",
+		"title-short": "ChronoGraph",
+		"URL": "http://arxiv.org/abs/2509.04449",
+		"author": [
+			{
+				"family": "Lutu",
+				"given": "Adrian Catalin"
+			},
+			{
+				"family": "Pintilie",
+				"given": "Ioana"
+			},
+			{
+				"family": "Burceanu",
+				"given": "Elena"
+			},
+			{
+				"family": "Manolache",
+				"given": "Andrei"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					11,
+					27
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/F9LIZWPM",
+		"type": "article",
+		"abstract": "While transformer-based foundation models excel at forecasting routine patterns, two questions remain: do they internalize semantic concepts such as market regimes, or merely fit curves? And can their internal representations be leveraged to simulate rare, high-stakes events such as market crashes? To investigate this, we introduce activation transplantation, a causal intervention that manipulates hidden states by imposing the statistical moments of one event (e.g., a historical crash) onto another (e.g., a calm period) during the forward pass. This procedure deterministically steers forecasts: injecting crash semantics induces downturn predictions, while injecting calm semantics suppresses crashes and restores stability. Beyond binary control, we find that models encode a graded notion of event severity, with the latent vector norm directly correlating with the magnitude of systemic shocks. Validated across two architecturally distinct TSFMs, Toto (decoder only) and Chronos (encoder-decoder), our results demonstrate that steerable, semantically grounded representations are a robust property of large time series transformers. Our findings provide evidence for a latent concept space that governs model predictions, shifting interpretability from post-hoc attribution to direct causal intervention, and enabling semantic \"what-if\" analysis for strategic stress-testing.",
+		"DOI": "10.48550/arXiv.2509.05801",
+		"note": "arXiv:2509.05801 [cs]",
+		"number": "arXiv:2509.05801",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "time2time: Causal Intervention in Hidden States to Simulate Rare Events in Time Series Foundation Models",
+		"title-short": "time2time",
+		"URL": "http://arxiv.org/abs/2509.05801",
+		"author": [
+			{
+				"family": "Sanyal",
+				"given": "Debdeep"
+			},
+			{
+				"family": "Nagpal",
+				"given": "Aaryan"
+			},
+			{
+				"family": "Kumar",
+				"given": "Dhruv"
+			},
+			{
+				"family": "Mandal",
+				"given": "Murari"
+			},
+			{
+				"family": "Deshpande",
+				"given": "Saurabh"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					4
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/S3W6YHU9",
+		"type": "article",
+		"abstract": "High-quality wind power forecasting is crucial for the operation of modern power grids. However, prevailing data-driven paradigms either train a site-specific model which cannot generalize to other locations or rely on fine-tuning of general-purpose time series foundation models which are difficult to incorporate domain-specific data in the energy sector. This paper introduces WindFM, a lightweight and generative Foundation Model designed specifically for probabilistic wind power forecasting. WindFM employs a discretize-and-generate framework. A specialized time-series tokenizer first converts continuous multivariate observations into discrete, hierarchical tokens. Subsequently, a decoder-only Transformer learns a universal representation of wind generation dynamics by autoregressively pre-training on these token sequences. Using the comprehensive WIND Toolkit dataset comprising approximately 150 billion time steps from more than 126,000 sites, WindFM develops a foundational understanding of the complex interplay between atmospheric conditions and power output. Extensive experiments demonstrate that our compact 8.1M parameter model achieves state-of-the-art zero-shot performance on both deterministic and probabilistic tasks, outperforming specialized models and larger foundation models without any fine-tuning. In particular, WindFM exhibits strong adaptiveness under out-of-distribution data from a different continent, demonstrating the robustness and transferability of its learned representations. Our pre-trained model is publicly available at https://github.com/shiyu-coder/WindFM.",
+		"DOI": "10.48550/arXiv.2509.06311",
+		"note": "arXiv:2509.06311 [cs]",
+		"number": "arXiv:2509.06311",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "WindFM: An Open-Source Foundation Model for Zero-Shot Wind Power Forecasting",
+		"title-short": "WindFM",
+		"URL": "http://arxiv.org/abs/2509.06311",
+		"author": [
+			{
+				"family": "Fan",
+				"given": "Hang"
+			},
+			{
+				"family": "Shi",
+				"given": "Yu"
+			},
+			{
+				"family": "Fu",
+				"given": "Zongliang"
+			},
+			{
+				"family": "Chen",
+				"given": "Shuo"
+			},
+			{
+				"family": "Wei",
+				"given": "Wei"
+			},
+			{
+				"family": "Xu",
+				"given": "Wei"
+			},
+			{
+				"family": "Li",
+				"given": "Jian"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					9,
+					8
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/G7ZKLQN4",
+		"type": "article",
+		"abstract": "A unified foundation model for medical time series -- pretrained on open access and ethics board-approved medical corpora -- offers the potential to reduce annotation burdens, minimize model customization, and enable robust transfer across clinical institutions, modalities, and tasks, particularly in data-scarce or privacy-constrained environments. However, existing generalist time series foundation models struggle to handle medical time series data due to their inherent challenges, including irregular intervals, heterogeneous sampling rates, and frequent missing values. To address these challenges, we introduce MIRA, a unified foundation model specifically designed for medical time series forecasting. MIRA incorporates a Continuous-Time Rotary Positional Encoding that enables fine-grained modeling of variable time intervals, a frequency-specific mixture-of-experts layer that routes computation across latent frequency regimes to further promote temporal specialization, and a Continuous Dynamics Extrapolation Block based on Neural ODE that models the continuous trajectory of latent states, enabling accurate forecasting at arbitrary target timestamps. Pretrained on a large-scale and diverse medical corpus comprising over 454 billion time points collect from publicly available datasets, MIRA achieves reductions in forecasting errors by an average of 10% and 7% in out-of-distribution and in-distribution scenarios, respectively, when compared to other zero-shot and fine-tuned baselines. We also introduce a comprehensive benchmark spanning multiple downstream clinical tasks, establishing a foundation for future research in medical time series modeling.",
+		"DOI": "10.48550/arXiv.2506.07584",
+		"note": "arXiv:2506.07584 [cs]",
+		"number": "arXiv:2506.07584",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "MIRA: Medical Time Series Foundation Model for Real-World Health Data",
+		"title-short": "MIRA",
+		"URL": "http://arxiv.org/abs/2506.07584",
+		"author": [
+			{
+				"family": "Li",
+				"given": "Hao"
+			},
+			{
+				"family": "Deng",
+				"given": "Bowen"
+			},
+			{
+				"family": "Xu",
+				"given": "Chang"
+			},
+			{
+				"family": "Feng",
+				"given": "Zhiyuan"
+			},
+			{
+				"family": "Schlegel",
+				"given": "Viktor"
+			},
+			{
+				"family": "Huang",
+				"given": "Yu-Hao"
+			},
+			{
+				"family": "Sun",
+				"given": "Yizheng"
+			},
+			{
+				"family": "Sun",
+				"given": "Jingyuan"
+			},
+			{
+				"family": "Yang",
+				"given": "Kailai"
+			},
+			{
+				"family": "Yu",
+				"given": "Yiyao"
+			},
+			{
+				"family": "Bian",
+				"given": "Jiang"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					12,
+					16
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/WKHMBV52",
+		"type": "webpage",
+		"abstract": "Traditional time series models are task-specific and often depend on dataset-specific training and extensive feature engineering. While Transformer-based architectures have improved scalability, foundation models, commonplace in text, vision, and audio, remain under-explored for time series and are largely restricted to forecasting. We introduce $\\textbf{CHARM}$, a foundation embedding model for multivariate time series that learns shared, transferable, and domain-aware representations. To address the unique difficulties of time series foundation learning, $\\textbf{CHARM}$ incorporates architectural innovations that integrate channel-level textual descriptions while remaining invariant to channel order. The model is trained using a Joint Embedding Predictive Architecture (JEPA), with novel augmentation schemes and a loss function designed to improve interpretability and training stability. Our $7$M-parameter model achieves state-of-the-art performance across diverse downstream tasks, setting a new benchmark for time series representation learning.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Time to Embed: Unlocking Foundation Models for Time Series with Channel Descriptions",
+		"title-short": "Time to Embed",
+		"URL": "https://arxiv.org/abs/2505.14543v1",
+		"author": [
+			{
+				"family": "Dutta",
+				"given": "Utsav"
+			},
+			{
+				"family": "Pakazad",
+				"given": "Sina Khoshfetrat"
+			},
+			{
+				"family": "Ohlsson",
+				"given": "Henrik"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					5,
+					20
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/IR2IHSDT",
+		"type": "webpage",
+		"abstract": "Accurate electricity price forecasting (EPF) is crucial for effective decision-making in power trading on the spot market. While recent advances in generative artificial intelligence (GenAI) and pre-trained large language models (LLMs) have inspired the development of numerous time series foundation models (TSFMs) for time series forecasting, their effectiveness in EPF remains uncertain. To address this gap, we benchmark several state-of-the-art pretrained models--Chronos-Bolt, Chronos-T5, TimesFM, Moirai, Time-MoE, and TimeGPT--against established statistical and machine learning (ML) methods for EPF. Using 2024 day-ahead auction (DAA) electricity prices from Germany, France, the Netherlands, Austria, and Belgium, we generate daily forecasts with a one-day horizon. Chronos-Bolt and Time-MoE emerge as the strongest among the TSFMs, performing on par with traditional models. However, the biseasonal MSTL model, which captures daily and weekly seasonality, stands out for its consistent performance across countries and evaluation metrics, with no TSFM statistically outperforming it.",
+		"container-title": "arXiv.org",
+		"DOI": "10.1109/eem64765.2025.11050326",
+		"language": "en",
+		"note": "DOI: 10.1109/eem64765.2025.11050326",
+		"title": "Benchmarking Pre-Trained Time Series Models for Electricity Price Forecasting",
+		"URL": "https://arxiv.org/abs/2506.08113v2",
+		"author": [
+			{
+				"family": "Sartipi",
+				"given": "Timothée Hornek Amir"
+			},
+			{
+				"family": "Tchappi",
+				"given": "Igor"
+			},
+			{
+				"family": "Fridgen",
+				"given": "Gilbert"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					6,
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/ZBC7FVFM",
+		"type": "webpage",
+		"abstract": "This study investigates zero-shot forecasting capabilities of Time Series Foundation Models (TSFMs) for macroeconomic indicators. We apply TSFMs to forecasting economic indicators under univariate conditions, bypassing the need for train bespoke econometric models using and extensive training datasets. Our experiments were conducted on a case study dataset, without additional customisation. We rigorously back-tested three state-of-the-art TSFMs (Chronos, TimeGPT and Moirai) under data-scarce conditions and structural breaks. Our results demonstrate that appropriately engineered TSFMs can internalise rich economic dynamics, accommodate regime shifts, and deliver well-behaved uncertainty estimates out of the box, while matching state-of-the-art multivariate models on this domain. Our findings suggest that, without any fine-tuning, TSFMs can match or exceed classical models during stable economic conditions. However, they are vulnerable to degradation in performances during periods of rapid shocks. The findings offer guidance to practitioners on when zero-shot deployments are viable for macroeconomic monitoring and strategic planning.",
+		"container-title": "arXiv.org",
+		"DOI": "10.3390/make7040135",
+		"language": "en",
+		"note": "DOI: 10.3390/make7040135",
+		"title": "Generalisation Bounds of Zero-Shot Economic Forecasting using Time Series Foundation Models",
+		"URL": "https://arxiv.org/abs/2506.15705v2",
+		"author": [
+			{
+				"family": "Jetwiriyanon",
+				"given": "Jittarin"
+			},
+			{
+				"family": "Susnjak",
+				"given": "Teo"
+			},
+			{
+				"family": "Ranathunga",
+				"given": "Surangika"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					5,
+					30
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/HR2GWGLJ",
+		"type": "webpage",
+		"abstract": "The zero-shot capabilities of foundation models (FMs) for time series forecasting offer promising potentials in conformal prediction, as most of the available data can be allocated to calibration. This study compares the performance of Time Series Foundation Models (TSFMs) with traditional methods, including statistical models and gradient boosting, within a conformal prediction setting. Our findings highlight two key advantages of TSFMs. First, when the volume of data is limited, TSFMs provide more reliable conformalized prediction intervals than classic models, thanks to their superior predictive accuracy. Second, the calibration process is more stable because more data are used for calibration. Morever, the fewer data available, the more pronounced these benefits become, as classic models require a substantial amount of data for effective training. These results underscore the potential of foundation models in improving conformal prediction reliability in time series applications, particularly in data-constrained cases. All the code to reproduce the experiments is available.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Foundation models for time series forecasting: Application in conformal prediction",
+		"title-short": "Foundation models for time series forecasting",
+		"URL": "https://arxiv.org/abs/2507.08858v1",
+		"author": [
+			{
+				"family": "Achour",
+				"given": "Sami"
+			},
+			{
+				"family": "Bouher",
+				"given": "Yassine"
+			},
+			{
+				"family": "Nguyen",
+				"given": "Duong"
+			},
+			{
+				"family": "Chesneau",
+				"given": "Nicolas"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					7,
+					9
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/TIRY9DEN",
+		"type": "webpage",
+		"abstract": "This study explores the potential of zero-shot time series forecasting, an innovative approach leveraging pre-trained foundation models, to forecast mortality rates without task-specific fine-tuning. We evaluate two state-of-the-art foundation models, TimesFM and CHRONOS, alongside traditional and machine learning-based methods across three forecasting horizons (5, 10, and 20 years) using data from 50 countries and 111 age groups. In our investigations, zero-shot models showed varying results: while CHRONOS delivered competitive shorter-term forecasts, outperforming traditional methods like ARIMA and the Lee-Carter model, TimesFM consistently underperformed. Fine-tuning CHRONOS on mortality data significantly improved long-term accuracy. A Random Forest model, trained on mortality data, achieved the best overall performance. These findings underscore the potential of zero-shot forecasting while highlighting the need for careful model selection and domain-specific adaptation.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Zero-Shot Forecasting Mortality Rates: A Global Study",
+		"title-short": "Zero-Shot Forecasting Mortality Rates",
+		"URL": "https://arxiv.org/abs/2505.13521v1",
+		"author": [
+			{
+				"family": "Petnehazi",
+				"given": "Gabor"
+			},
+			{
+				"family": "Shaggah",
+				"given": "Laith Al"
+			},
+			{
+				"family": "Gall",
+				"given": "Jozsef"
+			},
+			{
+				"family": "Aradi",
+				"given": "Bernadett"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					5,
+					17
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/CDQLVM8W",
+		"type": "article",
+		"abstract": "Time-series foundation models (TSFMs) achieve strong forecast accuracy, yet accuracy alone does not determine practical value. The form of a forecast -- point, quantile, parametric, or trajectory ensemble -- fundamentally constrains which operational tasks it can support. We survey recent TSFMs and find that two-thirds produce only point or parametric forecasts, while many operational tasks require trajectory ensembles that preserve temporal dependence. We establish when forecast types can be converted and when they cannot: trajectory ensembles convert to simpler forms via marginalization without additional assumptions, but the reverse requires imposing temporal dependence through copulas or conformal methods. We prove that marginals cannot determine path-dependent event probabilities -- infinitely many joint distributions share identical marginals but yield different answers to operational questions. We map six fundamental forecasting tasks to minimal sufficient forecast types and provide a task-aligned evaluation framework. Our analysis clarifies when forecast type, not accuracy, differentiates practical utility.",
+		"DOI": "10.48550/arXiv.2510.19345",
+		"note": "arXiv:2510.19345 [cs]",
+		"number": "arXiv:2510.19345",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Foundation Model Forecasts: Form and Function",
+		"title-short": "Foundation Model Forecasts",
+		"URL": "http://arxiv.org/abs/2510.19345",
+		"author": [
+			{
+				"family": "Perez-Diaz",
+				"given": "Alvaro"
+			},
+			{
+				"family": "Loach",
+				"given": "James C."
+			},
+			{
+				"family": "Toutoungi",
+				"given": "Danielle E."
+			},
+			{
+				"family": "Middleton",
+				"given": "Lee"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					22
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/U3V943ID",
+		"type": "article",
+		"abstract": "Time Series Foundation Models (TSFMs) have shown significant impact through their model capacity, scalability, and zero-shot generalization. However, due to the heterogeneity of inter-variate dependencies and the backbone scalability on large-scale multivariate datasets, most TSFMs are typically pre-trained on univariate time series. This limitation renders them oblivious to crucial information from diverse covariates in real-world forecasting tasks. To further enhance the performance of TSFMs, we propose a general covariate-aware adaptation (CoRA) framework for TSFMs. It leverages pre-trained backbones of foundation models while effectively incorporating exogenous covariates from various modalities, including time series, language, and images, to improve the quality of predictions. Technically, CoRA maintains the equivalence of initialization and parameter consistency during adaptation. With preserved backbones of foundation models as frozen feature extractors, the outcome embeddings from foundation models are empirically demonstrated more informative than raw data. Further, CoRA employs a novel Granger Causality Embedding (GCE) to automatically evaluate covariates regarding their causal predictability with respect to the target variate. We incorporate these weighted embeddings with a zero-initialized condition-injection mechanism, avoiding catastrophic forgetting of pre-trained foundation models and gradually integrates exogenous information. Extensive experiments show that CoRA of TSFMs surpasses state-of-the-art covariate-aware deep forecasters with full or few-shot training samples, achieving 31.1% MSE reduction on covariate-aware forecasting. Compared to other adaptation methods, CoRA exhibits strong compatibility with various advanced TSFMs and extends the scope of covariates to other modalities, presenting a practical paradigm for the application of TSFMs.",
+		"DOI": "10.48550/arXiv.2510.12681",
+		"note": "arXiv:2510.12681 [cs]",
+		"number": "arXiv:2510.12681",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "CoRA: Covariate-Aware Adaptation of Time Series Foundation Models",
+		"title-short": "CoRA",
+		"URL": "http://arxiv.org/abs/2510.12681",
+		"author": [
+			{
+				"family": "Qin",
+				"given": "Guo"
+			},
+			{
+				"family": "Chen",
+				"given": "Zhi"
+			},
+			{
+				"family": "Liu",
+				"given": "Yong"
+			},
+			{
+				"family": "Shi",
+				"given": "Zhiyuan"
+			},
+			{
+				"family": "Liu",
+				"given": "Haixuan"
+			},
+			{
+				"family": "Huang",
+				"given": "Xiangdong"
+			},
+			{
+				"family": "Wang",
+				"given": "Jianmin"
+			},
+			{
+				"family": "Long",
+				"given": "Mingsheng"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					14
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/GZZRYXNR",
+		"type": "article",
+		"abstract": "The recent development of foundation models for time series data has generated considerable interest in using such models across a variety of applications. Although foundation models achieve state-of-the-art predictive performance, their calibration properties remain relatively underexplored, despite the fact that calibration can be critical for many practical applications. In this paper, we investigate the calibration-related properties of five recent time series foundation models and two competitive baselines. We perform a series of systematic evaluations assessing model calibration (i.e., over- or under-confidence), effects of varying prediction heads, and calibration under long-term autoregressive forecasting. We find that time series foundation models are consistently better calibrated than baseline models and tend not to be either systematically over- or under-confident, in contrast to the overconfidence often seen in other deep learning models.",
+		"DOI": "10.48550/arXiv.2510.16060",
+		"note": "arXiv:2510.16060 [cs]",
+		"number": "arXiv:2510.16060",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?",
+		"title-short": "Beyond Accuracy",
+		"URL": "http://arxiv.org/abs/2510.16060",
+		"author": [
+			{
+				"family": "Adler",
+				"given": "Coen"
+			},
+			{
+				"family": "Chang",
+				"given": "Yuxin"
+			},
+			{
+				"family": "Draxler",
+				"given": "Felix"
+			},
+			{
+				"family": "Abdi",
+				"given": "Samar"
+			},
+			{
+				"family": "Smyth",
+				"given": "Padhraic"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					17
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/NZXL8ERA",
+		"type": "article",
+		"abstract": "Time series foundation models (TSFMs) are a class of potentially powerful, general-purpose tools for time series forecasting and related temporal tasks, but their behavior is strongly shaped by subtle inductive biases in their design. Rather than developing a new model and claiming that it is better than existing TSFMs, e.g., by winning on existing well-established benchmarks, our objective is to understand how the various ``knobs'' of the training process affect model quality. Using a mix of theory and controlled empirical evaluation, we identify several design choices (patch size, embedding choice, training objective, etc.) and show how they lead to implicit biases in fundamental model properties (temporal behavior, geometric structure, how aggressively or not the model regresses to the mean, etc.); and we show how these biases can be intuitive or very counterintuitive, depending on properties of the model and data. We also illustrate in a case study on outlier handling how multiple biases can interact in complex ways; and we discuss implications of our results for learning the bitter lesson and building TSFMs.",
+		"DOI": "10.48550/arXiv.2510.19236",
+		"note": "arXiv:2510.19236 [cs]",
+		"number": "arXiv:2510.19236",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Understanding the Implicit Biases of Design Choices for Time Series Foundation Models",
+		"URL": "http://arxiv.org/abs/2510.19236",
+		"author": [
+			{
+				"family": "Yu",
+				"given": "Annan"
+			},
+			{
+				"family": "Maddix",
+				"given": "Danielle C."
+			},
+			{
+				"family": "Han",
+				"given": "Boran"
+			},
+			{
+				"family": "Zhang",
+				"given": "Xiyuan"
+			},
+			{
+				"family": "Ansari",
+				"given": "Abdul Fatir"
+			},
+			{
+				"family": "Shchur",
+				"given": "Oleksandr"
+			},
+			{
+				"family": "Faloutsos",
+				"given": "Christos"
+			},
+			{
+				"family": "Wilson",
+				"given": "Andrew Gordon"
+			},
+			{
+				"family": "Mahoney",
+				"given": "Michael W."
+			},
+			{
+				"family": "Wang",
+				"given": "Yuyang"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					22
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/TA34Q5EF",
+		"type": "article",
+		"abstract": "The recent boom of large pre-trained models witnesses remarkable success in developing foundation models (FMs) for time series forecasting. Despite impressive performance across diverse downstream forecasting tasks, existing time series FMs possess massive network architectures and require substantial pre-training on large-scale datasets, which significantly hinders their deployment in resource-constrained environments. In response to this growing tension between versatility and affordability, we propose SEMPO, a novel lightweight foundation model that requires pretraining on relatively small-scale data, yet exhibits strong general time series forecasting. Concretely, SEMPO comprises two key modules: 1) energy-aware SpEctral decomposition module, that substantially improves the utilization of pre-training data by modeling not only the high-energy frequency signals but also the low-energy yet informative frequency signals that are ignored in current methods; and 2) Mixture-of-PrOmpts enabled Transformer, that learns heterogeneous temporal patterns through small dataset-specific prompts and adaptively routes time series tokens to prompt-based experts for parameter-efficient model adaptation across different datasets and domains. Equipped with these modules, SEMPO significantly reduces both pre-training data scale and model size, while achieving strong generalization. Extensive experiments on two large-scale benchmarks covering 16 datasets demonstrate the superior performance of SEMPO in both zero-shot and few-shot forecasting scenarios compared with state-of-the-art methods. Code and data are available at https://github.com/mala-lab/SEMPO.",
+		"DOI": "10.48550/arXiv.2510.19710",
+		"note": "arXiv:2510.19710 [cs]",
+		"number": "arXiv:2510.19710",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "SEMPO: Lightweight Foundation Models for Time Series Forecasting",
+		"title-short": "SEMPO",
+		"URL": "http://arxiv.org/abs/2510.19710",
+		"author": [
+			{
+				"family": "He",
+				"given": "Hui"
+			},
+			{
+				"family": "Yi",
+				"given": "Kun"
+			},
+			{
+				"family": "Ma",
+				"given": "Yuanchi"
+			},
+			{
+				"family": "Zhang",
+				"given": "Qi"
+			},
+			{
+				"family": "Niu",
+				"given": "Zhendong"
+			},
+			{
+				"family": "Pang",
+				"given": "Guansong"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					22
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/8YJZCVSH",
+		"type": "article",
+		"abstract": "In real-world time series forecasting tasks, category information plays a pivotal role in capturing inherent data patterns. This paper introduces QKCV (Query-Key-Category-Value) attention, an extension of the traditional QKV framework that incorporates a static categorical embedding C to emphasize category-specific information. As a versatile plug-in module, QKCV enhances the forecasting accuracy of attention-based models (e.g., Vanilla Transformer, Informer, PatchTST, TFT) across diverse real-world datasets. Furthermore, QKCV demonstrates remarkable adaptability in fine-tuning univariate time series foundation model by solely updating the static embedding C while preserving pretrained weights, thereby reducing computational overhead and achieving superior fine-tuning performance.",
+		"DOI": "10.48550/arXiv.2510.20222",
+		"note": "arXiv:2510.20222 [cs]",
+		"number": "arXiv:2510.20222",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "QKCV Attention: Enhancing Time Series Forecasting with Static Categorical Embeddings for Both Lightweight and Pre-trained Foundation Models",
+		"title-short": "QKCV Attention",
+		"URL": "http://arxiv.org/abs/2510.20222",
+		"author": [
+			{
+				"family": "Wang",
+				"given": "Hao"
+			},
+			{
+				"family": "Ma",
+				"given": "Baojun"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					21
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/SCVFTD9S",
+		"type": "article",
+		"abstract": "We introduce Moirai 2.0, a decoder-only time-series foundation model trained on a new corpus of 36M series. The model adopts quantile forecasting and multi-token prediction, improving both probabilistic accuracy and inference efficiency. On the Gift-Eval benchmark, it ranks among the top pretrained models while achieving a strong trade-off between accuracy, speed, and model size. Compared to Moirai 1.0, Moirai 2.0 replaces masked-encoder training, multi-patch inputs, and mixture-distribution outputs with a simpler decoder-only architecture, single patch, and quantile loss. Ablation studies isolate these changes -- showing that the decoder-only backbone along with recursive multi-quantile decoding contribute most to the gains. Additional experiments show that Moirai 2.0 outperforms larger models from the same family and exhibits robust domain-level results. In terms of efficiency and model size, Moirai 2.0 is twice as fast and thirty times smaller than its prior best version, Moirai 1.0-Large, while also performing better. Model performance plateaus with increasing parameter count and declines at longer horizons, motivating future work on data scaling and long-horizon modeling. We release code and evaluation details to support further research.",
+		"DOI": "10.48550/arXiv.2511.11698",
+		"note": "arXiv:2511.11698 [cs]",
+		"number": "arXiv:2511.11698",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+		"title-short": "Moirai 2.0",
+		"URL": "http://arxiv.org/abs/2511.11698",
+		"author": [
+			{
+				"family": "Liu",
+				"given": "Chenghao"
+			},
+			{
+				"family": "Aksu",
+				"given": "Taha"
+			},
+			{
+				"family": "Liu",
+				"given": "Juncheng"
+			},
+			{
+				"family": "Liu",
+				"given": "Xu"
+			},
+			{
+				"family": "Yan",
+				"given": "Hanshu"
+			},
+			{
+				"family": "Pham",
+				"given": "Quang"
+			},
+			{
+				"family": "Savarese",
+				"given": "Silvio"
+			},
+			{
+				"family": "Sahoo",
+				"given": "Doyen"
+			},
+			{
+				"family": "Xiong",
+				"given": "Caiming"
+			},
+			{
+				"family": "Li",
+				"given": "Junnan"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					3
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/3JIPCUWH",
+		"type": "article",
+		"abstract": "Foundation Models are designed to serve as versatile embedding machines, with strong zero shot capabilities and superior generalization performance when fine-tuned on diverse downstream tasks. While this is largely true for language and vision foundation models, we argue that the inherent diversity of time series data makes them less suited for building effective foundation models. We demonstrate this using forecasting as our downstream task. We show that the zero-shot capabilities of a time series foundation model are significantly influenced and tied to the specific domains it has been pretrained on. Furthermore, when applied to unseen real-world time series data, fine-tuned foundation models do not consistently yield substantially better results, relative to their increased parameter count and memory footprint, than smaller, dedicated models tailored to the specific forecasting task at hand.",
+		"DOI": "10.48550/arXiv.2510.00742",
+		"note": "arXiv:2510.00742 [cs]",
+		"number": "arXiv:2510.00742",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "How Foundational are Foundation Models for Time Series Forecasting?",
+		"URL": "http://arxiv.org/abs/2510.00742",
+		"author": [
+			{
+				"family": "Karaouli",
+				"given": "Nouha"
+			},
+			{
+				"family": "Coquenet",
+				"given": "Denis"
+			},
+			{
+				"family": "Fromont",
+				"given": "Elisa"
+			},
+			{
+				"family": "Mermillod",
+				"given": "Martial"
+			},
+			{
+				"family": "Reyboz",
+				"given": "Marina"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					7
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/FX6FXYH5",
+		"type": "webpage",
+		"abstract": "Time Series Foundation Models (TSFMs) have emerged as a promising approach for zero-shot financial forecasting, demonstrating strong transferability and data efficiency gains. However, their adoption in financial applications is hindered by fundamental limitations in uncertainty quantification: current approaches either rely on restrictive distributional assumptions, conflate different sources of uncertainty, or lack principled calibration mechanisms. While recent TSFMs employ sophisticated techniques such as mixture models, Student's t-distributions, or conformal prediction, they fail to address the core challenge of providing theoretically-grounded uncertainty decomposition. For the very first time, we present a novel transformer-based probabilistic framework, ProbFM (probabilistic foundation model), that leverages Deep Evidential Regression (DER) to provide principled uncertainty quantification with explicit epistemic-aleatoric decomposition. Unlike existing approaches that pre-specify distributional forms or require sampling-based inference, ProbFM learns optimal uncertainty representations through higher-order evidence learning while maintaining single-pass computational efficiency. To rigorously evaluate the core DER uncertainty quantification approach independent of architectural complexity, we conduct an extensive controlled comparison study using a consistent LSTM architecture across five probabilistic methods: DER, Gaussian NLL, Student's-t NLL, Quantile Loss, and Conformal Prediction. Evaluation on cryptocurrency return forecasting demonstrates that DER maintains competitive forecasting accuracy while providing explicit epistemic-aleatoric uncertainty decomposition. This work establishes both an extensible framework for principled uncertainty quantification in foundation models and empirical evidence for DER's effectiveness in financial applications.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "ProbFM: Probabilistic Time Series Foundation Model with Uncertainty Decomposition",
+		"title-short": "ProbFM",
+		"URL": "https://arxiv.org/abs/2601.10591v1",
+		"author": [
+			{
+				"family": "Chinta",
+				"given": "Arundeep"
+			},
+			{
+				"family": "Tran",
+				"given": "Lucas Vinh"
+			},
+			{
+				"family": "Katukuri",
+				"given": "Jay"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					1,
+					15
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/C3S89L23",
+		"type": "webpage",
+		"abstract": "We investigate input normalization methods for Time-Series Foundation Models (TSFMs). While normalization is well-studied in dataset-specific time-series models, it remains overlooked in TSFMs where generalization is critical. Time-series data, unlike text or images, exhibits significant scale variation across domains and channels, coupled with non-stationarity, can undermine TSFM performance regardless of architectural complexity. Through systematic evaluation across four architecturally diverse TSFMs, we empirically establish REVIN as the most efficient approach, reducing zero-shot MASE by 89\\% relative to an un-normalized baseline and by 44\\% versus other normalization methods, while matching the best in-domain accuracy (0.84 MASE) without any dataset-level preprocessing -- yielding the highest accuracy-efficiency trade-off. Yet its effect utilization depends on architectural design choices and optimization objective, particularly with respect to training loss scale sensitivity and model type (probabilistic, point-forecast, or LLM-based models).",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "A Comparative Study on How Data Normalization Affects Zero-Shot Generalization in Time Series Foundation Models",
+		"URL": "https://arxiv.org/abs/2512.02833v2",
+		"author": [
+			{
+				"family": "Ahmed",
+				"given": "Ihab"
+			},
+			{
+				"family": "Krompaß",
+				"given": "Denis"
+			},
+			{
+				"family": "Feng",
+				"given": "Cheng"
+			},
+			{
+				"family": "Tresp",
+				"given": "Volker"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					12,
+					2
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/JJNKFK7A",
+		"type": "webpage",
+		"abstract": "The proliferation of time series foundation models has created a landscape where no single method achieves consistent superiority, framing the central challenge not as finding the best model, but as orchestrating an optimal ensemble with interpretability. While Large Language Models (LLMs) offer powerful reasoning capabilities, their direct application to time series forecasting has proven ineffective. We address this gap by repositioning the LLM as an intelligent judge that evaluates, explains, and strategically coordinates an ensemble of foundation models. To overcome the LLM's inherent lack of domain-specific knowledge on time series, we introduce an R1-style finetuning process, guided by SHAP-based faithfulness scores, which teaches the model to interpret ensemble weights as meaningful causal statements about temporal dynamics. The trained agent then engages in iterative, multi-turn conversations to perform forward-looking assessments, provide causally-grounded explanations for its weighting decisions, and adaptively refine the optimization strategy. Validated on the GIFT-Eval benchmark on 23 datasets across 97 settings, our approach significantly outperforms leading time series foundation models on both CRPS and MASE metrics, establishing new state-of-the-art results.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Conversational Time Series Foundation Models: Towards Explainable and Effective Forecasting",
+		"title-short": "Conversational Time Series Foundation Models",
+		"URL": "https://arxiv.org/abs/2512.16022v1",
+		"author": [
+			{
+				"family": "Cao",
+				"given": "Defu"
+			},
+			{
+				"family": "Gee",
+				"given": "Michael"
+			},
+			{
+				"family": "Liu",
+				"given": "Jinbo"
+			},
+			{
+				"family": "Wang",
+				"given": "Hengxuan"
+			},
+			{
+				"family": "Yang",
+				"given": "Wei"
+			},
+			{
+				"family": "Wang",
+				"given": "Rui"
+			},
+			{
+				"family": "Liu",
+				"given": "Yan"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					12,
+					17
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/ZH2FJQ5F",
+		"type": "webpage",
+		"abstract": "We present Tiny-TSM, a time series foundation model characterized by small scale, economical training, and state-of-the-art performance. It comprises 23M total parameters, trained on a single A100 GPU in less than a week using a new synthetic data generation and data augmentation pipeline (SynthTS). Without any neural architecture search, hyperparameter tuning, or scaling up model size, Tiny-TSM achieves state-of-the-art performance on a wide range of time series benchmark datasets, often outperforming much larger models and even matching the performance of much larger, industrial-scale, likely highly tuned foundation models. Specifically, Tiny-TSM outperforms all other time series foundation models we evaluated on medium- and long-term forecasting tasks under MSE loss, while short-term accuracy is still competitive with state-of-the-art models. We also introduce a causal input normalization scheme that enables time series models to be trained with dense next-token prediction loss, significantly accelerating convergence speed and reducing training time. All experiments were conducted on a single A100 GPU, illustrating the practicality of the proposed approach in a resource-constrained setting.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Tiny-TSM: Efficiently Training a Lightweight SOTA Time Series Foundation Model",
+		"title-short": "Tiny-TSM",
+		"URL": "https://arxiv.org/abs/2511.19272v1",
+		"author": [
+			{
+				"family": "Birkel",
+				"given": "Felix"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					11,
+					24
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/UMY6IB45",
+		"type": "webpage",
+		"abstract": "Accurate network-traffic forecasting enables proactive capacity planning and anomaly detection in Internet Service Provider (ISP) networks. Recent advances in time-series foundation models (TSFMs) have demonstrated strong zero-shot and few-shot generalization across diverse domains, yet their effectiveness for computer networking remains unexplored. This paper presents a systematic evaluation of a TSFM, IBM's Tiny Time Mixer (TTM), on the CESNET-TimeSeries24 dataset, a 40-week real-world ISP telemetry corpus. We assess TTM under zero-shot and few-shot settings across multiple forecasting horizons (hours to days), aggregation hierarchies (institutions, subnets, IPs), and temporal resolutions (10-minute and hourly). Results show that TTM achieves consistent accuracy (RMSE 0.026-0.057) and stable $R^2$ scores across horizons and context lengths, outperforming or matching fully trained deep learning baselines such as GRU and LSTM. Inference latency remains under 0.05s per 100 points on a single MacBook Pro using CPU-only computation, confirming deployability without dedicated GPU or MPS acceleration. These findings highlight the potential of pretrained TSFMs to enable scalable, efficient, and training-free forecasting for modern network monitoring and management systems.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Time-Series Foundation Models for ISP Traffic Forecasting",
+		"URL": "https://arxiv.org/abs/2511.17529v2",
+		"author": [
+			{
+				"family": "Liu",
+				"given": "Fan"
+			},
+			{
+				"family": "Farkiani",
+				"given": "Behrooz"
+			},
+			{
+				"family": "Crowley",
+				"given": "Patrick"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					10,
+					29
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/CLF8E7QD",
+		"type": "webpage",
+		"abstract": "Modern web applications--from real-time content recommendation and dynamic pricing to CDN optimization--increasingly rely on time-series forecasting to deliver personalized experiences to billions of users. Large-scale Transformer-based models have achieved state-of-the-art performance in time-series forecasting but suffer from high computational costs, limiting their deployment in latency-sensitive web applications. To address this challenge, we propose a general inference acceleration framework that adapts speculative decoding to autoregressive time-series models. Our approach employs a smaller \"draft\" model to propose future time-series patches, which are then verified in parallel by a larger \"target\" model, reducing the number of sequential forward passes required. We address key technical challenges in adapting this technique from discrete language tokens to continuous time-series distributions, including the design of acceptance criteria for multivariate Gaussian patches and practical variants that balance efficiency with accuracy. Through experiments on time series forecasting benchmarks relevant to web applications, we demonstrate significant inference speedups while maintaining competitive accuracy. The framework requires no architectural modifications to existing foundation models, making it immediately applicable to accelerate deployed time-series forecasting systems. Our implementation can be found at https://github.com/PranavSubbaraman/STRIDE",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Accelerating Time Series Foundation Models with Speculative Decoding",
+		"URL": "https://arxiv.org/abs/2511.18191v1",
+		"author": [
+			{
+				"family": "Subbaraman",
+				"given": "Pranav"
+			},
+			{
+				"family": "Sun",
+				"given": "Fang"
+			},
+			{
+				"family": "Yao",
+				"given": "Yue"
+			},
+			{
+				"family": "Tang",
+				"given": "Huacong"
+			},
+			{
+				"family": "Luo",
+				"given": "Xiao"
+			},
+			{
+				"family": "Sun",
+				"given": "Yizhou"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					11,
+					22
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/MH2MPMVF",
+		"type": "webpage",
+		"abstract": "Time Series foundation models (TSFMs) deliver strong forecasting performance through large-scale pretraining, but their large parameter sizes make deployment costly. While knowledge distillation offers a natural and effective approach for model compression, techniques developed for general machine learning tasks are not directly applicable to time series forecasting due to the unique characteristics. To address this, we present DistilTS, the first distillation framework specifically designed for TSFMs. DistilTS addresses two key challenges: (1) task difficulty discrepancy, specific to forecasting, where uniform weighting makes optimization dominated by easier short-term horizons, while long-term horizons receive weaker supervision; and (2) architecture discrepancy, a general challenge in distillation, for which we design an alignment mechanism in the time series forecasting. To overcome these issues, DistilTS introduces horizon-weighted objectives to balance learning across horizons, and a temporal alignment strategy that reduces architectural mismatch, enabling compact models. Experiments on multiple benchmarks demonstrate that DistilTS achieves forecasting performance comparable to full-sized TSFMs, while reducing parameters by up to 1/150 and accelerating inference by up to 6000x. Code is available at: https://github.com/itsnotacie/DistilTS-ICASSP2026.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Distilling Time Series Foundation Models for Efficient Forecasting",
+		"URL": "https://arxiv.org/abs/2601.12785v1",
+		"author": [
+			{
+				"family": "Li",
+				"given": "Yuqi"
+			},
+			{
+				"family": "Ding",
+				"given": "Kuiye"
+			},
+			{
+				"family": "Yang",
+				"given": "Chuanguang"
+			},
+			{
+				"family": "Chen",
+				"given": "Szu-Yu"
+			},
+			{
+				"family": "Tian",
+				"given": "Yingli"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					1,
+					19
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/FQDJH7E5",
+		"type": "webpage",
+		"abstract": "Forecasting agricultural markets remains challenging due to nonlinear dynamics, structural breaks, and sparse data. A long-standing belief holds that simple time-series methods outperform more advanced alternatives. This paper provides the first systematic evidence that this belief no longer holds with modern time-series foundation models (TSFMs). Using USDA ERS monthly commodity price data from 1997-2025, we evaluate 17 forecasting approaches across four model classes, including traditional time-series, machine learning, deep learning, and five state-of-the-art TSFMs (Chronos, Chronos-2, TimesFM 2.5, Time-MoE, Moirai-2), and construct annual marketing year price predictions to compare with USDA's futures-based season-average price (SAP) forecasts. We show that zero-shot foundation models consistently outperform traditional time-series methods, machine learning, and deep learning architectures trained from scratch in both monthly and annual forecasting. Furthermore, foundation models remarkably outperform USDA's futures-based forecasts on three of four major commodities despite USDA's information advantage from forward-looking futures markets. Time-MoE delivers the largest accuracy gains, achieving 54.9% improvement on wheat and 18.5% improvement on corn relative to USDA ERS benchmarks on recent data (2017-2024 excluding COVID). These results point to a paradigm shift in agricultural forecasting.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "The Promise of Time-Series Foundation Models for Agricultural Forecasting: Evidence from Commodity Prices",
+		"title-short": "The Promise of Time-Series Foundation Models for Agricultural Forecasting",
+		"URL": "https://arxiv.org/abs/2601.06371v2",
+		"author": [
+			{
+				"family": "Wang",
+				"given": "Le"
+			},
+			{
+				"family": "Zhang",
+				"given": "Boyuan"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					1,
+					10
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/A8MPNF67",
+		"type": "webpage",
+		"abstract": "Time series foundation models have recently gained a lot of attention due to their ability to model complex time series data encompassing different domains including traffic, energy, and weather. Although they exhibit strong average zero-shot performance on forecasting tasks, their predictions on certain critical regions of the data are not always reliable, limiting their usability in real-world applications, especially when data exhibits unique trends. In this paper, we propose a selective forecasting framework to identify these critical segments of time series using shapelets. We learn shapelets using shift-invariant dictionary learning on the validation split of the target domain dataset. Utilizing distance-based similarity to these shapelets, we facilitate the user to selectively discard unreliable predictions and be informed of the model's realistic capabilities. Empirical results on diverse benchmark time series datasets demonstrate that our approach leveraging both zero-shot and full-shot fine-tuned models reduces the overall error by an average of 22.17% for zero-shot and 22.62% for full-shot fine-tuned model. Furthermore, our approach using zero-shot and full-shot fine-tuned models, also outperforms its random selection counterparts by up to 21.41% and 21.43% on one of the datasets.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Shapelets-Enriched Selective Forecasting using Time Series Foundation Models",
+		"URL": "https://arxiv.org/abs/2601.11821v1",
+		"author": [
+			{
+				"family": "Tomar",
+				"given": "Shivani"
+			},
+			{
+				"family": "Tirupathi",
+				"given": "Seshu"
+			},
+			{
+				"family": "Daly",
+				"given": "Elizabeth"
+			},
+			{
+				"family": "Dusparic",
+				"given": "Ivana"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					1,
+					16
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/XRD2DSQI",
+		"type": "webpage",
+		"abstract": "Time Series Foundation Models (TSFMs) have introduced zero-shot prediction capabilities that bypass the need for task-specific training. Whether these capabilities translate to mission-critical applications such as electricity demand forecasting--where accuracy, calibration, and robustness directly affect grid operations--remains an open question. We present a multi-dimensional benchmark evaluating four TSFMs (Chronos-Bolt, Chronos-2, Moirai-2, and TinyTimeMixer) alongside Prophet as an industry-standard baseline and two statistical references (SARIMA and Seasonal Naive), using ERCOT hourly load data from 2020 to 2024. All experiments run on consumer-grade hardware (AMD Ryzen 7, 16GB RAM, no GPU). The evaluation spans four axes: (1) context length sensitivity from 24 to 2048 hours, (2) probabilistic forecast calibration, (3) robustness under distribution shifts including COVID-19 lockdowns and Winter Storm Uri, and (4) prescriptive analytics for operational decision support. The top-performing foundation models achieve MASE values near 0.31 at long context lengths (C = 2048h, day-ahead horizon), a 47% reduction over the Seasonal Naive baseline. The inclusion of Prophet exposes a structural advantage of pre-trained models: Prophet fails when the fitting window is shorter than its seasonality period (MASE > 74 at 24-hour context), while TSFMs maintain stable accuracy even with minimal context because they recognise temporal patterns learned during pre-training rather than estimating them from scratch. Calibration varies substantially across models--Chronos-2 produces well-calibrated prediction intervals (95% empirical coverage at 90% nominal level) while both Moirai-2 and Prophet exhibit overconfidence (~70% coverage). We provide practical model selection guidelines and release the complete benchmark framework for reproducibility.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Time Series Foundation Models for Energy Load Forecasting on Consumer Hardware: A Multi-Dimensional Zero-Shot Benchmark",
+		"title-short": "Time Series Foundation Models for Energy Load Forecasting on Consumer Hardware",
+		"URL": "https://arxiv.org/abs/2602.10848v1",
+		"author": [
+			{
+				"family": "Simeone",
+				"given": "Luigi"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					11
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/NC9XMDCZ",
+		"type": "webpage",
+		"abstract": "Most time series foundation models are pretrained by directly predicting future observations, which often yields weakly structured latent representations that capture surface noise rather than coherent and predictable temporal dynamics. In this work, we introduce EIDOS, a foundation model family that shifts pretraining from future value prediction to latent-space predictive learning. We train a causal Transformer to predict the evolution of latent representations, encouraging the emergence of structured and temporally coherent latent states. To ensure stable targets for latent-space learning, we design a lightweight aggregation branch to construct target representations. EIDOS is optimized via a joint objective that integrates latent-space alignment, observational grounding to anchor representations to the input signal, and direct forecasting supervision. On the GIFT-Eval benchmark, EIDOS mitigates structural fragmentation in the representation space and achieves state-of-the-art performance. These results demonstrate that constraining models to learn predictable latent dynamics is a principled step toward more robust and reliable time series foundation models.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "EIDOS: Latent-Space Predictive Learning for Time Series Foundation Models",
+		"title-short": "EIDOS",
+		"URL": "https://arxiv.org/abs/2602.14024v1",
+		"author": [
+			{
+				"family": "Zhou",
+				"given": "Xinxing"
+			},
+			{
+				"family": "Yao",
+				"given": "Qingren"
+			},
+			{
+				"family": "Zhao",
+				"given": "Yiji"
+			},
+			{
+				"family": "Liu",
+				"given": "Chenghao"
+			},
+			{
+				"family": "Salim",
+				"given": "Flora"
+			},
+			{
+				"family": "Yuan",
+				"given": "Xiaojie"
+			},
+			{
+				"family": "Wen",
+				"given": "Yanlong"
+			},
+			{
+				"family": "Jin",
+				"given": "Ming"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					15
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/B5IYNJM3",
+		"type": "webpage",
+		"abstract": "Time series forecasting is a fundamental problem with applications in climate, energy, healthcare, and finance. Many existing approaches require domain-specific feature engineering and substantial labeled data for each task. We introduce PatchFormer, a patch-based time series foundation model that uses hierarchical masked reconstruction for self-supervised pretraining and lightweight adapters for efficient transfer. PatchFormer segments time series into patches and learns multiscale temporal representations with learnable aggregation across temporal scales. Pretraining uses masked patch reconstruction with dynamic masking and objectives that encourage both local accuracy and global consistency, followed by cross-domain knowledge distillation. Experiments on 24 benchmark datasets spanning weather, energy, traffic, finance, and healthcare demonstrate state-of-the-art zero-shot multi-horizon forecasting, reducing mean squared error by 27.3 percent relative to strong baselines while requiring 94 percent less task-specific training data. The model exhibits near log-linear scaling with more pretraining data up to 100 billion points and processes length-512 sequences 3.8x faster than full-sequence transformers.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "PatchFormer: A Patch-Based Time Series Foundation Model with Hierarchical Masked Reconstruction and Cross-Domain Transfer Learning for Zero-Shot Multi-Horizon Forecasting",
+		"title-short": "PatchFormer",
+		"URL": "https://arxiv.org/abs/2601.20845v1",
+		"author": [
+			{
+				"family": "Imanov",
+				"given": "Olaf Yunus Laitinen"
+			},
+			{
+				"family": "Kulali",
+				"given": "Derya Umut"
+			},
+			{
+				"family": "Yilmaz",
+				"given": "Taner"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					1,
+					28
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/GF4MRII9",
+		"type": "webpage",
+		"abstract": "Time Series Foundation Models (TSFMs) achieve strong zero-shot forecasting through large-scale pre-training, but adapting them to downstream domains under distribution shift remains challenging. Existing solutions face a trade-off: Parametric Adaptation can cause catastrophic forgetting and requires costly multi-domain maintenance, while Non-Parametric Retrieval improves forecasts but incurs high inference latency due to datastore search. We propose Parametric Memory Distillation and implement it as TS-Memory, a lightweight memory adapter that augments frozen TSFMs. TS-Memory is trained in two stages. First, we construct an offline, leakage-safe kNN teacher that synthesizes confidence-aware quantile targets from retrieved futures. Second, we distill this retrieval-induced distributional correction into a lightweight memory adapter via confidence-gated supervision. During inference, TS-Memory fuses memory and backbone predictions with constant-time overhead, enabling retrieval-free deployment. Experiments across diverse TSFMs and benchmarks demonstrate consistent improvements in both point and probabilistic forecasting over representative adaptation methods, with efficiency comparable to the frozen backbone.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "TS-Memory: Plug-and-Play Memory for Time Series Foundation Models",
+		"title-short": "TS-Memory",
+		"URL": "https://arxiv.org/abs/2602.11550v1",
+		"author": [
+			{
+				"family": "Lyu",
+				"given": "Sisuo"
+			},
+			{
+				"family": "Zhong",
+				"given": "Siru"
+			},
+			{
+				"family": "Chen",
+				"given": "Tiegang"
+			},
+			{
+				"family": "Ruan",
+				"given": "Weilin"
+			},
+			{
+				"family": "Liu",
+				"given": "Qingxiang"
+			},
+			{
+				"family": "Lv",
+				"given": "Taiqiang"
+			},
+			{
+				"family": "Wen",
+				"given": "Qingsong"
+			},
+			{
+				"family": "Wong",
+				"given": "Raymond Chi-Wing"
+			},
+			{
+				"family": "Liang",
+				"given": "Yuxuan"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					12
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/2I4M6N3X",
+		"type": "webpage",
+		"abstract": "This study introduces Universal Delay Embedding (UDE), a pretrained foundation model designed to revolutionize time-series forecasting through principled integration of delay embedding representation and Koopman operator prediction. Leveraging Takens' embedding theorem, UDE as a dynamical representation of observed data constructs two-dimensional subspace patches from Hankel matrices, theoretically preserving dynamical and topological properties of underlying dynamical systems. Such patches are viewed as images, which can be efficiently processed by exploiting advanced deep learning technologies. Computationally, these patches further serve as tokens for learning a self-attention encoder, thus enabling accurate prediction of nonlinear time-series by a finite-dimensional Koopman operator in a linear manner in a latent space. Extensive evaluations across various benchmarks and real-world climate datasets demonstrate over 20% average reduction in mean squared error versus state-of-the-art foundation models, alongside superior generalization in fine-tuning scenarios. In particular, the learned dynamical representations and Koopman operator prediction forms from the patches exhibit exceptional interpretability, with consistent identification of topologically informative subspaces and robust encoding of domain-invariant dynamics, establishing UDE as a scalable, interpretable framework for universal time-series modeling and forecasting with broad scientific and industrial applicability.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "A Time-Series Foundation Model by Universal Delay Embedding",
+		"URL": "https://arxiv.org/abs/2509.12080v1",
+		"author": [
+			{
+				"family": "Wang",
+				"given": "Zijian"
+			},
+			{
+				"family": "Tao",
+				"given": "Peng"
+			},
+			{
+				"family": "Shi",
+				"given": "Jifan"
+			},
+			{
+				"family": "Bao",
+				"given": "Rui"
+			},
+			{
+				"family": "Liu",
+				"given": "Rui"
+			},
+			{
+				"family": "Chen",
+				"given": "Luonan"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					9,
+					15
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/AU5IQ68V",
+		"type": "webpage",
+		"abstract": "Time Series Foundation Models (TSFMs) have recently achieved state-of-the-art performance in univariate forecasting on new time series simply by conditioned on a brief history of past values. Their success demonstrates that large-scale pretraining across diverse domains can acquire the inductive bias to generalize from temporal patterns in a brief history. However, most TSFMs are unable to leverage covariates -- future-available exogenous variables critical for accurate forecasting in many applications -- due to their domain-specific nature and the lack of associated inductive bias. We propose TFMAdapter, a lightweight, instance-level adapter that augments TSFMs with covariate information without fine-tuning. Instead of retraining, TFMAdapter operates on the limited history provided during a single model call, learning a non-parametric cascade that combines covariates with univariate TSFM forecasts. However, such learning would require univariate forecasts at all steps in the history, requiring too many calls to the TSFM. To enable training on the full historical context while limiting TSFM invocations, TFMAdapter uses a two-stage method: (1) generating pseudo-forecasts with a simple regression model, and (2) training a Gaussian Process regressor to refine predictions using both pseudo- and TSFM forecasts alongside covariates. Extensive experiments on real-world datasets demonstrate that TFMAdapter consistently outperforms both foundation models and supervised baselines, achieving a 24-27\\% improvement over base foundation models with minimal data and computational overhead. Our results highlight the potential of lightweight adapters to bridge the gap between generic foundation models and domain-specific forecasting needs.",
+		"container-title": "arXiv.org",
+		"DOI": "10.1145/3746252.3761272",
+		"language": "en",
+		"note": "DOI: 10.1145/3746252.3761272",
+		"title": "TFMAdapter: Lightweight Instance-Level Adaptation of Foundation Models for Forecasting with Covariates",
+		"title-short": "TFMAdapter",
+		"URL": "https://arxiv.org/abs/2509.13906v1",
+		"author": [
+			{
+				"family": "Dange",
+				"given": "Afrin"
+			},
+			{
+				"family": "Sarawagi",
+				"given": "Sunita"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					9,
+					17
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/NMEQKPI5",
+		"type": "article",
+		"abstract": "Time series foundation models (TSFMs) offer strong zero-shot forecasting via large-scale pre-training, yet fine-tuning remains critical for boosting performance in domains with limited public data. With the growing number of TSFMs, efficiently identifying the best model for downstream fine-tuning becomes increasingly challenging. In this work, we introduce TimeTic, a transferability estimation framework that recasts model selection as an in-context-learning problem: given observations on known (source) datasets, it predicts how a TSFM will perform after fine-tuning on a downstream (target) dataset. TimeTic flexibly organizes the observed model-data relationships as contextual information, allowing it to adapt seamlessly to various test-time scenarios. Leveraging the natural tabular structure formed by dataset meta-features, model characteristics, and fine-tuned performance, we employ tabular foundation models to serve as in-context learners. We further introduce a novel model characterization based on entropy evolution across model layers, capturing embedding-space distinctions and enabling TimeTic to generalize across arbitrary model sets. We establish a comprehensive benchmark for transferability estimation including 10 datasets, 10 foundation models, and 3 forecasting tasks. On this benchmark, TimeTic's estimation demonstrates strong alignment with actual fine-tuned performance for previously unseen datasets, achieving a mean rank correlation of approximately 0.6 and a 30% improvement compared to using zero-shot performance as the transferability score.",
+		"DOI": "10.48550/arXiv.2509.23695",
+		"note": "arXiv:2509.23695 [cs]",
+		"number": "arXiv:2509.23695",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Estimating Time Series Foundation Model Transferability via In-Context Learning",
+		"URL": "http://arxiv.org/abs/2509.23695",
+		"author": [
+			{
+				"family": "Yao",
+				"given": "Qingren"
+			},
+			{
+				"family": "Jin",
+				"given": "Ming"
+			},
+			{
+				"family": "Zhang",
+				"given": "Chengqi"
+			},
+			{
+				"family": "Yang",
+				"given": "Chao-Han Huck"
+			},
+			{
+				"family": "Qi",
+				"given": "Jun"
+			},
+			{
+				"family": "Pan",
+				"given": "Shirui"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					9,
+					28
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/U7QRW992",
+		"type": "article",
+		"abstract": "Financial time series forecasting is central to trading, portfolio optimization, and risk management, yet it remains challenging due to noisy, non-stationary, and heterogeneous data. Recent advances in time series foundation models (TSFMs), inspired by large language models, offer a new paradigm for learning generalizable temporal representations from large and diverse datasets. This paper presents the first comprehensive empirical study of TSFMs in global financial markets. Using a large-scale dataset of daily excess returns across diverse markets, we evaluate zero-shot inference, fine-tuning, and pre-training from scratch against strong benchmark models. We find that off-the-shelf pre-trained TSFMs perform poorly in zero-shot and fine-tuning settings, whereas models pre-trained from scratch on financial data achieve substantial forecasting and economic improvements, underscoring the value of domain-specific adaptation. Increasing the dataset size, incorporating synthetic data augmentation, and applying hyperparameter tuning further enhance performance.",
+		"DOI": "10.2139/ssrn.577056",
+		"note": "arXiv:2511.18578 [q-fin]",
+		"source": "arXiv.org",
+		"title": "Re(Visiting) Time Series Foundation Models in Finance",
+		"URL": "http://arxiv.org/abs/2511.18578",
+		"author": [
+			{
+				"family": "Rahimikia",
+				"given": "Eghbal"
+			},
+			{
+				"family": "Ni",
+				"given": "Hao"
+			},
+			{
+				"family": "Wang",
+				"given": "Weiguan"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					11,
+					23
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/9Y56V662",
+		"type": "webpage",
+		"abstract": "The success of large-scale pre-training paradigm, exemplified by Large Language Models (LLMs), has inspired the development of Time Series Foundation Models (TSFMs). However, their application to financial candlestick (K-line) data remains limited, often underperforming non-pre-trained architectures. Moreover, existing TSFMs often overlook crucial downstream tasks such as volatility prediction and synthetic data generation. To address these limitations, we propose Kronos, a unified, scalable pre-training framework tailored to financial K-line modeling. Kronos introduces a specialized tokenizer that discretizes continuous market information into token sequences, preserving both price dynamics and trade activity patterns. We pre-train Kronos using an autoregressive objective on a massive, multi-market corpus of over 12 billion K-line records from 45 global exchanges, enabling it to learn nuanced temporal and cross-asset representations. Kronos excels in a zero-shot setting across a diverse set of financial tasks. On benchmark datasets, Kronos boosts price series forecasting RankIC by 93% over the leading TSFM and 87% over the best non-pre-trained baseline. It also achieves a 9% lower MAE in volatility forecasting and a 22% improvement in generative fidelity for synthetic K-line sequences. These results establish Kronos as a robust, versatile foundation model for end-to-end financial time series analysis. Our pre-trained model is publicly available at https://github.com/shiyu-coder/Kronos.",
+		"container-title": "arXiv.org",
+		"language": "en",
+		"title": "Kronos: A Foundation Model for the Language of Financial Markets",
+		"title-short": "Kronos",
+		"URL": "https://arxiv.org/abs/2508.02739v1",
+		"author": [
+			{
+				"family": "Shi",
+				"given": "Yu"
+			},
+			{
+				"family": "Fu",
+				"given": "Zongliang"
+			},
+			{
+				"family": "Chen",
+				"given": "Shuo"
+			},
+			{
+				"family": "Zhao",
+				"given": "Bohan"
+			},
+			{
+				"family": "Xu",
+				"given": "Wei"
+			},
+			{
+				"family": "Zhang",
+				"given": "Changshui"
+			},
+			{
+				"family": "Li",
+				"given": "Jian"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					2
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/NCBGMY43",
+		"type": "article",
+		"abstract": "In-context learning, the ability of large language models to perform tasks using only examples provided in the prompt, has recently been adapted for time series forecasting. This paradigm enables zero-shot prediction, where past values serve as context for forecasting future values, making powerful forecasting tools accessible to non-experts and increasing the performance when training data are scarce. Most existing zero-shot forecasting approaches rely on transformer architectures, which, despite their success in language, often fall short of expectations in time series forecasting, where recurrent models like LSTMs frequently have the edge. Conversely, while LSTMs are well-suited for time series modeling due to their state-tracking capabilities, they lack strong in-context learning abilities. We introduce TiRex that closes this gap by leveraging xLSTM, an enhanced LSTM with competitive in-context learning skills. Unlike transformers, state-space models, or parallelizable RNNs such as RWKV, TiRex retains state-tracking, a critical property for long-horizon forecasting. To further facilitate its state-tracking ability, we propose a training-time masking strategy called CPM. TiRex sets a new state of the art in zero-shot time series forecasting on the HuggingFace benchmarks GiftEval and Chronos-ZS, outperforming significantly larger models including TabPFN-TS (Prior Labs), Chronos Bolt (Amazon), TimesFM (Google), and Moirai (Salesforce) across both short- and long-term forecasts.",
+		"DOI": "10.48550/arXiv.2505.23719",
+		"note": "arXiv:2505.23719 [cs]",
+		"number": "arXiv:2505.23719",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+		"title-short": "TiRex",
+		"URL": "http://arxiv.org/abs/2505.23719",
+		"author": [
+			{
+				"family": "Auer",
+				"given": "Andreas"
+			},
+			{
+				"family": "Podest",
+				"given": "Patrick"
+			},
+			{
+				"family": "Klotz",
+				"given": "Daniel"
+			},
+			{
+				"family": "Böck",
+				"given": "Sebastian"
+			},
+			{
+				"family": "Klambauer",
+				"given": "Günter"
+			},
+			{
+				"family": "Hochreiter",
+				"given": "Sepp"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					11,
+					2
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/MPFFQLM3",
+		"type": "article",
+		"abstract": "Foundation models (FMs) have transformed natural language processing, but their success has not yet translated to time series forecasting. Existing time series foundation models (TSFMs), often based on transformer variants, struggle with generalization across varying context and target lengths, lack adaptability to different sampling rates, and are computationally inefficient. We introduce FlowState, a novel TSFM architecture that addresses these challenges through two key innovations: a state space model (SSM) based encoder and a functional basis decoder. This design enables continuous-time modeling and dynamic time-scale adjustment, allowing FlowState to inherently generalize across all possible temporal resolutions, and dynamically adjust the forecasting horizons. In contrast to other state-of-the-art TSFMs, which require training data across all possible sampling rates to memorize patterns at each scale, FlowState inherently adapts its internal dynamics to the input scale, enabling smaller models, reduced data requirements, and improved efficiency. We further propose an efficient pretraining strategy that improves robustness and accelerates training. Despite being the smallest model, FlowState outperforms all other models and is state-of-the-art for the GIFT-ZS and the Chronos-ZS benchmarks. Ablation studies confirm the effectiveness of its components, and we demonstrate its unique ability to adapt online to varying input sampling rates.",
+		"DOI": "10.48550/arXiv.2508.05287",
+		"note": "arXiv:2508.05287 [cs]",
+		"number": "arXiv:2508.05287",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "FlowState: Sampling Rate Invariant Time Series Forecasting",
+		"title-short": "FlowState",
+		"URL": "http://arxiv.org/abs/2508.05287",
+		"author": [
+			{
+				"family": "Graf",
+				"given": "Lars"
+			},
+			{
+				"family": "Ortner",
+				"given": "Thomas"
+			},
+			{
+				"family": "Woźniak",
+				"given": "Stanisław"
+			},
+			{
+				"family": "Pantazi",
+				"given": "Angeliki"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					8,
+					19
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/DC9AK8BS",
+		"type": "article",
+		"abstract": "We introduce Sundial, a family of native, flexible, and scalable time series foundation models. To predict the next-patch's distribution, we propose a TimeFlow Loss based on flow-matching, which facilitates native pre-training of Transformers on continuous-valued time series without discrete tokenization. Conditioned on arbitrary-length time series, our models are pre-trained without specifying any prior distribution and can generate multiple probable predictions, achieving more flexibility in representation learning than using parametric densities. Towards time series foundation models, we leverage minimal but crucial adaptations of Transformers and curate TimeBench with one trillion time points, comprising mostly real-world datasets and synthetic data. By mitigating mode collapse via TimeFlow Loss, we pre-train a family of Sundial models on TimeBench, which achieve unprecedented model capacity and generalization performance. In addition to excellent scalability, Sundial achieves state-of-the-art results on both point and probabilistic forecasting benchmarks with a just-in-time inference speed, i.e., making zero-shot predictions within a few milliseconds. We believe that Sundial's pioneering generative forecasting capability can improve model reliability in real-world decision-making. Code is available at: https://github.com/thuml/Sundial.",
+		"DOI": "10.48550/arXiv.2502.00816",
+		"note": "arXiv:2502.00816 [cs]",
+		"number": "arXiv:2502.00816",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+		"title-short": "Sundial",
+		"URL": "http://arxiv.org/abs/2502.00816",
+		"author": [
+			{
+				"family": "Liu",
+				"given": "Yong"
+			},
+			{
+				"family": "Qin",
+				"given": "Guo"
+			},
+			{
+				"family": "Shi",
+				"given": "Zhiyuan"
+			},
+			{
+				"family": "Chen",
+				"given": "Zhi"
+			},
+			{
+				"family": "Yang",
+				"given": "Caiyin"
+			},
+			{
+				"family": "Huang",
+				"given": "Xiangdong"
+			},
+			{
+				"family": "Wang",
+				"given": "Jianmin"
+			},
+			{
+				"family": "Long",
+				"given": "Mingsheng"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					11,
+					5
+				]
+			]
+		}
+	},
+	{
+		"id": "http://zotero.org/groups/6442749/items/X9S6ZKMI",
+		"type": "article",
+		"abstract": "We present Timer-XL, a causal Transformer for unified time series forecasting. To uniformly predict multidimensional time series, we generalize next token prediction, predominantly adopted for 1D token sequences, to multivariate next token prediction. The paradigm formulates various forecasting tasks as a long-context prediction problem. We opt for decoder-only Transformers that capture causal dependencies from varying-length contexts for unified forecasting, making predictions on non-stationary univariate time series, multivariate series with complicated dynamics and correlations, as well as covariate-informed contexts that include exogenous variables. Technically, we propose a universal TimeAttention to capture fine-grained intra- and inter-series dependencies of flattened time series tokens (patches), which is further enhanced by deft position embedding for temporal causality and variable equivalence. Timer-XL achieves state-of-the-art performance across task-specific forecasting benchmarks through a unified approach. Based on large-scale pre-training, Timer-XL achieves state-of-the-art zero-shot performance, making it a promising architecture for pre-trained time series models. Code is available at this repository: https://github.com/thuml/Timer-XL.",
+		"DOI": "10.48550/arXiv.2410.04803",
+		"note": "arXiv:2410.04803 [cs]",
+		"number": "arXiv:2410.04803",
+		"publisher": "arXiv",
+		"source": "arXiv.org",
+		"title": "Timer-XL: Long-Context Transformers for Unified Time Series Forecasting",
+		"title-short": "Timer-XL",
+		"URL": "http://arxiv.org/abs/2410.04803",
+		"author": [
+			{
+				"family": "Liu",
+				"given": "Yong"
+			},
+			{
+				"family": "Qin",
+				"given": "Guo"
+			},
+			{
+				"family": "Huang",
+				"given": "Xiangdong"
+			},
+			{
+				"family": "Wang",
+				"given": "Jianmin"
+			},
+			{
+				"family": "Long",
+				"given": "Mingsheng"
+			}
+		],
+		"accessed": {
+			"date-parts": [
+				[
+					"2026",
+					2,
+					25
+				]
+			]
+		},
+		"issued": {
+			"date-parts": [
+				[
+					"2025",
+					3,
+					2
+				]
+			]
+		}
+	}
+]

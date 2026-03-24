@@ -1,0 +1,1 @@
+metric: ip  # Use l2 instead if normalize_embeddings is false.

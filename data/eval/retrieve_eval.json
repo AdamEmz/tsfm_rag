@@ -1,0 +1,704 @@
+{
+  "items": [
+    {
+      "question": "What is a time series foundation model?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.5731639862060547,
+          "chunk_id": "22_0023",
+          "paper_id": 22,
+          "source_id": "2507.07296",
+          "title": "Time Series Foundation Models for Multivariate Financial Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2507.07296",
+          "published": "2025-07-09",
+          "rerank_score": 8.105981826782227,
+          "rank": 1,
+          "excerpt": "2.3 Preliminaries on Time Series Foundation Models Foundation models are large neural networks pretrained on massive unlabelled datasets using self-supervised objectives to learn domain-agnostic representations. After this pretraining phase, either all parameters or only a small subset of their parameters (or an added task-specific head) is fine-tuned on labelled data, enabling powerful few-shot adaptation across a wide range of downstream tasks [29]. Time series data consist of observations indexed by time, represented either as a univariate sequence x = {xt}T t=1, xt ∈ R, or as a multivariate sequence X = {xt}T t=1, xt ∈ RN. Effective analysis must capture both autocorrelation (temporal dependencies within each channel) and cross-correlation (interactions across channels). Time Series Foundation Models (TSFMs) extend the foundation-model paradigm to time series data by first pretraining a deep-learning based backbone (typically a transformer) on broad, heterogeneous corpora of 7"
+        },
+        {
+          "score": 0.5528730154037476,
+          "chunk_id": "28_0047",
+          "paper_id": 28,
+          "source_id": "2403.02534",
+          "title": "Towards Foundation Time Series Model: To Synthesize Or Not To Synthesize?",
+          "url": "https://arxiv.org/abs/2403.02534",
+          "published": "2024-03-04",
+          "rerank_score": 7.454489231109619,
+          "rank": 2,
+          "excerpt": "Towards Foundation Time Series Model: To Synthesize Or Not To Synthesize? A PREPRINT variability in performance when the source dataset is altered, thereby conferring an advantage in situations requiring consistent forecasting quality across different source datasets. Notably, our approach demonstrates superior performance compared to ForecastPFN (FPFN) across all granularities of the M3 source dataset, while Dlinear exhibits near-optimal performance for the M4 source dataset."
+        },
+        {
+          "score": 0.6007757186889648,
+          "chunk_id": "34_0003",
+          "paper_id": 34,
+          "source_id": "2502.10235",
+          "title": "AdaPTS: Adapting Univariate Foundation Models to Probabilistic Multivariate Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2502.10235",
+          "published": "2025-02-14",
+          "rerank_score": 7.045668125152588,
+          "rank": 3,
+          "excerpt": "Existing foundation models (FMs) for time series forecast- ing, such as Chronos (Ansari et al., 2024), are typically trained for univariate forecasting tasks due to tractability constraints, as the wide range of real world time series prob- lems typically have different numbers of features. Even 1 arXiv:2502.10235v1 [stat.ML] 14 Feb 2025"
+        },
+        {
+          "score": 0.5715882182121277,
+          "chunk_id": "1_0000",
+          "paper_id": 1,
+          "source_id": "2405.02358",
+          "title": "Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey",
+          "url": "https://arxiv.org/abs/2405.02358",
+          "published": "2025-09-17",
+          "rerank_score": 6.973933696746826,
+          "rank": 4,
+          "excerpt": "1 Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey Jiexia Ye, Yongzi Yu, Weiqi Zhang, Le Wang, Jia Li*, Fugee Tsung Abstract—Time series data are ubiquitous across diverse real- world applications, making time series analysis critically impor- tant. Traditional approaches are largely task-specific, offering limited functionality and poor transferability. In recent years, foundation models have revolutionized NLP and CV with their remarkable cross-task transferability, zero-/few-shot learning capabilities, and multimodal integration capacity. This success has motivated increasing efforts to explore foundation models for addressing time series modeling challenges. Although some tutorials and surveys were published in the early stages of this field, the rapid pace of recent developments necessitates a more comprehensive and in-depth synthesis to cover the latest advances. Our survey aims to fill this gap by introducing a modality-aware, challenge-oriented perspective, which reveals how foundation models pre-trained on different modalities face distinct hurdles when adapted to time series tasks."
+        },
+        {
+          "score": 0.5501647591590881,
+          "chunk_id": "32_0004",
+          "paper_id": 32,
+          "source_id": "2503.04118",
+          "title": "TimeFound: A Foundation Model for Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2503.04118",
+          "published": "2025-03-06",
+          "rerank_score": 6.772946357727051,
+          "rank": 5,
+          "excerpt": "In this work, we continue exploring the development of effective foundation models for time series forecasting, and propose TimeFound, a transformer-based time series foundation model. In terms of the architecture, we employ an encoder-decoder design for time series modeling and forecasting, where the encoder enables contextual understanding of historical trends while the decoder maintains the causal future prediction. To tokenize time series data, we adopt a multi-resolution patching method that performs multiple divisions with different patch sizes, rather than fix-size patching. This design is driven by the need for a foundation model to deal with the time series across various domains with distinct dynamics and frequencies. In addition, even the same time series can exhibit diverse variations and fluctuations at different temporal scales [Ding et al., 2024, Chen et al., 2024]. Our approach facilitates the capture of temporal patterns at multiple scales, enhancing the model’s ability to handle diverse forecasting scenarios. We pre-train TimeFound in two size (TimeFound-Base-200M and TimeFound-Large-710M) using datasets opened by [Ansari et al., 2024]."
+        }
+      ]
+    },
+    {
+      "question": "What is TimesFM?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.5577908754348755,
+          "chunk_id": "17_0035",
+          "paper_id": 17,
+          "source_id": "2411.02941v1",
+          "title": "A Mamba Foundation Model for Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2411.02941v1",
+          "published": "2024-11-05",
+          "rerank_score": 6.555069446563721,
+          "rank": 1,
+          "excerpt": "TimesFM, pre-trained on Weather datasets, is excluded from evaluation on these datasets, and its results are represented by a dash (−). Red: the best, Blue: the 2nd best."
+        },
+        {
+          "score": 0.5533740520477295,
+          "chunk_id": "78_0032",
+          "paper_id": 78,
+          "source_id": "2511.18578",
+          "title": "Re(Visiting) Time Series Foundation Models in Finance",
+          "url": "https://arxiv.org/abs/2511.18578",
+          "published": "2025-11-23",
+          "rerank_score": 6.024920463562012,
+          "rank": 2,
+          "excerpt": "2.3 TimesFM TimesFM (Das et al., 2024), proposed by Google, is another representative TSFM, differing from Chronos primarily in its continuous representation and training objective. Whereas Chronos discretizes time series data via scaling and quantization to produce tokenized sequences suitable for LLM-style autoregressive modeling, TimesFM represents time series directly in a continuous latent space and is optimized under a supervised regression loss. The model naturally extends to multivariate time series and retains a strong connection to LLMs through its Transformer-based architecture. Embedding.Recall thatx 1:T is ad-dimensional time series of lengthT. Instead of tokenizing each scalar observation, TimesFM partitions the input into a sequence of patches, where each patch pi ∈R L×d containsLconsecutive time steps: pi = [x(i−1)L+1,x (i−1)L+2, . . . ,xiL], i= 1, . . . , M:=T /L.(6) For simplicity, in Equation (6), we assume thatTis an integer multiple ofL; otherwise, the sequence can be padded to satisfy this condition."
+        },
+        {
+          "score": 0.3948225975036621,
+          "chunk_id": "52_0013",
+          "paper_id": 52,
+          "source_id": "2507.08858v1",
+          "title": "Foundation models for time series forecasting: Application in conformal prediction",
+          "url": "https://arxiv.org/abs/2507.08858v1",
+          "published": "2025-07-09",
+          "rerank_score": 5.783793926239014,
+          "rank": 3,
+          "excerpt": "By embedding these patches with positional information and processing them through a transformer with causal self-attention, TimesFM efficiently captures both short-term intra-patch patterns and long- term inter-patch dependencies, drastically reducing the effective sequence length and com- putational overhead compared to stepwise approaches. The model is trained using a re- gression objective (mean squared error) to predict entire blocks of future values in a single forward pass. As a result, TimesFM is fast, even for forecasting over extensive horizons. Although its substantial parameter count (around 200 million) and extensive pretraining on 3"
+        },
+        {
+          "score": 0.39622971415519714,
+          "chunk_id": "78_0035",
+          "paper_id": 78,
+          "source_id": "2511.18578",
+          "title": "Re(Visiting) Time Series Foundation Models in Finance",
+          "url": "https://arxiv.org/abs/2511.18578",
+          "published": "2025-11-23",
+          "rerank_score": 4.827573776245117,
+          "rank": 4,
+          "excerpt": "Unlike Chronos, which is trained with a cross-entropy loss over discrete tokens, TimesFM is opti- mized directly on the continuous prediction error using the mean squared error (MSE) loss between the observed outputp i and the model-estimated ˆpi at the forecasting horizon. During inference, TimesFM supports multi-step forecasting through a rolling-window strategy, recursively feeding pre- dicted patches back into the model to generate longer-horizon forecasts. This continuous formulation eliminates the need for quantization or dequantization, allowing TimesFM to learn smooth represen- tations and capture fine-grained temporal variations without discretization artifacts. 3 Methodology 3.1 Problem Setup Under the probability space (Ω,F,P), consider a financial market consisting ofMassets. LetS (i) := \u0010 S(i) t \u0011 t∈T denote the price series of thei th asset, whereTis the range of the time index on a daily basis andi∈ {1,· · ·, M}is the asset index. LetD (i) t denote the cash dividend (or other cash distribution) paid by assetibetween timet−1 andt. The corresponding one-day return is defined byr (i) t := S(i) t +D(i) t −S(i) t−1 S(i) t−1 ."
+        },
+        {
+          "score": 0.4325822591781616,
+          "chunk_id": "50_0002",
+          "paper_id": 50,
+          "source_id": "2506.08113v2",
+          "title": "Benchmarking Pre-Trained Time Series Models for Electricity Price Forecasting",
+          "url": "https://arxiv.org/abs/2506.08113v2",
+          "published": "2025-06-09",
+          "rerank_score": 3.840228319168091,
+          "rank": 5,
+          "excerpt": "A specific field of application is electricity price forecasting (EPF), a well-established time series forecasting task focused on wholesale electricity prices [2]. In Europe, for example, the primary electricity auction, namely the day-ahead auction (DAA), takes place daily at noon, determining a single clearing price for each hour of the following day [3]. Researchers are currently discussing several TSFMs in the literature. For example, Chronos models are built on preexisting LLM architectures, using the T5 model architecture, and trained on a combination of existing and synthetic time series data [4]. Similarly, TimesFM is trained on a large corpus of time series data, employing a decoder-only architecture [5]. Time-MoE uses a sparse mixture-of-experts (MoE) architecture, which activates only a subset of its parameters during inference, preserving computational efficiency despite the high total number of parameters. The model is trained on an extensive dataset that contains 300 billion time points [6]. Morai was trained on the LOTSA dataset, containing more than 27 billion observations, to train its masked encoder architecture [1]."
+        }
+      ]
+    },
+    {
+      "question": "What is Chronos?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.470760315656662,
+          "chunk_id": "22_0039",
+          "paper_id": 22,
+          "source_id": "2507.07296",
+          "title": "Time Series Foundation Models for Multivariate Financial Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2507.07296",
+          "published": "2025-07-09",
+          "rerank_score": 6.2089948654174805,
+          "rank": 1,
+          "excerpt": "Particularly noteworthy is the inclusion of Bitcoin price data, which may enhance transferability to financial forecasting tasks due to its closer alignment with the target domain. A full list of pretraining datasets is provided in Appendix A.1. 2.6.2 Chronos Chronos is a pretrained, probabilistic time series foundation model developed by Amazon introduced as part of the Chronos framework, which repurposes large language models for forecasting tasks [64]. Unlike traditional time series models that operate on continuous real values, Chronos-Bolt first discretises the input space using a fixed vocabulary of quantised bins, allowing the use of transformer-based language models with minimal architectural modifications. As illustrated in Figure 5, the input historical time series is first normalised via mean scaling. The normalised values are then quantised into a finite set of discrete tokens using uniform binning. This yields a tokenised sequence analogous to word tokens in NLP, which can be processed by a standard language model."
+        },
+        {
+          "score": 0.44480064511299133,
+          "chunk_id": "57_0013",
+          "paper_id": 57,
+          "source_id": "2510.19236",
+          "title": "Understanding the Implicit Biases of Design Choices for Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2510.19236",
+          "published": "2025-10-22",
+          "rerank_score": 5.535280227661133,
+          "rank": 2,
+          "excerpt": "From the perspective of “knobs,” Chronos is peculiar relative to other TSFMs in several ways: it tokenizes time series values using scaling and quantization into a fixed vocabulary, and then it trains ex- isting transformer-based language model architectures on these tokenized time series via a cross- entropy loss, rather than using a continuous embedding and regression-based loss. To “improve” the original Chronos model, Chronos-Bolt was developed. Chronos-Bolt replaced quantization with a continuous embedding to preserve distances better, and the discrete cross-entropy loss with theL 1-based quantile loss, which has been commonly used in probabilistic forecasting methods, e.g., MQ-(R)CNN/Transformer (Wen et al., 2018; Park et al., 2022; Eisenach et al., 2022). These changes were motivated by intuitive considerations in developing forecasting meth- ods, as outlined above, and they were ablated and validated on well-established benchmarks."
+        },
+        {
+          "score": 0.4209309220314026,
+          "chunk_id": "22_0041",
+          "paper_id": 22,
+          "source_id": "2507.07296",
+          "title": "Time Series Foundation Models for Multivariate Financial Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2507.07296",
+          "published": "2025-07-09",
+          "rerank_score": 4.147940158843994,
+          "rank": 3,
+          "excerpt": "The model is trained using categorical cross-entropy loss over token IDs. This corresponds to modelling the time series as a sequence of categorical variables, thereby enabling regression via classification. Despite the categorical nature of the objective, the model can express complex and potentially multimodal output distributions, a key advantage for probabilistic forecasting. Chronos is pre-trained on a variety of datasets across several domains, although it is important to note that these spanned only energy, nature, transport and web datasets, and the exclusion of any finance related datasets is noteworthy. The specific list of datasets used during pre-training is provided in Appendix A.2. During inference, Chronos operates autoregressively. Given a sequence of context tokens, it predicts the next token’s distribution and samples from it to generate the next step. This sampled token is then appended to the input, and the process is repeated for the desired forecast horizon. The sampled tokens are then mapped back to real values using the dequantisation function and unscaled to produce the final forecast."
+        },
+        {
+          "score": 0.5441156029701233,
+          "chunk_id": "57_0031",
+          "paper_id": 57,
+          "source_id": "2510.19236",
+          "title": "Understanding the Implicit Biases of Design Choices for Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2510.19236",
+          "published": "2025-10-22",
+          "rerank_score": 2.21537184715271,
+          "rank": 4,
+          "excerpt": "In a continuous embedding, the topology ofRis inherently preserved by the continuity of information versus more global information. This bias affects both self-attention and cross- attention in a Transformer. In Figure 4b, the self-attention scores of Chronos are bimodal, i.e., tokens place high attention weights on their immediate neighbors, and low attention weights on distant tokens. In contrast, the attention scores of Chronos-Bolt are more evenly distributed, indicating a broader mixing of contextual information. A similar pattern appears in the right panels for cross-attention. Chronos focuses almost entirely on the most relevant part of the context, whereas Chronos-Bolt attends more broadly across the context. Among other things, this makes Chronos better at “parroting” — one reason why it performs better than other TSFMs on chaotic systems (Zhang & Gilpin, 2025b). This comes at the cost of less mixing across the context, which can hurt performance on tasks that require more complex reasoning (see Section A for an example of this tradeoff). DISTANCES.Our second measurement of the geometric bias is the relative distance, defined as: dQ(x, y) = ∥ϕQ(x)−ϕ Q(y)∥2"
+        },
+        {
+          "score": 0.49975651502609253,
+          "chunk_id": "78_0149",
+          "paper_id": 78,
+          "source_id": "2511.18578",
+          "title": "Re(Visiting) Time Series Foundation Models in Finance",
+          "url": "https://arxiv.org/abs/2511.18578",
+          "published": "2025-11-23",
+          "rerank_score": 2.0375306606292725,
+          "rank": 5,
+          "excerpt": "Also, for the same window size, compared with the benchmark (skew = 1.72, kurtosis = 26.79), the Chronos (small) model shows slightly negative excess returns for selected U.S. stocks (AAPL and MSFT), generated using Chronos TSFMs. The left column displays zero-shot forecasts from the publicly available Chronos model, the middle column shows forecasts based on a fine-tuned, publicly available Chronos model, and the right column reports forecasts from a Chronos model pre-trained on global excess returns. All models use the small configuration. The black lines represent realized excess returns, the shaded blue regions denote 80% predictive intervals, and the dashed blue lines indicate the 10 th and 90th percentile boundaries. The vertical dotted line marks the forecast start date. The forecasting horizon spans 30 trading days, from September 19, 2025, to October 31, 2025. The estimation window comprises 512 trading days, covering the period from September 11, 2023, to September 18, 2025. Consistent with Section 5.1.2, the number of generated samples is fixed at 20."
+        }
+      ]
+    },
+    {
+      "question": "What is Moirai?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.3285861015319824,
+          "chunk_id": "10_0064",
+          "paper_id": 10,
+          "source_id": "2504.04011",
+          "title": "Foundation Models for Time Series: A Survey",
+          "url": "https://arxiv.org/abs/2504.04011",
+          "published": "2025-04-05",
+          "rerank_score": 5.8311896324157715,
+          "rank": 1,
+          "excerpt": "MOIRAI [129] follows a (non-overlapping) patch-based approach to modeling time series with a masked en- coder architecture. In AutoTimes [135], time series data is split into non-overlapping segments, with each segment representing a single variate, which are then treated as individual tokens. This 12"
+        },
+        {
+          "score": 0.2727509140968323,
+          "chunk_id": "60_0003",
+          "paper_id": 60,
+          "source_id": "2511.11698",
+          "title": "Moirai 2.0: When Less Is More for Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2511.11698",
+          "published": "2026-02-03",
+          "rerank_score": 4.400461196899414,
+          "rank": 2,
+          "excerpt": "While effective, Moirai 1.0 has also revealed several limitations. Its masked-encoder design led to inefficient data utilization during training, and the multi-patch setup constrained learning across different temporal frequencies. Moreover, while outputting a mixture of distributions was an intuitive way to enhance probabilistic forecasting, it proved empirically less effective in practice and added substantial complexity to both the model design and optimization process. In this work, we introduce Moirai 2.0, a successor model that incorporates several architectural and training refinements. Key improvements include the adoption of quantile-based predictions with a refined loss function, a ∗Equal Contribution. †Corresponding author. Email: junnan.li@salesforce.com 1 arXiv:2511.11698v3 [cs.LG] 3 Feb 2026"
+        },
+        {
+          "score": 0.4743730425834656,
+          "chunk_id": "51_0052",
+          "paper_id": 51,
+          "source_id": "2506.15705v2",
+          "title": "Generalisation Bounds of Zero-Shot Economic Forecasting using Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2506.15705v2",
+          "published": "2025-05-30",
+          "rerank_score": 3.453238010406494,
+          "rank": 3,
+          "excerpt": "The Moirai models represent a middle ground; they are better at capturing scale shifts with lower RMSE but still experience increases in MAE and SMAPE. This analysis was conducted over 26 years across four sectors, evaluating performance using multiple error metrics (MAE, RMSE, SMAPE, MASE). 0 2 4 6 8 10 12 14 16 Actual GDP Variance 0 1 2 3 4 5 6 7MSE 1999Q3 2024Q3 Random Date Range moirai_base Random Date Range moirai_large Coefficient 0.25 moirai_base Fit Line Coefficient 0.50 moirai_large Fit Line Figure 4: A regression plot of actual GDP variance against MSE over 26 years. Moirai-1.1-R-base (Moirai Base) and Moirai-1.1-R-large (Moirai Large) demonstrate strong consistency with low mean ranks of RMSE across four sectors over time. The COVID-19 period, reflecting a difficult time for models adapting to 14"
+        },
+        {
+          "score": 0.31692683696746826,
+          "chunk_id": "51_0030",
+          "paper_id": 51,
+          "source_id": "2506.15705v2",
+          "title": "Generalisation Bounds of Zero-Shot Economic Forecasting using Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2506.15705v2",
+          "published": "2025-05-30",
+          "rerank_score": 3.2321412563323975,
+          "rank": 4,
+          "excerpt": "Generalisation Bounds of Zero-ShotA PREPRINT healthcare. To handle high-frequency series efficiently and reduce the quadratic cost of self-attention, the model uses larger patch sizes for embedding. It also introduces multiple patch-size input and output projection layers. The model employs an any-variate attention mechanism, which flattens multivariate time series into a single sequence. This mechanism utilises rotary position embeddings for time indices and learned binary attention biases for variate indices, optimising the negative log-likelihood by using the parameters of a mixture of distributions. Moirai is available in three sizes: Moirai-Small (6 layers, 14M parameters), Moirai-Base (12 layers, 91M parameters), and Moirai-Large (24 layers, 311M parameters). Moirai provides competitive forecasts compared with fully pre-trained models, demonstrating the ability to transfer across domains and frequencies, using a single set of trained parameters to handle any domain and frequency in a zero-shot manner without fine-tuning or re-training. This approach allows Moirai to deliver flexible and"
+        },
+        {
+          "score": 0.498942106962204,
+          "chunk_id": "51_0055",
+          "paper_id": 51,
+          "source_id": "2506.15705v2",
+          "title": "Generalisation Bounds of Zero-Shot Economic Forecasting using Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2506.15705v2",
+          "published": "2025-05-30",
+          "rerank_score": 2.8210105895996094,
+          "rank": 5,
+          "excerpt": "Moirai Base yields the lowest RMSE, indicating the best point-forecast performance overall. The DM statistics show that Moirai’s errors are significantly smaller than those of a benchmark ARIMA model. Still, the differences from the RBNZ’s LSBoost and Factor models are not statistically significant at conventional levels. Thus, while Moirai demonstrably outperforms ARIMA, it performs on par with LSBoost and Factor, an important finding that highlights their comparable predictive accuracy. Comparison Model comparison RMSEp-value Moirai Base 0.2692 0.0014 LSBoost [66] 0.4876 0.2389 Factor [66] 0.6328 0.4936 Table 3: Diebold-Mariano testp-values comparing with models of RBNZ 15"
+        }
+      ]
+    },
+    {
+      "question": "What is a zero-shot forecasting model?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.7086309194564819,
+          "chunk_id": "21_0012",
+          "paper_id": 21,
+          "source_id": "2412.20810",
+          "title": "TimeRAF: Retrieval-Augmented Foundation model for Zero-shot Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2412.20810",
+          "published": "2024-12-30",
+          "rerank_score": 8.974352836608887,
+          "rank": 1,
+          "excerpt": "In the zero-shot forecasting setting, the model generates predictions for future values based on datasets that have not been encountered during training. Given a set of retrieved time series data C from the external knowledge base (details will be elaborated in Section 3.5), we aim to leverage the valuable information within them to enhance the forecasting capability of the forecaster F. The entire process can be formulated as ˆY = F (X, C). 3"
+        },
+        {
+          "score": 0.7362421751022339,
+          "chunk_id": "51_0035",
+          "paper_id": 51,
+          "source_id": "2506.15705v2",
+          "title": "Generalisation Bounds of Zero-Shot Economic Forecasting using Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2506.15705v2",
+          "published": "2025-05-30",
+          "rerank_score": 8.953730583190918,
+          "rank": 2,
+          "excerpt": "Generalisation Bounds of Zero-ShotA PREPRINT temporal intuition, they can be deployed directly on novel forecasting tasks without requiring extensive domain-specific fine-tuning. At the core of zero-shot forecasting is the idea that, once a foundation model has internalised patterns spanning many industries and time scales, it can transfer that knowledge seamlessly to new contexts. This approach significantly reduces the time, computational resources, and specialised expertise normally needed for forecasting solutions, as it eliminates the need for extensive re-training and adaptation for each new task. The practical benefits of zero-shot forecasting are most pronounced in settings where conditions change rapidly or data is scarce. For instance, in sectors such as National GDP, Primary Industries, Goods-Producing Industries, and Services Industries, unexpected events and economic shocks can frequently upend historical relationships and data patterns. In such dynamic environments, a zero-shot model can provide immediate, reasonably accurate projections without waiting for new data to accumulate or models to be re-trained. Furthermore, the same pre-trained model can often be utilised"
+        },
+        {
+          "score": 0.7504167556762695,
+          "chunk_id": "21_0007",
+          "paper_id": 21,
+          "source_id": "2412.20810",
+          "title": "TimeRAF: Retrieval-Augmented Foundation model for Zero-shot Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2412.20810",
+          "published": "2024-12-30",
+          "rerank_score": 7.868155479431152,
+          "rank": 3,
+          "excerpt": "2 R ELATED WORK Foundation Models for Zero-shot Time Series Forecasting: Recent years have witnessed the rise of TSFMs. TimeGPT-1 (Garza & Mergenthaler-Canseco, 2023) is the first closed-source model offering zero-shot forecasting capabilities. ForecastPFN (Dooley et al., 2024), pre-trained on synthetic time 2"
+        },
+        {
+          "score": 0.6235182285308838,
+          "chunk_id": "51_0016",
+          "paper_id": 51,
+          "source_id": "2506.15705v2",
+          "title": "Generalisation Bounds of Zero-Shot Economic Forecasting using Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2506.15705v2",
+          "published": "2025-05-30",
+          "rerank_score": 7.708661079406738,
+          "rank": 4,
+          "excerpt": "This approach, also known as zero-shot forecasting, relies on the model’s ability to capture universal temporal patterns that transfer effectively to new series. Suppose the characteristics of the new series are adequately represented by the diverse patterns learned during pre-training. In that case, the model can generate reasonable forecasts without specific training for each new series [51]. Given a new domain that was never seen during training to perform inference without gradient updates [52]. ˆyt+1:t+H =F θ⋆ \u0000 y† 1:t,x † 1:t+H \u0001 (1) Equation 1 describes a point of forecast for the next H time steps, using only the past t observations y† 1:t and any covariates x† 1:t+H, without any parameter updates, provides the forecast of the distribution over the future H prediction [53]. The feasibility of this approach has significantly increased with the emergence of TSFMs. These are large models trained on heterogeneous time series data from numerous domains. The benefits of zero-shot transfer learning are substantial, it eliminates the need for task-specific training and avoids the requirement for large target datasets."
+        },
+        {
+          "score": 0.5934651494026184,
+          "chunk_id": "17_0033",
+          "paper_id": 17,
+          "source_id": "2411.02941v1",
+          "title": "A Mamba Foundation Model for Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2411.02941v1",
+          "published": "2024-11-05",
+          "rerank_score": 7.585170745849609,
+          "rank": 5,
+          "excerpt": "Work in progress forecasting. The zero-shot forecasting includes many pretrained foundation time-series models such as Time-MoE (Shi et al., 2024), Moirai (Woo et al., 2024), TimeFM (Das et al., 2023b), Timer (Liu et al., 2024c), Moment (Goswami et al., 2024), and Chronos (Ansari et al., 2024). As for the full- shot forecasting evaluation includes a collection of Transformer-based models such as PatchTST (Nie et al., 2023), Autoformer (Wu et al., 2021), FEDformer (Zhou et al., 2022), and Crossformer (Zhang & Yan, 2023). Additionally, we incorporate large language models (LLMs) like GPT4TS (Zhou et al., 2023) and CALF (Liu et al., 2024a), as well as other recent competitive approaches, including LightTS (Zhang et al., 2022), DLinear (Zeng et al., 2022), RLinear (Li et al., 2023a), and MambaTS (Cai et al., 2024). The configuration of TSMamba includes 3 encoder layers, an embedding size of 768, and a fixed input sequence length of 512. 4.1 ZERO-SHOT FORECASTING The zero-shot forecasting results assess the generalizability of foundation models by examining each model’s ability to adapt to previously unseen data."
+        }
+      ]
+    },
+    {
+      "question": "What does zero-shot forecasting mean?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.6876048445701599,
+          "chunk_id": "51_0035",
+          "paper_id": 51,
+          "source_id": "2506.15705v2",
+          "title": "Generalisation Bounds of Zero-Shot Economic Forecasting using Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2506.15705v2",
+          "published": "2025-05-30",
+          "rerank_score": 8.277082443237305,
+          "rank": 1,
+          "excerpt": "Generalisation Bounds of Zero-ShotA PREPRINT temporal intuition, they can be deployed directly on novel forecasting tasks without requiring extensive domain-specific fine-tuning. At the core of zero-shot forecasting is the idea that, once a foundation model has internalised patterns spanning many industries and time scales, it can transfer that knowledge seamlessly to new contexts. This approach significantly reduces the time, computational resources, and specialised expertise normally needed for forecasting solutions, as it eliminates the need for extensive re-training and adaptation for each new task. The practical benefits of zero-shot forecasting are most pronounced in settings where conditions change rapidly or data is scarce. For instance, in sectors such as National GDP, Primary Industries, Goods-Producing Industries, and Services Industries, unexpected events and economic shocks can frequently upend historical relationships and data patterns. In such dynamic environments, a zero-shot model can provide immediate, reasonably accurate projections without waiting for new data to accumulate or models to be re-trained. Furthermore, the same pre-trained model can often be utilised"
+        },
+        {
+          "score": 0.7334297299385071,
+          "chunk_id": "80_0006",
+          "paper_id": 80,
+          "source_id": "2505.23719",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "url": "https://arxiv.org/abs/2505.23719",
+          "published": "2025-11-02",
+          "rerank_score": 7.9348368644714355,
+          "rank": 2,
+          "excerpt": "1.1 Problem Setup: Zero-Shot Forecasting Time series forecasting aims to predict future values of a time series based on its past values. Formally, given a time series (y1, y2, . . . , yT ), with yt ∈R denoting the value at time t, the forecasting objective is to predict its future horizon (yT+1 , . . . , yT+h ), where h is the forecast horizon’s length. 2"
+        },
+        {
+          "score": 0.6823022961616516,
+          "chunk_id": "21_0012",
+          "paper_id": 21,
+          "source_id": "2412.20810",
+          "title": "TimeRAF: Retrieval-Augmented Foundation model for Zero-shot Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2412.20810",
+          "published": "2024-12-30",
+          "rerank_score": 7.448157787322998,
+          "rank": 3,
+          "excerpt": "In the zero-shot forecasting setting, the model generates predictions for future values based on datasets that have not been encountered during training. Given a set of retrieved time series data C from the external knowledge base (details will be elaborated in Section 3.5), we aim to leverage the valuable information within them to enhance the forecasting capability of the forecaster F. The entire process can be formulated as ˆY = F (X, C). 3"
+        },
+        {
+          "score": 0.5592488646507263,
+          "chunk_id": "53_0005",
+          "paper_id": 53,
+          "source_id": "2505.13521v1",
+          "title": "Zero-Shot Forecasting Mortality Rates: A Global Study",
+          "url": "https://arxiv.org/abs/2505.13521v1",
+          "published": "2025-05-17",
+          "rerank_score": 6.72320032119751,
+          "rank": 4,
+          "excerpt": "In times series forecasting context it means that a model trained on a general forecasting task can be directly applied to new, unseen series without task-specific fine-tuning. This may be especially valuable in fields with small, low-frequency data, such as mortality rate forecasting. The present study investigates the applicability of time series foundation models for predicting mortality rates. 3 Zero-shot Models Advancementsinmachinelearninghavebeensignificantlydrivenbytheemergenceoffoundationmodels— large, pre-trained neural networks capable of tackling a wide range of tasks with minimal or no task- specific fine-tuning. While large language models (LLMs) like GPT [25] have revolutionized natural language processing through their zero-shot and few-shot capabilities, this paradigm is now being ex- tended to other domains, including time series analysis. Zero-shot forecasting, a novel approach in this context, leverages the power of these general-purpose models to predict future trends without prior expo- sure to task-specific data."
+        },
+        {
+          "score": 0.5644016265869141,
+          "chunk_id": "51_0016",
+          "paper_id": 51,
+          "source_id": "2506.15705v2",
+          "title": "Generalisation Bounds of Zero-Shot Economic Forecasting using Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2506.15705v2",
+          "published": "2025-05-30",
+          "rerank_score": 6.691751003265381,
+          "rank": 5,
+          "excerpt": "This approach, also known as zero-shot forecasting, relies on the model’s ability to capture universal temporal patterns that transfer effectively to new series. Suppose the characteristics of the new series are adequately represented by the diverse patterns learned during pre-training. In that case, the model can generate reasonable forecasts without specific training for each new series [51]. Given a new domain that was never seen during training to perform inference without gradient updates [52]. ˆyt+1:t+H =F θ⋆ \u0000 y† 1:t,x † 1:t+H \u0001 (1) Equation 1 describes a point of forecast for the next H time steps, using only the past t observations y† 1:t and any covariates x† 1:t+H, without any parameter updates, provides the forecast of the distribution over the future H prediction [53]. The feasibility of this approach has significantly increased with the emergence of TSFMs. These are large models trained on heterogeneous time series data from numerous domains. The benefits of zero-shot transfer learning are substantial, it eliminates the need for task-specific training and avoids the requirement for large target datasets."
+        }
+      ]
+    },
+    {
+      "question": "What is probabilistic forecasting?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.5870785713195801,
+          "chunk_id": "15_0002",
+          "paper_id": 15,
+          "source_id": "2310.08278v3",
+          "title": "Lag-Llama: Towards Foundation Models for Probabilistic Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2310.08278v3",
+          "published": "2023-10-12",
+          "rerank_score": 8.880294799804688,
+          "rank": 1,
+          "excerpt": "Introduction Probabilistic time series forecasting is an important practi- cal problem arising in a wide range of applications, from finance and weather forecasting to brain imaging and com- puter systems performance management (Peterson, 2017). Accurate probabilistic forecasting is usually an essential step towards the subsequent decision-making in such prac- tical domains. The probabilistic nature of such forecasting endows decision-makers with a notion of uncertainty, allow- ing them to consider a variety of future scenarios, along with their respective likelihoods. Various methods have been pro- posed for this task, ranging from classical autoregressive models (Hyndman & Athanasopoulos, 2021) to the more recent neural forecasting methods based on deep learning architectures (Torres et al., 2021). Note that the overwhelm- ing majority of these previous approaches are focused on building dataset-specific models, i.e. models tested on the same dataset in which training is performed."
+        },
+        {
+          "score": 0.5476441383361816,
+          "chunk_id": "80_0007",
+          "paper_id": 80,
+          "source_id": "2505.23719",
+          "title": "TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning",
+          "url": "https://arxiv.org/abs/2505.23719",
+          "published": "2025-11-02",
+          "rerank_score": 5.643955707550049,
+          "rank": 2,
+          "excerpt": "Throughout the paper, we adopt Python-style array notation and denote a contiguous sequence of values by y1:T := (y t)T t=1 = (y 1, y2, . . . , yT ). Probabilistic forecasting extends this setup by modeling the uncertainty inherent in most time series data. Instead of producing point estimates, the model learns to approximate the conditional distribution over future outcomes: P(y T+1:T+h |y 1:T ).(1) In a zero-shot forecasting setting, the prediction model is pre-trained on a corpus of time series datasets C={D 1, D2, . . . , DN }, where each Dn, 1≤n≤N , is a time series dataset, e.g., a set of time series from a particular domain. At inference the model is applied directly to time series of new, unseen dataset, i.e., y∈D test andy/∈SN i=1 Di, without any fine-tuning or task-specific supervision. 1.2 Related Work Statistical models such as ARIMA (Box & Jenkins, 1968) and exponential smoothing (Hyndman et al., 2008) are classical approaches in time series forecasting."
+        },
+        {
+          "score": 0.5092446208000183,
+          "chunk_id": "71_0048",
+          "paper_id": 71,
+          "source_id": "2602.10848v1",
+          "title": "Time Series Foundation Models for Energy Load Forecasting on Consumer Hardware: A Multi-Dimensional Zero-Shot Benchmark",
+          "url": "https://arxiv.org/abs/2602.10848v1",
+          "published": "2026-02-11",
+          "rerank_score": 5.210903644561768,
+          "rank": 3,
+          "excerpt": "The frame- work nonetheless demonstrates how probabilistic forecasts can inform dispatch decisions; periods with larger price spreads would yield positive returns. 20"
+        },
+        {
+          "score": 0.5409038066864014,
+          "chunk_id": "82_0018",
+          "paper_id": 82,
+          "source_id": "2502.00816",
+          "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2502.00816",
+          "published": "2025-11-05",
+          "rerank_score": 4.701090335845947,
+          "rank": 4,
+          "excerpt": "2 to realize probabilistic forecasting: pθ(xt+1:t+f |ht) =g θ \u0000 fϕ(x1:t) \u0001 .(3) gθ is a small trainable generative network conditioned on the learned representations of fϕ, which is jointly optimized 3"
+        },
+        {
+          "score": 0.49001362919807434,
+          "chunk_id": "47_0029",
+          "paper_id": 47,
+          "source_id": "2509.06311",
+          "title": "WindFM: An Open-Source Foundation Model for Zero-Shot Wind Power Forecasting",
+          "url": "https://arxiv.org/abs/2509.06311",
+          "published": "2025-09-08",
+          "rerank_score": 4.473963737487793,
+          "rank": 5,
+          "excerpt": "Performance is measured by Mean Absolute Error (MAE) and Root Mean Squared Error (RMSE). 2. Probabilistic Forecasting.This task evaluates the quality of WindFM’s probabilistic forecasts. The setup, including datasets and horizons, mirrors the deterministic forecasting task. We use two standard metrics: Continuous Ranked Prob- ability Score (CRPS) and Average Quantile Loss (AQL) [39], [40]. The CRPS is defined as: CRPS(F, y) = Z ∞ −∞ (F(z)−1{y≤z}) 2dz,(10) 7 TABLE IV FULLRESULTS OFPROBABILISTICFORECASTINGEXPERIMENTS. THE BEST AND SECOND-BEST RESULTS ARE MARKED INBOLDAND WITH AN UNDERLINE ,RESPECTIVELY. TDENOTES THE FORECAST HORIZON. Setting WindFM (Ours)Moiraibase Moirailarge Chronossmall Chronosbase Chronoslarge TimeMixer TimeXer DLinear iTransformer Freq."
+        }
+      ]
+    },
+    {
+      "question": "What is pretraining for time series models?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.593191385269165,
+          "chunk_id": "28_0013",
+          "paper_id": 28,
+          "source_id": "2403.02534",
+          "title": "Towards Foundation Time Series Model: To Synthesize Or Not To Synthesize?",
+          "url": "https://arxiv.org/abs/2403.02534",
+          "published": "2024-03-04",
+          "rerank_score": 7.619354724884033,
+          "rank": 1,
+          "excerpt": "Towards Foundation Time Series Model: To Synthesize Or Not To Synthesize? A PREPRINT between Transformer-based and simpler linear-based models for time series prediction. One should choose the particular architecture relying on the specific problem limitations and peculiarities. Time Series Pre-Training. The pre-training for time series models shows a great potential to become a reason for the performance improvement on the target tasks under various settings Ma et al. [2023]. The work Zhang et al. [2023b] provides an overview of self-supervised learning methods for time series data from three perspectives: generative-, contrastive-, and adversarial-based. The most common consequent target tasks are time series forecasting, classification, anomaly detection, and clustering which often benefit substantially from the presence of pre-training stage. TS2Vec Yue et al. [2022] is an example of a well-established framework for learning representations of time series in a contrastive way. The authors of Wang et al. [2022b] offer pre-training with autoencoders individually for trend and seasonal components. Zero-shot and Transfer Learning for Time Series."
+        },
+        {
+          "score": 0.6283048391342163,
+          "chunk_id": "22_0023",
+          "paper_id": 22,
+          "source_id": "2507.07296",
+          "title": "Time Series Foundation Models for Multivariate Financial Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2507.07296",
+          "published": "2025-07-09",
+          "rerank_score": 7.259198188781738,
+          "rank": 2,
+          "excerpt": "2.3 Preliminaries on Time Series Foundation Models Foundation models are large neural networks pretrained on massive unlabelled datasets using self-supervised objectives to learn domain-agnostic representations. After this pretraining phase, either all parameters or only a small subset of their parameters (or an added task-specific head) is fine-tuned on labelled data, enabling powerful few-shot adaptation across a wide range of downstream tasks [29]. Time series data consist of observations indexed by time, represented either as a univariate sequence x = {xt}T t=1, xt ∈ R, or as a multivariate sequence X = {xt}T t=1, xt ∈ RN. Effective analysis must capture both autocorrelation (temporal dependencies within each channel) and cross-correlation (interactions across channels). Time Series Foundation Models (TSFMs) extend the foundation-model paradigm to time series data by first pretraining a deep-learning based backbone (typically a transformer) on broad, heterogeneous corpora of 7"
+        },
+        {
+          "score": 0.5860588550567627,
+          "chunk_id": "2_0004",
+          "paper_id": 2,
+          "source_id": "2305.10716",
+          "title": "A Survey on Time-Series Pre-Trained Models",
+          "url": "https://arxiv.org/abs/2305.10716",
+          "published": "2024-10-04",
+          "rerank_score": 6.736908435821533,
+          "rank": 3,
+          "excerpt": "During pre-training, the model is pre-trained on some source domains that contain a large amount of data, and are separate but relevant to the target domain. On fine-tuning, the pre-trained model (PTM) is fine-tuned on the often limited data from the target domain. Recently, PTMs, particularly Transformer-based PTMs, have achieved remarkable performance in various Computer Vision (CV) [20], [21] and Natural Language Processing (NLP) [22] applications. Inspired by these, recent studies consider the design of Time-Series Pre-Trained Models (TS- PTMs) for time-series data. First, a time-series model is pre-trained by supervised learning [23], [24], unsupervised learning [25], [26], or self-supervised learning [27]–[29] so as to obtain appropriate representations. The TS-PTM is then fine-tuned on the target domain for improved performance on the downstream TSM tasks (e.g., time-series classification and anomaly detection). Supervised TS-PTMs [23], [30] are typically pre-trained by classification or forecasting tasks. However, the difficulty to obtain massive labeled time-series datasets for pre-training often limits the performance of supervised TS-PTMs."
+        },
+        {
+          "score": 0.5653325319290161,
+          "chunk_id": "11_0005",
+          "paper_id": 11,
+          "source_id": "2410.10393",
+          "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+          "url": "https://arxiv.org/abs/2410.10393",
+          "published": "2024-11-11",
+          "rerank_score": 6.575908184051514,
+          "rank": 4,
+          "excerpt": "To accelerate the advancement for research on time series model, it is essential to establish a high-quality and diverse benchmark that supports universal forecasting evaluation. To fill identified gaps, we introduce theGeneral TIme Series ForecasTing Model Evaluation (GIFT- Eval), consisting of distinct pretraining and train/test components. The pretraining component features 88 datasets including 240 billion data points (Appendix E lists more details on pretraining data). The train/test component features 23 datasets encompassing 144,000 time series and 177 million data points across seven domains and 10 frequencies, with prediction lengths ranging from short to long-term, as well as univariate and multivariate forecasting settings. Prior to our work, Qiu et al. (2024) introduced TFB, a comprehensive dataset for time series forecasting. While it offered diversity in the number of variates and domains, it lacks the evaluation of foundation models and accompanying pretraining data without leakage. Our benchmark fills these gaps and it also includes a broader range of frequencies, a more diverse taxonomy, and a wider span of prediction lengths."
+        },
+        {
+          "score": 0.5750241279602051,
+          "chunk_id": "13_0039",
+          "paper_id": 13,
+          "source_id": "2403.14735v3",
+          "title": "Foundation Models for Time Series Analysis: A Tutorial and Survey",
+          "url": "https://arxiv.org/abs/2403.14735v3",
+          "published": "2024-03-21",
+          "rerank_score": 6.444561958312988,
+          "rank": 5,
+          "excerpt": "TTMs [31] proposes a uni- versal time series foundation model supervised framework that is able to handle the heterogeneity of multiple time series datasets and effectively build the forecasting capability during pre-training, via the design of multi-resolution enhancements (e.g., adaptive patch- ing, data augmentation via downsampling, etc.) Fully-supervised pre-training for TSFMs is particularly suited for scenarios where there is sufficient labeled historical data. Moreover, this pre-training technique is more frequently used in some domain-specific applica- tions such as transportation [29, 88] and climate [3, 70], where the model can be directly tailored for downstream forecasting tasks with the ease of minimal adaptations. We categorize the generative pre-training strategy as a general modeling of time series representations, including reconstruction and probabilistic modeling of time series inputs. In reconstruction- based pre-training, an effective learning objective is to recover the original input space via masked autoencoding strategies [14, 79]."
+        }
+      ]
+    },
+    {
+      "question": "What kind of data is used to train time series foundation models?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.6399791240692139,
+          "chunk_id": "11_0026",
+          "paper_id": 11,
+          "source_id": "2410.10393",
+          "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+          "url": "https://arxiv.org/abs/2410.10393",
+          "published": "2024-11-11",
+          "rerank_score": 7.298044204711914,
+          "rank": 1,
+          "excerpt": "This diversity ensures that models are tested across various temporal behaviors, making our benchmark a robust platform for evaluating the general capabilities of unified models, particularly foundation models in time series forecasting. Pretraining Dataset We have also curated a pretraining dataset aligned with GIFT-Eval that has 71 univariate and 17 multivariate datasets, spanning seven domains and 13 frequencies, totaling 4.5 million time series and 230 billion data points. Notably this collection of data has no leakage issue with the train/test split and can be used to pretrain foundation models that can be fairly evaluated on GIFT-Eval. Further details on pretraining dataset can be found in Appendix E. 6"
+        },
+        {
+          "score": 0.6274081468582153,
+          "chunk_id": "32_0007",
+          "paper_id": 32,
+          "source_id": "2503.04118",
+          "title": "TimeFound: A Foundation Model for Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2503.04118",
+          "published": "2025-03-06",
+          "rerank_score": 7.202441692352295,
+          "rank": 2,
+          "excerpt": "Time-LLM [Jin et al., 2023] aligns time series embedding to the text space via patch reprogramming and prompts LLM with aligned inputs to make future predictions. Another line of studies concentrate on pre-training the general foundation model from scratch on a large scale of time series data. For example, ForecastFPN [Dooley et al., 2023] is a pre-trained model purely on synthetic time series and used for zero-shot forecasting. There are also many works pre-training foundation models using real-world time series data, such as Timer [Liu et al., 2024b], MOIRAI [Woo et al., 2024], Moment [Goswami et al., 2024], and Lag-Llama [Rasul et al., 2023], or combining real-world and synthetic data together for general pre-training like TimesFM [Das et al., 2024], Chronos [Ansari et al., 2024] and TIME-MOE [Shi et al., 2024]. For example, TimesFM [Das et al., 2024] collects a massive amount of times series data from Google Trends and Wiki pageviews for pre-training. Another foundation model, TimeGPT-1 [Garza et al., 2023] is close-sourced and releases the commercial API for zero-shot forecasting."
+        },
+        {
+          "score": 0.6345622539520264,
+          "chunk_id": "22_0023",
+          "paper_id": 22,
+          "source_id": "2507.07296",
+          "title": "Time Series Foundation Models for Multivariate Financial Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2507.07296",
+          "published": "2025-07-09",
+          "rerank_score": 6.791604995727539,
+          "rank": 3,
+          "excerpt": "2.3 Preliminaries on Time Series Foundation Models Foundation models are large neural networks pretrained on massive unlabelled datasets using self-supervised objectives to learn domain-agnostic representations. After this pretraining phase, either all parameters or only a small subset of their parameters (or an added task-specific head) is fine-tuned on labelled data, enabling powerful few-shot adaptation across a wide range of downstream tasks [29]. Time series data consist of observations indexed by time, represented either as a univariate sequence x = {xt}T t=1, xt ∈ R, or as a multivariate sequence X = {xt}T t=1, xt ∈ RN. Effective analysis must capture both autocorrelation (temporal dependencies within each channel) and cross-correlation (interactions across channels). Time Series Foundation Models (TSFMs) extend the foundation-model paradigm to time series data by first pretraining a deep-learning based backbone (typically a transformer) on broad, heterogeneous corpora of 7"
+        },
+        {
+          "score": 0.6056275963783264,
+          "chunk_id": "78_0436",
+          "paper_id": 78,
+          "source_id": "2511.18578",
+          "title": "Re(Visiting) Time Series Foundation Models in Finance",
+          "url": "https://arxiv.org/abs/2511.18578",
+          "published": "2025-11-23",
+          "rerank_score": 6.63864278793335,
+          "rank": 4,
+          "excerpt": "Synthetic data is generated through procedural and GP methods 43% internal, 24% open, 33% synthetic 2,360 B Same as Moirai SundialTimeBench corpus collected from diverse real-world domains, in- cluding climate (ERA5), IoT, finance, ECG, LOTSA, and Chronos datasets 99.95% real, 0.05% synthetic 1,000 B The relevant details have not been provided Note:This table summarizes the pre-training datasets and their compositions for leading time series foundation models (TSFMs). The ‘Composition’ column reports the approximate proportions of real-world versus synthetically generated time series used during model pre-training. The ‘Number of Observations’ indicates the approximate number of samples (individual time series instances), in billions, that were used during model pre-training. The ‘Finance-Related Datasets’ column indicates whether any financial data sources were included among the pre-training datasets. Each model type may include multiple versions or checkpoints; however, all were pre-trained on the same underlying dataset. 131"
+        },
+        {
+          "score": 0.5853718519210815,
+          "chunk_id": "22_0004",
+          "paper_id": 22,
+          "source_id": "2507.07296",
+          "title": "Time Series Foundation Models for Multivariate Financial Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2507.07296",
+          "published": "2025-07-09",
+          "rerank_score": 6.635377883911133,
+          "rank": 5,
+          "excerpt": "The recent development of foundation models represents a paradigm shift in machine learning, demonstrating remarkable capabilities across various domains through pretraining on large, diverse datasets followed by task specific adaptation. Time Series Foundation Models (TSFMs) extend this concept to temporal data, offering the potential to leverage patterns learned from broad time series corpora for specific forecasting applications. This approach is particularly promising for financial forecasting, where the scarcity of task specific data has long been a limiting factor. This study evaluates the effectiveness of TSFMs in financial forecasting contexts by examining two distinct models: Tiny Time Mixers (TTM), a compact architecture designed specifically for time series applications, and Chronos, which tokenises time series values through scaling and quantisation into a fixed vocabulary before training transformer based language model architectures on these tokenised sequences. These models are selected to provide representative coverage of the different architectural approaches currently available in the TSFM landscape, as detailed in the literature review."
+        }
+      ]
+    },
+    {
+      "question": "What are the main applications of time series foundation models?",
+      "top_k": 5,
+      "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+      "rerank": true,
+      "rerank_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "rerank_candidate_k": 50,
+      "results": [
+        {
+          "score": 0.5504633188247681,
+          "chunk_id": "10_0004",
+          "paper_id": 10,
+          "source_id": "2504.04011",
+          "title": "Foundation Models for Time Series: A Survey",
+          "url": "https://arxiv.org/abs/2504.04011",
+          "published": "2025-04-05",
+          "rerank_score": 7.174521446228027,
+          "rank": 1,
+          "excerpt": "Different applications of time series tasks including forecasting, clustering, imputation and more with and without fine-tuning a foundational model across different domains is shown in Figure 1. Traditional approaches to time series analysis have largely relied on statistical methods [25], [26], such as Moving Averages (MA) [27], which smooth data to identify underlying trends, and expo- nential smoothing, which gives more weight to recent observations. Methods like AutoRegressive Integrated Moving Average (ARIMA) models [17], [28], which combine AutoRegressive (AR) and Moving arXiv:2504.04011v1 [cs.LG] 5 Apr 2025"
+        },
+        {
+          "score": 0.559192955493927,
+          "chunk_id": "1_0000",
+          "paper_id": 1,
+          "source_id": "2405.02358",
+          "title": "Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey",
+          "url": "https://arxiv.org/abs/2405.02358",
+          "published": "2025-09-17",
+          "rerank_score": 6.093491077423096,
+          "rank": 2,
+          "excerpt": "1 Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey Jiexia Ye, Yongzi Yu, Weiqi Zhang, Le Wang, Jia Li*, Fugee Tsung Abstract—Time series data are ubiquitous across diverse real- world applications, making time series analysis critically impor- tant. Traditional approaches are largely task-specific, offering limited functionality and poor transferability. In recent years, foundation models have revolutionized NLP and CV with their remarkable cross-task transferability, zero-/few-shot learning capabilities, and multimodal integration capacity. This success has motivated increasing efforts to explore foundation models for addressing time series modeling challenges. Although some tutorials and surveys were published in the early stages of this field, the rapid pace of recent developments necessitates a more comprehensive and in-depth synthesis to cover the latest advances. Our survey aims to fill this gap by introducing a modality-aware, challenge-oriented perspective, which reveals how foundation models pre-trained on different modalities face distinct hurdles when adapted to time series tasks."
+        },
+        {
+          "score": 0.5485483407974243,
+          "chunk_id": "56_0001",
+          "paper_id": 56,
+          "source_id": "2510.16060",
+          "title": "Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?",
+          "url": "https://arxiv.org/abs/2510.16060",
+          "published": "2025-10-17",
+          "rerank_score": 5.995372295379639,
+          "rank": 3,
+          "excerpt": "We find that time series foundation models are consistently better calibrated than base- line models and tend not to be either systematically over- or under-confident, in contrast to the overconfidence often seen in other deep learning models.1 1 INTRODUCTION Prediction and modeling of time series data is ubiquitous in data analysis, with applications across a broad range of fields including climate science (Mudelsee, 2014), energy forecasting (Deb et al., 2017), healthcare (Crabtree et al., 1990), consumer behavior modeling (Goel et al., 2010), and fi- nancial forecasting (Tsay, 2005). Traditional statistical approaches such as linear autoregressive (AR) models and associated variants are well-established in the field (Hamilton, 1994; Hyndman & Athanasopoulos, 2018); they have been supplemented in recent years by a variety of machine learning approaches using richer model representations, including deep learning time series models such as N-BEATS (Oreshkin et al., 2019) and Informer (Zhou et al., 2021). A more recent trend is the emergence oftime series foundation models (TSFMs)(Nie et al., 2023; Liang et al., 2024)."
+        },
+        {
+          "score": 0.5455226898193359,
+          "chunk_id": "52_0000",
+          "paper_id": 52,
+          "source_id": "2507.08858v1",
+          "title": "Foundation models for time series forecasting: Application in conformal prediction",
+          "url": "https://arxiv.org/abs/2507.08858v1",
+          "published": "2025-07-09",
+          "rerank_score": 5.719359397888184,
+          "rank": 4,
+          "excerpt": "Foundation models for time series forecasting: Application in conformal prediction Sami Achour1, Yassine Bouher2∗, Duong Nguyen1, and Nicolas Chesneau1 1Ekimetrics, 2 ´Ecole Polytechnique firstname.lastname@ekimetrics.com, yassine.bouher@polytechnique.edu Abstract The zero-shot capabilities of foundation models (FMs) for time series forecasting offer promising potentials in conformal prediction, as most of the available data can be allocated to calibration. This study compares the performance of Time Series Foundation Models (TSFMs) with traditional methods, including statistical models and gradient boosting, within a conformal prediction setting. Our findings highlight two key advantages of TSFMs. First, when the volume of data is lim- ited, TSFMs provide more reliable conformalized prediction intervals than classic models, thanks to their superior predictive accuracy. Second, the calibration pro- cess is more stable because more data are used for calibration. Morever, the fewer data available, the more pronounced these benefits become, as classic models re- quire a substantial amount of data for effective training."
+        },
+        {
+          "score": 0.5481668710708618,
+          "chunk_id": "55_0003",
+          "paper_id": 55,
+          "source_id": "2510.12681",
+          "title": "CoRA: Covariate-Aware Adaptation of Time Series Foundation Models",
+          "url": "https://arxiv.org/abs/2510.12681",
+          "published": "2025-10-14",
+          "rerank_score": 5.670895576477051,
+          "rank": 5,
+          "excerpt": "1 INTRODUCTION Time series forecasting has gained increasing prominence in real-world applications, such as weather forecasting (Hittawe et al., 2024), supply chain optimization (Panda & Mohanty, 2023) and financial market assessment (Cheng et al., 2022). With the rapid development of large-scale time- series datasets (Woo et al., 2023) and scalable architectures (Vaswani et al., 2017), recent research has focused on developing Time Series Foundation Models (TSFMs) (Das et al., 2023b; Liu et al., 2024b; Ansari et al., 2024; Liu et al., 2025), which exhibit impressive scalability and out-of-box generalization performance across various applications. Despite time series are typically multi-dimensional data, most TSFMs are pre-trained on univariate time series (Das et al., 2023b; Liu et al., 2024c; Shi et al., 2024), primarily due to the considerable heterogeneity in dimensionality and inter-variate relationships across datasets. In particular, the de- pendencies among variates in one dataset often fail to generalize to others. For example, transferring relationships learned from meteorological variates to the financial domain may not be sensible."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Target chunk length in characters before splitting.
+chunk_size: 1200
+# Character overlap between adjacent chunks to preserve context continuity.
+overlap: 200
+# Drop chunks shorter than this threshold to reduce low-signal fragments.
+min_chunk_chars: 120
+# If true, enforce strict boundaries/rules and avoid permissive chunk merges.
+strict: false

@@ -1,0 +1,4 @@
+data/index/*.index filter=lfs diff=lfs merge=lfs -text
+data/index/*.jsonl filter=lfs diff=lfs merge=lfs -text
+data/processed/chunks.jsonl filter=lfs diff=lfs merge=lfs -text
+data/index/faiss.index filter=lfs diff=lfs merge=lfs -text

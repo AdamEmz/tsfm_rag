@@ -1,0 +1,31 @@
+{
+  "generated_at_utc": "2026-03-23T11:57:37.589161+00:00",
+  "schema_version": "1.0.0",
+  "index_path": "data/index/faiss.index",
+  "index_type": "IndexFlatIP",
+  "metric": "ip",
+  "embeddings_path": "data/index/embeddings.npy",
+  "mapping_path": "data/index/chunk_mapping.jsonl",
+  "embeddings_shape": [
+    4055,
+    384
+  ],
+  "dtype": "float32",
+  "ntotal": 4055,
+  "dim": 384,
+  "is_trained": true,
+  "embeddings_meta": {
+    "generated_at_utc": "2026-03-23T09:58:44.639149+00:00",
+    "input_chunks_path": "data/processed/chunks.jsonl",
+    "output_embeddings_path": "data/index/embeddings.npy",
+    "output_mapping_path": "data/index/chunk_mapping.jsonl",
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "batch_size": 64,
+    "normalize_embeddings": true,
+    "n_chunks": 4055,
+    "embedding_dim": 384,
+    "dtype": "float32",
+    "text_field": "text",
+    "limit": null
+  }
+}

@@ -1,0 +1,14 @@
+# Number of chunks kept after retrieval / reranking.
+top_k: 5
+# If true, rerank the FAISS candidates with a cross-encoder for better precision.
+rerank: true
+# Cross-encoder model used to rescore (question, chunk) pairs.
+rerank_model_name: cross-encoder/ms-marco-MiniLM-L-6-v2
+# Number of FAISS candidates considered before reranking.
+rerank_candidate_k: 50
+# If true, keep at most one chunk per source/article in the final context.
+unique_sources: true
+# If true, remove chunks composed only of table-like blocks before answer generation.
+drop_table_only_chunks: true
+# Keep true when the index embeddings were built with normalize_embeddings=true.
+normalize_query: true

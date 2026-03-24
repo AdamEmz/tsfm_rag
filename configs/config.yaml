@@ -1,0 +1,44 @@
+defaults:
+  - llm: hf
+  - retrieval: default
+  - paths: default
+  - runtime: default
+  - chunking: default
+  - embedder: default
+  - index: faiss
+  - eval: default
+  - _self_
+
+# Optional per-run overrides for answer.py / retrieve.py.
+ask:
+  faiss_index: null
+  mapping: null
+  chunks: null
+  model_name: null
+  llm_model_path: null
+
+sync:
+  # Collector to use when refreshing the paper catalog.
+  source: zotero
+  query: null
+  max_items: 200
+  zotero_json: data/tsfm_rag_corpus.json
+  download_pdfs: true
+  # Max number of PDFs fetched per download batch.
+  download_limit: 50
+  # Pause between download batches to avoid hammering remote servers.
+  download_pause_s: 5.0
+
+ingest:
+  # Source label written into the DB / artifacts for ingested papers.
+  source: arxiv
+  # If PDF extraction yields less text than this, fall back to the abstract.
+  min_pdf_chars: 300
+  limit: null
+
+hydra:
+  run:
+    dir: logs
+  output_subdir: null
+  job:
+    chdir: false

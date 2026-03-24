@@ -1,0 +1,5 @@
+# If true, suppress noisy library stdout/stderr during retrieval and generation.
+quiet_libs: true
+# If set, write the full answer payload to this JSON file after each run.
+json_out: data/out/answer.json
+print_sources: true

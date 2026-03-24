@@ -1,0 +1,61 @@
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+logs/
+*.log
+*.tmp
+*.bak
+
+# Local databases
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+data/papers.sqlite-shm
+data/papers.sqlite-wal
+
+# Large local model assets
+models/
+data/models/
+*.gguf
+*.bin
+*.safetensors
+
+# Raw downloaded PDFs (heavy and not required to run answer/app)
+data/raw/
+
+# Optional local notebooks checkpoints
+.ipynb_checkpoints/
+
+# Optional generated artifacts not required for runtime
+data/index/embeddings.npy
+ 
+# Gradio
+readme_gradio.md

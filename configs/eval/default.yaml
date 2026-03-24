@@ -1,0 +1,10 @@
+# Input JSON file containing evaluation questions.
+input_path: ${paths.eval_dir}/retrieve_test.json
+# Output JSON file where retrieval metrics/results are written.
+output_path: ${paths.eval_dir}/retrieve_eval.json
+# Number of chunks returned per question during evaluation.
+top_k: 5
+# If true, apply cross-encoder reranking after FAISS retrieval.
+rerank: true
+# Number of initial FAISS candidates considered before reranking.
+rerank_candidate_k: 50

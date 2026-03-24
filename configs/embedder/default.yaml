@@ -1,0 +1,10 @@
+# Embedding model used for both indexing and query encoding.
+model_name: sentence-transformers/all-MiniLM-L6-v2
+# Number of texts encoded per forward pass (trade-off: speed vs memory usage).
+batch_size: 64
+# Keep true when using cosine/IP retrieval so vectors are unit-normalized.
+normalize_embeddings: true
+# Key in the chunk JSONL used as input text for embedding.
+text_field: text
+# Optional cap on number of chunks to embed; null means process all chunks.
+limit: null

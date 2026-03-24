@@ -1,0 +1,16 @@
+db_path: data/papers.sqlite
+raw_dir: data/raw
+processed_dir: data/processed
+index_dir: data/index
+eval_dir: data/eval
+
+papers_text: ${paths.processed_dir}/papers_text.jsonl
+chunks: ${paths.processed_dir}/chunks.jsonl
+chunks_manifest: ${paths.processed_dir}/chunks.manifest.json
+
+embeddings: ${paths.index_dir}/embeddings.npy
+embeddings_meta: ${paths.index_dir}/embeddings.meta.json
+mapping: ${paths.index_dir}/chunk_mapping.jsonl
+faiss_index: ${paths.index_dir}/faiss.index
+# Allows an env override when the FAISS metadata lives outside the default path.
+faiss_meta: ${oc.env:TSFM_FAISS_META,data/index/faiss.meta.json}

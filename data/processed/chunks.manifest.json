@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.1.0",
+  "generated_at_utc": "2026-03-23T09:27:26.323284+00:00",
+  "input_path": "data/processed/papers_text.jsonl",
+  "output_path": "data/processed/chunks.jsonl",
+  "parameters": {
+    "chunk_size": 1200,
+    "overlap": 200,
+    "min_chunk_chars": 120,
+    "strict": false
+  },
+  "counts": {
+    "papers_read": 83,
+    "papers_with_chunks": 83,
+    "invalid_records_skipped": 0,
+    "chunks_written": 4055,
+    "chunks_with_tables": 262
+  },
+  "chunk_text_length_chars": {
+    "count": 4055,
+    "min": 121,
+    "max": 1200,
+    "avg": 990.46,
+    "p50": 1100,
+    "p95": 1199
+  },
+  "required_fields": [
+    "paper_id",
+    "source_id",
+    "title",
+    "url",
+    "published",
+    "text"
+  ]
+}

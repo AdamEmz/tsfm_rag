@@ -1,0 +1,11 @@
+# Generation backend: hf, local, or auto.
+provider: ${oc.env:TSFM_LLM_PROVIDER,hf}
+# Hugging Face model id used when provider resolves to hf.
+hf_model: ${oc.env:TSFM_HF_MODEL,meta-llama/Llama-3.2-1B-Instruct}
+# Local GGUF path used when provider resolves to local, or by auto if present.
+model_path: ${oc.env:TSFM_LLM_MODEL_PATH,null}
+# Maximum number of new tokens generated for the answer.
+max_tokens: 512
+temperature: 0.1
+# Nucleus sampling threshold used by both HF and local generation.
+top_p: 0.95

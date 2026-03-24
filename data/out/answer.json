@@ -1,0 +1,76 @@
+{
+  "question": "What is a time series foundation model?",
+  "answer": "A time series foundation model is a type of neural network that is pre-trained on massive unlabelled datasets using self-supervised objectives to learn domain-agnostic representations. After pretraining, either all parameters or only a small subset of their parameters (or an added task-specific head) is fine-tuned on labelled data to enable powerful few-shot adaptation across a wide range of downstream tasks.",
+  "sources": [
+    {
+      "index": 1,
+      "chunk_id": "22_0023",
+      "paper_id": 22,
+      "source_id": "2507.07296",
+      "title": "Time Series Foundation Models for Multivariate Financial Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2507.07296",
+      "published": "2025-07-09",
+      "block_types_present": [
+        "paragraph"
+      ],
+      "score": 0.5731639862060547,
+      "rerank_score": 8.10598087310791
+    },
+    {
+      "index": 2,
+      "chunk_id": "28_0047",
+      "paper_id": 28,
+      "source_id": "2403.02534",
+      "title": "Towards Foundation Time Series Model: To Synthesize Or Not To Synthesize?",
+      "url": "https://arxiv.org/abs/2403.02534",
+      "published": "2024-03-04",
+      "block_types_present": [
+        "paragraph"
+      ],
+      "score": 0.5528729557991028,
+      "rerank_score": 7.4544878005981445
+    },
+    {
+      "index": 3,
+      "chunk_id": "34_0003",
+      "paper_id": 34,
+      "source_id": "2502.10235",
+      "title": "AdaPTS: Adapting Univariate Foundation Models to Probabilistic Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2502.10235",
+      "published": "2025-02-14",
+      "block_types_present": [
+        "paragraph"
+      ],
+      "score": 0.6007757782936096,
+      "rerank_score": 7.0456671714782715
+    },
+    {
+      "index": 4,
+      "chunk_id": "1_0000",
+      "paper_id": 1,
+      "source_id": "2405.02358",
+      "title": "Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey",
+      "url": "https://arxiv.org/abs/2405.02358",
+      "published": "2025-09-17",
+      "block_types_present": [
+        "paragraph"
+      ],
+      "score": 0.5715882182121277,
+      "rerank_score": 6.973934173583984
+    },
+    {
+      "index": 5,
+      "chunk_id": "32_0004",
+      "paper_id": 32,
+      "source_id": "2503.04118",
+      "title": "TimeFound: A Foundation Model for Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2503.04118",
+      "published": "2025-03-06",
+      "block_types_present": [
+        "paragraph"
+      ],
+      "score": 0.5501647591590881,
+      "rerank_score": 6.772947788238525
+    }
+  ]
+}
